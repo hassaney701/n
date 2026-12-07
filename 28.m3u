@@ -1,15 +1,117 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="AL-FAJER TV 1 HD" tvg-logo="https://tv.alfajertv.com/old/assets/images/logo.png" group-title="ALGERIA |A| ",AL-FAJER TV 1 FHD
-http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/81652.ts
-#EXTINF:-1 tvg-name="AL-FAJER TV 2 FHD" tvg-logo="https://tv.alfajertv.com/old/assets/images/logo.png" group-title="ALGERIA |A| ",AL-FAJER TV 2 FHD
-http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/81653.ts
-#EXTINF:-1 tvg-name="AL-FAJER TV 3 FHD" tvg-logo="https://tv.alfajertv.com/old/assets/images/logo.png" group-title="ALGERIA |A| ",AL-FAJER TV 3 FHD
-http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/81654.ts
-#EXTINF:-1 tvg-name="AL-FAJER TV 4 FHD" tvg-logo="https://tv.alfajertv.com/old/assets/images/logo.png" group-title="ALGERIA |A| ",AL-FAJER TV 4 FHD
-http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/81655.ts
-#EXTINF:-1 tvg-name="AL-FAJER TV 5 FHD" tvg-logo="https://tv.alfajertv.com/old/assets/images/logo.png" group-title="ALGERIA |A| ",AL-FAJER TV 5 FHD
-http://pro.prince4k.com:7355/live/31537105103636621/U09ZEDdu@6X!PeD/81656.ts
-#EXTINF:-1 tvg-id="AjyalTV.ps" tvg-logo="https://arn.ps/assets/images/logo_23.svg" group-title="ALGERIA |A| ",Ajyal TV
-http://htvmada.mada.ps:8888/ajyal/index.m3u8
-
-
+#EXTINF:0 group-title="CANAL+ Sport",CANAL 13
+http://186.148.196.250:81/play/a0ng/index.m3u8
+#EXTINF:0 group-title="CANAL+ Sport",Canal N
+http://186.148.196.250:81/play/a0o6/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 2
+http://186.148.196.250:81/play/a0m9/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 2 HD
+http://186.148.196.250:81/play/a0cr/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 3 HD
+http://186.148.196.250:81/play/a0in/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 4 HD
+http://186.148.196.250:81/play/a0io/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 5
+http://186.148.196.250:81/play/a0g2/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 5 HD
+http://186.148.196.250:81/play/a0fy/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 6 HD
+http://186.148.196.250:81/play/a0i7/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 7
+http://186.148.196.250:81/play/a0lw/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN 7HD
+http://186.148.196.250:81/play/a04i/index.m3u8
+#EXTINF:0 group-title="ESPN_ Autre",ESPN HD
+http://186.148.196.250:81/play/a0cv/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Animal Planet
+http://186.148.196.250:81/play/a0el/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery Channel
+http://186.148.196.250:81/play/a0lu/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery Channel HD
+http://186.148.196.250:81/play/a04d/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery Kids
+http://186.148.196.250:81/play/a0lv/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery Kids
+http://186.148.196.250:81/play/a0na/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery Kids HD
+http://186.148.196.250:81/play/a0oc/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery Science
+http://186.148.196.250:81/play/a077/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery Theater HD
+http://186.148.196.250:81/play/a0cm/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery Turbo
+http://186.148.196.250:81/play/a0en/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Discovery World HD
+http://186.148.196.250:81/play/a0il/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",History 2
+http://186.148.196.250:81/play/a0m1/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",History Channel
+http://186.148.196.250:81/play/a0lx/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",History Channel HD
+http://186.148.196.250:81/play/a04e/index.m3u8
+#EXTINF:0 group-title="Mix_ Documentary",Nat Geo HD
+http://186.148.196.250:81/play/a04f/index.m3u8
+#EXTINF:0 group-title="Movies",Sony Movies
+http://186.148.196.250:81/play/a0oo/index.m3u8
+#EXTINF:0 group-title="TV mix",CNN Espanol
+http://186.148.196.250:81/play/a0nb/index.m3u8
+#EXTINF:0 group-title="TV mix",CNN Espaol
+http://186.148.196.250:81/play/a099/index.m3u8
+#EXTINF:0 group-title="TV mix",Cinemax
+http://186.148.196.250:81/play/a0g9/index.m3u8
+#EXTINF:0 group-title="TV mix",Disney Channel
+http://186.148.196.250:81/play/a0od/index.m3u8
+#EXTINF:0 group-title="TV mix",Disney Jr
+http://186.148.196.250:81/play/a0nn/index.m3u8
+#EXTINF:0 group-title="TV mix",Disney Junior
+http://186.148.196.250:81/play/a075/index.m3u8
+#EXTINF:0 group-title="TV mix",FX HD
+http://186.148.196.250:81/play/a09i/index.m3u8
+#EXTINF:0 group-title="TV mix",Golden
+http://186.148.196.250:81/play/a0me/index.m3u8
+#EXTINF:0 group-title="TV mix",Golden Edge
+http://186.148.196.250:81/play/a0md/index.m3u8
+#EXTINF:0 group-title="TV mix",Golden HD
+http://186.148.196.250:81/play/a0m0/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO 2
+http://186.148.196.250:81/play/a0nj/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO Family
+http://186.148.196.250:81/play/a0nm/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO Family HD
+http://186.148.196.250:81/play/a0cy/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO HD
+http://186.148.196.250:81/play/a0ik/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO Mundi
+http://186.148.196.250:81/play/a0cc/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO POP HD
+http://186.148.196.250:81/play/a0cs/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO Plus
+http://186.148.196.250:81/play/a0mh/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO Plus
+http://186.148.196.250:81/play/a0nk/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO Signature
+http://186.148.196.250:81/play/a0cb/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO Xtreme HD
+http://186.148.196.250:81/play/a0cz/index.m3u8
+#EXTINF:0 group-title="TV mix",HBO Xtreme SD
+http://186.148.196.250:81/play/a0nl/index.m3u8
+#EXTINF:0 group-title="TV mix",Sony HD
+http://186.148.196.250:81/play/a04j/index.m3u8
+#EXTINF:0 group-title="TV mix",Studio Universal
+http://186.148.196.250:81/play/a0np/index.m3u8
+#EXTINF:0 group-title="TV mix",Studio Universal HD
+http://186.148.196.250:81/play/a0d5/index.m3u8
+#EXTINF:0 group-title="TV mix",Studio Universal SD
+http://186.148.196.250:81/play/a0hs/index.m3u8
+#EXTINF:0 group-title="TV mix",Telemundo
+http://186.148.196.250:81/play/a078/index.m3u8
+#EXTINF:0 group-title="UK_ TNT Sport",TNT SPORTS
+http://186.148.196.250:81/play/a0of/index.m3u8
+#EXTINF:0 group-title="UK_ TNT Sport",TNT Sports Premium
+http://186.148.196.250:81/play/a0nh/index.m3u8
+#EXTINF:0 group-title="UK_ TNT Sport",TNT Sports Premiun HD
+http://186.148.196.250:81/play/a0cq/index.m3u8
+#EXTINF:11 group-title="ESPN_ Autre",ESPN 2
+http://186.148.196.250:81/play/a0nq/index.m3u8
+#EXTINF:11 group-title="ESPN_ Autre",ESPN 2 HD
+http://186.148.196.250:81/play/a0id/index.m3u8
