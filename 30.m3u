@@ -1,35 +1,221 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Ocko.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-cz.png" group-title="Czechia 🇨🇿" tvg-status="stable",Óčko Ⓢ
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
-#EXTINF:-1 tvg-id="OckoExpres.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-expres-cz.png" group-title="Czechia 🇨🇿" tvg-status="stable",Óčko Expres Ⓢ
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
-#EXTINF:-1 tvg-id="OckoStar.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-star-cz.png" group-title="Czechia 🇨🇿" tvg-status="stable",Óčko Star Ⓢ
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MOD3123/Ikony_TV/refs/heads/master/640/novasport3.png" group-title="GR_ NOVA",Nova sport 3
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MOD3123/Ikony_TV/refs/heads/master/Nove/novasport5.png" group-title="GR_ NOVA",Nova sport 5
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MOD3123/Ikony_TV/refs/heads/master/Nove/novasport6.png" group-title="GR_ NOVA",Nova sport 6
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/refs/heads/master/640/novasport1.png" group-title="GR_ NOVA",Nova sport 1
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport1/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/refs/heads/master/640/novasport2.png" group-title="GR_ NOVA",Nova sport 2
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/refs/heads/master/640/novasport4.png" group-title="GR_ NOVA",Nova sport 4
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 2 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="CANAL+ SK",Canal+ Sport 2 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 3 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810" group-title="CANAL+ SK",Canal+ Sport 3 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 4 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820" group-title="CANAL+ SK",Canal+ Sport 4 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 5 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829" group-title="CANAL+ SK",Canal+ Sport 5 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 6 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229" group-title="CANAL+ SK",Canal+ Sport 6 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 7 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245" group-title="CANAL+ SK",Canal+ Sport 7 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 8 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257" group-title="CANAL+ SK",Canal+ Sport 8 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304" group-title="CANAL+ SK",Canal+ Sport SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-name="(EN)2026 FIFA World Cup Opening Game Canada 2026" group-title="VOD FIFA WORLD CUP",(EN)2026 FIFA World Cup Opening Game Canada 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294691.mkv
+#EXTINF:-1 tvg-name="(EN)2026 FIFA World Cup Opening Game MexIco 2026" group-title="VOD FIFA WORLD CUP",(EN)2026 FIFA World Cup Opening Game MexIco 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294692.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 ARGENTINA VS ALGERIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 ARGENTINA VS ALGERIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294693.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 ARGENTINA VS AUSTRIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 ARGENTINA VS AUSTRIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294694.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 AUSTRALIA VS TURKEY 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 AUSTRALIA VS TURKEY 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294695.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 AUSTRIA VS JORDAN 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 AUSTRIA VS JORDAN 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294696.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 BELGIUM VS EGYPT 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 BELGIUM VS EGYPT 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294697.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 BELGIUM VS IRAN 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 BELGIUM VS IRAN 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294698.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 BOSNIA AND HERZEGOVINA VS QATAR 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 BOSNIA AND HERZEGOVINA VS QATAR 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294699.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 BRAZIL VS HAITI 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 BRAZIL VS HAITI 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294700.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 BRAZIL VS MOROCCO 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 BRAZIL VS MOROCCO 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294701.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 CANADA VS BOSNIA HERZEGOVINA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 CANADA VS BOSNIA HERZEGOVINA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294702.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 CANADA VS QATAR 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 CANADA VS QATAR 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294703.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 CURACAO VS IVORY COAST 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 CURACAO VS IVORY COAST 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294704.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 CZECH REPUBLIC VS MEXICO 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 CZECH REPUBLIC VS MEXICO 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294705.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 CZECH REPUBLIC VS SOUTH AFRICA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 CZECH REPUBLIC VS SOUTH AFRICA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294706.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 ECUADOR VS CURACAO 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 ECUADOR VS CURACAO 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294707.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 ECUADOR VS GERMANY 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 ECUADOR VS GERMANY 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294708.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 ENGLAND VS CROATIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 ENGLAND VS CROATIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294709.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 ENGLAND VS GHANA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 ENGLAND VS GHANA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294710.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 FRANCE VS IRAQ 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 FRANCE VS IRAQ 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294711.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 FRANCE VS SENEGAL 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 FRANCE VS SENEGAL 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294712.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 GERMANY VS CURACAO 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 GERMANY VS CURACAO 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294713.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 GERMANY VS IVORY COAST 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 GERMANY VS IVORY COAST 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294714.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 GHANA VS PANAMA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 GHANA VS PANAMA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294715.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 IRAN VS NEW ZEALAND 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 IRAN VS NEW ZEALAND 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294716.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 IRAQ VS NORWAY 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 IRAQ VS NORWAY 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294717.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 IVORY COAST VS ECUADOR 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 IVORY COAST VS ECUADOR 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294718.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 JORDAN VS ALGERIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 JORDAN VS ALGERIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294719.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 MEXICO VS SOUTH AFRICA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 MEXICO VS SOUTH AFRICA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294720.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 MEXICO VS SOUTH KOREA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 MEXICO VS SOUTH KOREA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294721.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 MOROCCO VS HAITI 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 MOROCCO VS HAITI 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294722.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 NETHERLANDS VS JAPAN 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 NETHERLANDS VS JAPAN 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294723.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 NETHERLANDS VS SWEDEN 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 NETHERLANDS VS SWEDEN 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294724.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 NEW ZEALAND VS EGYPT 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 NEW ZEALAND VS EGYPT 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294725.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 NORWAY VS SENEGAL 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 NORWAY VS SENEGAL 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294726.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 PANAMA VS CROATIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 PANAMA VS CROATIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294727.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 PORTUGAL VS CONGO DR 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 PORTUGAL VS CONGO DR 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294728.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 PORTUGAL VS UZBEKISTAN 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 PORTUGAL VS UZBEKISTAN 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294729.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 QATAR VS SWITZERLAND 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 QATAR VS SWITZERLAND 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294730.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SAUDI ARABIA VS URUGUAY 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SAUDI ARABIA VS URUGUAY 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294731.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SCOTLAND VS BRAZIL 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SCOTLAND VS BRAZIL 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294732.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SCOTLAND VS HAÎTI 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SCOTLAND VS HAÎTI 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294733.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SCOTLAND VS MOROCCO. 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SCOTLAND VS MOROCCO. 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294734.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SOUTH AFRICA VS SOUTH KOREA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SOUTH AFRICA VS SOUTH KOREA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294735.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SOUTH KOREA VS THE CZECH REPUBLIC 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SOUTH KOREA VS THE CZECH REPUBLIC 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294736.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SPAIN VS CAPE VERDE 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SPAIN VS CAPE VERDE 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294737.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SPAIN VS SAUDI ARABIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SPAIN VS SAUDI ARABIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294738.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SWEDEN VS TUNISIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SWEDEN VS TUNISIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294739.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SWITZERLAND VS BOSNIA AND HERZEGOVINA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SWITZERLAND VS BOSNIA AND HERZEGOVINA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294740.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 SWITZERLAND VS CANADA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 SWITZERLAND VS CANADA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294741.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 TUNISIA VS JAPAN 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 TUNISIA VS JAPAN 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294742.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 TURKEY VS PARAGUAY 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 TURKEY VS PARAGUAY 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294743.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 UNITED STATES VS AUSTRALIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 UNITED STATES VS AUSTRALIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294744.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 URUGUAY VS CAPE VERDE 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 URUGUAY VS CAPE VERDE 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294745.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 USA VS PARAGUAY 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 USA VS PARAGUAY 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294746.mkv
+#EXTINF:-1 tvg-name="(EN)FIFA WORLD CUP 2026 UZBEKISTAN VS COLOMBIA 2026" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",(EN)FIFA WORLD CUP 2026 UZBEKISTAN VS COLOMBIA 2026
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294747.mkv
+#EXTINF:-1 tvg-name="FIFA26 033 GERMANY VS IVORY COAST 20260620 205500 20260620 230000" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 033 GERMANY VS IVORY COAST 20260620 205500 20260620 230000
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294748.ts
+#EXTINF:-1 tvg-name="FIFA26 034 ECUADOR VS CURA AO 20260621 005500 20260621 030000" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 034 ECUADOR VS CURA AO 20260621 005500 20260621 030000
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294749.ts
+#EXTINF:-1 tvg-name="FIFA26 035 NETHERLANDS VS SWEDEN 20260620 175500 20260620 200000" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 035 NETHERLANDS VS SWEDEN 20260620 175500 20260620 200000
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294750.ts
+#EXTINF:-1 tvg-name="FIFA26 101 SF FRANCE VS SPAIN 202607150255 202607150600" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 101 SF FRANCE VS SPAIN 202607150255 202607150600
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1303827.ts
+#EXTINF:-1 tvg-name="FIFA26 102 SF ENGLAND VS ARGENTINA 202607160255 202607160600" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 102 SF ENGLAND VS ARGENTINA 202607160255 202607160600
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1303828.ts
+#EXTINF:-1 tvg-name="FIFA26 103 3RD FRANCE VS ENGLAND 202607190455 202607190800" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 103 3RD FRANCE VS ENGLAND 202607190455 202607190800
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1303829.ts
+#EXTINF:-1 tvg-name="FIFA26 104 FINAL SPAIN VS ARGENTINA 202607200255 202607200600" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 104 FINAL SPAIN VS ARGENTINA 202607200255 202607200600
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1303830.ts
+#EXTINF:-1 tvg-name="FIFA26 61 I SENEGAL VS IRAQ 202606262050 202606262330" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 61 I SENEGAL VS IRAQ 202606262050 202606262330
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294751.ts
+#EXTINF:-1 tvg-name="FIFA26 63 G EGYPT VS IRAN 202606270450 202606270730" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 63 G EGYPT VS IRAN 202606270450 202606270730
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294869.ts
+#EXTINF:-1 tvg-name="FIFA26 64 G NEW ZEALAND VS BELGIUM 202606270450 202606270730" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 64 G NEW ZEALAND VS BELGIUM 202606270450 202606270730
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294870.ts
+#EXTINF:-1 tvg-name="FIFA26 65 H CAPE VERDE VS SAUDI ARABIA 202606270150 202606270430" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 65 H CAPE VERDE VS SAUDI ARABIA 202606270150 202606270430
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294752.ts
+#EXTINF:-1 tvg-name="FIFA26 66 H URUGUAY VS SPAIN 202606270150 202606270430" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 66 H URUGUAY VS SPAIN 202606270150 202606270430
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1294753.ts
+#EXTINF:-1 tvg-name="FIFA26 67 L PANAMA VS ENGLAND 202606272250 202606280130" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 67 L PANAMA VS ENGLAND 202606272250 202606280130
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1295267.ts
+#EXTINF:-1 tvg-name="FIFA26 68 L CROATIA VS GHANA 202606272250 202606280130" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 68 L CROATIA VS GHANA 202606272250 202606280130
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1295268.ts
+#EXTINF:-1 tvg-name="FIFA26 69 J ALGERIA VS AUSTRIA 202606280350 202606280630" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 69 J ALGERIA VS AUSTRIA 202606280350 202606280630
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1295567.ts
+#EXTINF:-1 tvg-name="FIFA26 70 J JORDAN VS ARGENTINA 202606280350 202606280630" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 70 J JORDAN VS ARGENTINA 202606280350 202606280630
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1295568.ts
+#EXTINF:-1 tvg-name="FIFA26 71 K COLOMBIA VS PORTUGAL 202606280120 202606280400" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 71 K COLOMBIA VS PORTUGAL 202606280120 202606280400
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1295398.ts
+#EXTINF:-1 tvg-name="FIFA26 72 K DEMOCRATIC REPUBLIC OF THE CONGO VS UZBEKISTAN 202606280120 202606280400" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 72 K DEMOCRATIC REPUBLIC OF THE CONGO VS UZBEKISTAN 202606280120 202606280400
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1295399.ts
+#EXTINF:-1 tvg-name="FIFA26 73 R32 SOUTH AFRICA VS CANADA 202606282050 202606282330" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 73 R32 SOUTH AFRICA VS CANADA 202606282050 202606282330
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1296252.ts
+#EXTINF:-1 tvg-name="FIFA26 74 R32 GERMANY VS PARAGUAY 202606300420 202606300700" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 74 R32 GERMANY VS PARAGUAY 202606300420 202606300700
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1296893.ts
+#EXTINF:-1 tvg-name="FIFA26 75 R32 NETHERLANDS VS MOROCCO 202606300850 202606301130" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 75 R32 NETHERLANDS VS MOROCCO 202606300850 202606301130
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1296987.ts
+#EXTINF:-1 tvg-name="FIFA26 76 R32 BRAZIL VS JAPAN 202606300050 202606300330" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 76 R32 BRAZIL VS JAPAN 202606300050 202606300330
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1296818.ts
+#EXTINF:-1 tvg-name="FIFA26 77 R32 FRANCE VS SWEDEN 202607010455 202607010800" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 77 R32 FRANCE VS SWEDEN 202607010455 202607010800
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1297421.ts
+#EXTINF:-1 tvg-name="FIFA26 78 R32 IVORY COAST VS NORWAY 202607010055 202607010400" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 78 R32 IVORY COAST VS NORWAY 202607010055 202607010400
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1297386.ts
+#EXTINF:-1 tvg-name="FIFA26 79 R32 MEXICO VS ECUADOR 202607010855 202607011200" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 79 R32 MEXICO VS ECUADOR 202607010855 202607011200
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1297447.ts
+#EXTINF:-1 tvg-name="FIFA26 80 R32 ENGLAND VS DEMOCRATIC REPUBLIC OF THE CONGO 202607012355 202607020300" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 80 R32 ENGLAND VS DEMOCRATIC REPUBLIC OF THE CONGO 202607012355 202607020300
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1298445.ts
+#EXTINF:-1 tvg-name="FIFA26 81 R32 UNITED STATES VS BOSNIA AND HERZEGOVINA 202607020755 202607021100" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 81 R32 UNITED STATES VS BOSNIA AND HERZEGOVINA 202607020755 202607021100
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1298690.ts
+#EXTINF:-1 tvg-name="FIFA26 82 R32 BELGIUM VS SENEGAL 202607020355 202607020700" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 82 R32 BELGIUM VS SENEGAL 202607020355 202607020700
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1298579.ts
+#EXTINF:-1 tvg-name="FIFA26 83 R32 PORTUGAL VS CROATIA 202607030655 202607031000" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 83 R32 PORTUGAL VS CROATIA 202607030655 202607031000
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1299178.ts
+#EXTINF:-1 tvg-name="FIFA26 84 R32 SPAIN VS AUSTRIA 202607030255 202607030600" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 84 R32 SPAIN VS AUSTRIA 202607030255 202607030600
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1299149.ts
+#EXTINF:-1 tvg-name="FIFA26 85 R32 SWITZERLAND VS ALGERIA 202607031055 202607031400" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 85 R32 SWITZERLAND VS ALGERIA 202607031055 202607031400
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1299235.ts
+#EXTINF:-1 tvg-name="FIFA26 86 R32 ARGENTINA VS CAPE VERDE 202607040555 202607040900" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 86 R32 ARGENTINA VS CAPE VERDE 202607040555 202607040900
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1299747.ts
+#EXTINF:-1 tvg-name="FIFA26 87 R32 COLOMBIA VS GHANA 202607040925 202607041230" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 87 R32 COLOMBIA VS GHANA 202607040925 202607041230
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1299801.ts
+#EXTINF:-1 tvg-name="FIFA26 88 R32 AUSTRALIA VS EGYPT 202607040155 202607040500" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 88 R32 AUSTRALIA VS EGYPT 202607040155 202607040500
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1299605.ts
+#EXTINF:-1 tvg-name="FIFA26 89 R16 PARAGUAY VS FRANCE 202607050455 202607050800" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 89 R16 PARAGUAY VS FRANCE 202607050455 202607050800
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1300094.ts
+#EXTINF:-1 tvg-name="FIFA26 90 R16 CANADA VS MOROCCO 202607050055 202607050400" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 90 R16 CANADA VS MOROCCO 202607050055 202607050400
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1300058.ts
+#EXTINF:-1 tvg-name="FIFA26 91 R16 BRAZIL VS NORWAY 202607060355 202607060700" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 91 R16 BRAZIL VS NORWAY 202607060355 202607060700
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1300484.ts
+#EXTINF:-1 tvg-name="FIFA26 92 R16 MEXICO VS ENGLAND 202607060755 202607061100" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 92 R16 MEXICO VS ENGLAND 202607060755 202607061100
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1300698.ts
+#EXTINF:-1 tvg-name="FIFA26 93 R16 PORTUGAL VS SPAIN 202607070255 202607070600" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 93 R16 PORTUGAL VS SPAIN 202607070255 202607070600
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1301231.ts
+#EXTINF:-1 tvg-name="FIFA26 94 R16 UNITED STATES VS BELGIUM 202607070755 202607071100" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 94 R16 UNITED STATES VS BELGIUM 202607070755 202607071100
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1301378.ts
+#EXTINF:-1 tvg-name="FIFA26 95 R16 ARGENTINA VS EGYPT 202607072355 202607080300" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 95 R16 ARGENTINA VS EGYPT 202607072355 202607080300
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1302013.ts
+#EXTINF:-1 tvg-name="FIFA26 96 R16 SWITZERLAND VS COLOMBIA 202607080355 202607080700" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 96 R16 SWITZERLAND VS COLOMBIA 202607080355 202607080700
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1302086.ts
+#EXTINF:-1 tvg-name="FIFA26 97 QF FRANCE VS MOROCCO 202607100355 202607100700" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 97 QF FRANCE VS MOROCCO 202607100355 202607100700
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1302596.ts
+#EXTINF:-1 tvg-name="FIFA26 98 QF SPAIN VS BELGIUM 202607110255 202607110600" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 98 QF SPAIN VS BELGIUM 202607110255 202607110600
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1303738.ts
+#EXTINF:-1 tvg-name="FIFA26 99 QF NORWAY VS ENGLAND 202607120455 202607120800" tvg-logo="https://www.designifier.com/wp-content/uploads/2024/09/World-Cup-2026-DXF-EV0003-image.jpg" group-title="VOD FIFA WORLD CUP",FIFA26 99 QF NORWAY VS ENGLAND 202607120455 202607120800
+http://gdq3yn6a.gts1fma.xyz:80/movie/tf1207144/hWsRP5yqSATv/1303739.ts
+#EXTINF:-1 tvg-name="DAZN LALIGA HD" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNLI.png" group-title="DAZN LALIGA",DAZN LALIGA HD
+http://gdq3yn6a.gts1fma.xyz:80/play/tf1207144/hWsRP5yqSATv/320781.ts
+#EXTINF:-1 tvg-name="UEFA EVENTO 1" tvg-logo="https://iconape.com/wp-content/png_logo_vector/uefa-logo.png" group-title="ES_ UEFA EVENTO",UEFA EVENTO 1
+http://gdq3yn6a.gts1fma.xyz:80/play/tf1207144/hWsRP5yqSATv/663334.ts
+#EXTINF:-1 tvg-name="UEFA EVENTO 2" tvg-logo="https://iconape.com/wp-content/png_logo_vector/uefa-logo.png" group-title="ES_ UEFA EVENTO",UEFA EVENTO 2
+http://gdq3yn6a.gts1fma.xyz:80/play/tf1207144/hWsRP5yqSATv/663335.ts
+#EXTINF:-1 tvg-name="UEFA EVENTO 3" tvg-logo="https://iconape.com/wp-content/png_logo_vector/uefa-logo.png" group-title="ES_ UEFA EVENTO",UEFA EVENTO 3
+http://gdq3yn6a.gts1fma.xyz:80/play/tf1207144/hWsRP5yqSATv/663336.ts
+#EXTINF:-1 tvg-name="UEFA EVENTO 4" tvg-logo="https://iconape.com/wp-content/png_logo_vector/uefa-logo.png" group-title="ES_ UEFA EVENTO",UEFA EVENTO 4
+http://gdq3yn6a.gts1fma.xyz:80/play/tf1207144/hWsRP5yqSATv/663337.ts
+#EXTINF:-1 tvg-name="UEFA EVENTO 5" tvg-logo="https://iconape.com/wp-content/png_logo_vector/uefa-logo.png" group-title="ES_ UEFA EVENTO",UEFA EVENTO 5
+http://gdq3yn6a.gts1fma.xyz:80/play/tf1207144/hWsRP5yqSATv/663338.ts
+#EXTINF:-1 tvg-name="UEFA EVENTO 6" tvg-logo="https://iconape.com/wp-content/png_logo_vector/uefa-logo.png" group-title="ES_ UEFA EVENTO",UEFA EVENTO 6
+http://gdq3yn6a.gts1fma.xyz:80/play/tf1207144/hWsRP5yqSATv/663339.ts
+#EXTINF:-1 tvg-name="UEFA EVENTO 7" tvg-logo="https://iconape.com/wp-content/png_logo_vector/uefa-logo.png" group-title="ES_ UEFA EVENTO",UEFA EVENTO 7
+http://gdq3yn6a.gts1fma.xyz:80/play/tf1207144/hWsRP5yqSATv/663340.ts
