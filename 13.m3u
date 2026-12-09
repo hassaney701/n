@@ -1,59 +1,1139 @@
 #EXTM3U
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC 1
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC AFLAM
-https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC DRAMA MASR
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC DRAMA PLUS
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MASR 1
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MASR 2
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
-#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MOOD SH
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
-#EXTINF:-1 group-title="No Group",AR | MBC 1 TV
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
-#EXTINF:-1 group-title="No Group",AR | MBC 3 TV
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
-#EXTINF:-1 group-title="No Group",AR | MBC 4 TV
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
-#EXTINF:-1 group-title="No Group",AR | MBC 5 TV
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
-#EXTINF:-1 group-title="No Group",AR | MBC BOLLYWOOD TV
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 group-title="No Group",AR | MBC DRAMA TV
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
-#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BiG TIME+
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
-#EXTINF:-1 tvg-logo="https://e.top4top.io/p_3472jzadg3.jpg" group-title="MBC",MBC IRAQ
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
-#EXTINF:-1 tvg-logo="https://g.top4top.io/p_34721m89h2.png" group-title="SHAHID",SHAHID LUBA
-https://shd-amg-fast.edgenextcdn.net/tx014/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PZVdK4Wn/Shasilfi.png" group-title="SHAHID",SHAHID SILFI
-https://shd-amg-fast.edgenextcdn.net/tx017/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/QvFRSr2C/Mbc2.png" group-title="MBC",MBC 2
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eecb68069151/index.mpd
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Wwd0M16/Mbc-action.jpg" group-title="MBC",MBC ACTION
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da5e61372354f5c8/index.mpd
-#EXTINF:-1 tvg-logo="https://i.ibb.co/d4JjwsPj/Shawifi.png" group-title="SHAHID",SHAHID WIFI
-https://shd-amg-fast.edgenextcdn.net/tx025/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gbvKPxxp/Shakabir.png" group-title="SHAHID",SHAHID ALKABIR
-https://shd-amg-fast.edgenextcdn.net/tx013/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mVkkGTb0/Shamraia.png" group-title="SHAHID",SHAHID MARAYA
-https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="Movies",Movies Thriller (1080p)
-https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="Movies",Movies Action (1080p)
-https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.top4top.io/p_3472jwngx3.png" group-title="SHAHID",SHAHID SHAM
-https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.top4top.io/p_3472ml9j95.png" group-title="SHAHID",SHAHID KHALIJI
-https://shd-amg-fast.edgenextcdn.net/tx003/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.top4top.io/p_3472rlmt67.png" group-title="MBC",MBC MAX
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-max/b628d2bbaee0431a17859963edf2975f/index.mpd
-#EXTINF:-1 tvg-logo="https://k.top4top.io/p_34723g21f5.png" group-title="MBC",MBC 1
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
-#EXTINF:-1 tvg-logo="https://k.top4top.io/p_3472pu1737.png" group-title="SHAHID",SHAHID TASH
-https://shd-amg-fast.edgenextcdn.net/tx015/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="---●★| CINEMA |★●---" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",---●★| CINEMA |★●---
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2707
+#EXTINF:-1 tvg-id="" tvg-name="FR: A LA CARTE 01" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",FR: A LA CARTE 01
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1204
+#EXTINF:-1 tvg-id="" tvg-name="FR: A LA CARTE 02" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",FR: A LA CARTE 02
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1203
+#EXTINF:-1 tvg-id="" tvg-name="FR: A LA CARTE 03" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",FR: A LA CARTE 03
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1202
+#EXTINF:-1 tvg-id="" tvg-name="FR: A LA CARTE 04" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",FR: A LA CARTE 04
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1201
+#EXTINF:-1 tvg-id="" tvg-name="FR: A LA CARTE 05" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",FR: A LA CARTE 05
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1200
+#EXTINF:-1 tvg-id="" tvg-name="FR: A LA CARTE 06" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",FR: A LA CARTE 06
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1199
+#EXTINF:-1 tvg-id="" tvg-name="FR: A LA CARTE 08" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",FR: A LA CARTE 08
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1197
+#EXTINF:-1 tvg-id="" tvg-name="FR: A LA CARTE 10" tvg-logo="http://pro.netmos.ovh:7355/images/82a9e4d26595c87ab6e442391d8c5bba.png" group-title="FRANCE CINEMA",FR: A LA CARTE 10
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/58725
+#EXTINF:-1 tvg-id="" tvg-name="FR: Can_L ALPHA" tvg-logo="" group-title="FRANCE CINEMA",FR: Can_L ALPHA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/231814
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 1" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55894
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 10" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 10
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55904
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 11" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 11
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55905
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 2" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55895
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 3" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55896
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 4" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55897
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 5" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55898
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 6" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 6
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55899
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 7" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 7
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55900
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 8" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 8
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55901
+#EXTINF:-1 tvg-id="" tvg-name="FR: CanalPlay 9" tvg-logo="https://sf1.cnetfrance.fr/wp-content/uploads/cnet/2023/05/canal-play-logo.jpg" group-title="FRANCE CINEMA",FR: CanalPlay 9
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55903
+#EXTINF:-1 tvg-id="" tvg-name="MULTIVISION 1" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",MULTIVISION 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/188390
+#EXTINF:-1 tvg-id="" tvg-name="MULTIVISION 2" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",MULTIVISION 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/188392
+#EXTINF:-1 tvg-id="" tvg-name="MULTIVISION 3" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",MULTIVISION 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/188393
+#EXTINF:-1 tvg-id="" tvg-name="MULTIVISION 4" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE CINEMA",MULTIVISION 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/188395
+#EXTINF:-1 tvg-id="01tv.fr" tvg-name="FR: CINE PREMIER" tvg-logo="http://pro.netmos.ovh:6051/img/cine_premier.png" group-title="FRANCE CINEMA",FR: CINE PREMIER
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1059
+#EXTINF:-1 tvg-id="01tv.fr" tvg-name="FR: Can_l+ BOX OFFICE" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/870x486/filters:quality(%7BimageQualityPercentage%7D)/image/6894a305dd6b5/uploads/media/C_BOX_OFFICE.png" group-title="FRANCE CINEMA",FR: Can_l+ BOX OFFICE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/60010
+#EXTINF:-1 tvg-id="13emerue.fr" tvg-name="FR: 13EME RUE HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/13emerue.png" group-title="FRANCE CINEMA",FR: 13EME RUE HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1072
+#EXTINF:-1 tvg-id="action.fr" tvg-name="FR: ACTION HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/actionhd.png" group-title="FRANCE CINEMA",FR: ACTION HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1066
+#EXTINF:-1 tvg-id="canalplus.fr" tvg-name="FR: C_anl+" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/canalplus.png" group-title="FRANCE CINEMA",FR: C_anl+
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179
+#EXTINF:-1 tvg-id="canalpluscinema.fr" tvg-name="FR: Can_l+ CINEMA" tvg-logo="http://pro.netmos.ovh:6051/imgss/canalpluscinema.png" group-title="FRANCE CINEMA",FR: Can_l+ CINEMA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/847
+#EXTINF:-1 tvg-id="canalplusdocs.fr" tvg-name="FR: Can_l+ DOCS " tvg-logo="http://pro.netmos.ovh:6051/img/fr.Canalplus.Docs.png" group-title="FRANCE CINEMA",FR: Can_l+ DOCS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3115
+#EXTINF:-1 tvg-id="canalplusgrandecran.fr" tvg-name="FR: Can_l+ GRAND ECRAN" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/canal-grand-ecran2.png" group-title="FRANCE CINEMA",FR: Can_l+ GRAND ECRAN
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/53852
+#EXTINF:-1 tvg-id="canalpluskids.fr" tvg-name="FR: Can_l+ KIDS" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/canalplusafrique/AF.canal.kids.png" group-title="FRANCE CINEMA",FR: Can_l+ KIDS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1056
+#EXTINF:-1 tvg-id="canalplusseries.fr" tvg-name="FR: Can_l+ SERIES" tvg-logo="http://pro.netmos.ovh:6051/imgss/canalplusseries.png" group-title="FRANCE CINEMA",FR: Can_l+ SERIES
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1057
+#EXTINF:-1 tvg-id="cineplusamiz.fr" tvg-name="FR: CINE FAMIZ" tvg-logo="http://pro.netmos.ovh:6051/imgss/cineplusfamiz.png" group-title="FRANCE CINEMA",FR: CINE FAMIZ
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1062
+#EXTINF:-1 tvg-id="cineplusclassic.fr" tvg-name="FR: CINE CLASSIC" tvg-logo="http://pro.netmos.ovh:6051/imgss/cineplusclassic.png" group-title="FRANCE CINEMA",FR: CINE CLASSIC
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1063
+#EXTINF:-1 tvg-id="cineplusclub.fr" tvg-name="FR: CINE+ CLUB" tvg-logo="http://pro.netmos.ovh:6051/img/cineclub.png" group-title="FRANCE CINEMA",FR: CINE+ CLUB
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3480
+#EXTINF:-1 tvg-id="cineplusemotion.fr" tvg-name="FR: CINE+ EMOTION" tvg-logo="http://pro.netmos.ovh:6051/imgss/cineplusemotion.png" group-title="FRANCE CINEMA",FR: CINE+ EMOTION
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1061
+#EXTINF:-1 tvg-id="cineplusfrisson.fr" tvg-name="FR: CINE FRISSON" tvg-logo="http://pro.netmos.ovh:6051/imgss/cineplusfrisson.png" group-title="FRANCE CINEMA",FR: CINE FRISSON
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1060
+#EXTINF:-1 tvg-id="comedieplus.fr" tvg-name="FR: COMEDIE+ HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/comedieplus.png" group-title="FRANCE CINEMA",FR: COMEDIE+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1068
+#EXTINF:-1 tvg-id="ocsgeants.fr" tvg-name="FR: OCS HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/ocsgeants.png" group-title="FRANCE CINEMA",FR: OCS HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2736
+#EXTINF:-1 tvg-id="ocsmax.fr" tvg-name="FR: OCS MAX HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/ocsmax.png" group-title="FRANCE CINEMA",FR: OCS MAX HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2737
+#EXTINF:-1 tvg-id="paramountchannel.fr" tvg-name="FR: PARAMOUNT +" tvg-logo="http://pro.netmos.ovh:6051/imgss/paramount.png" group-title="FRANCE CINEMA",FR: PARAMOUNT +
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2738
+#EXTINF:-1 tvg-id="parispremiere.fr" tvg-name="FR: PARIS PREMIERE HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/parispremiere.png" group-title="FRANCE CINEMA",FR: PARIS PREMIERE HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1058
+#EXTINF:-1 tvg-id="polarplus.fr" tvg-name="FR: CINE POLAR" tvg-logo="http://pro.netmos.ovh:6051/imgss/polarplus.png" group-title="FRANCE CINEMA",FR: CINE POLAR
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2733
+#EXTINF:-1 tvg-id="serieclub.fr" tvg-name="FR: SERIE CLUB HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/serieclub.png" group-title="FRANCE CINEMA",FR: SERIE CLUB HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1077
+#EXTINF:-1 tvg-id="syfy.fr" tvg-name="FR: SYFY HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/syfy.png" group-title="FRANCE CINEMA",FR: SYFY HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1070
+#EXTINF:-1 tvg-id="tcm.fr" tvg-name="FR: TCM CINEMA" tvg-logo="http://pro.netmos.ovh:6051/imgss/tcmcinema.png" group-title="FRANCE CINEMA",FR: TCM CINEMA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1067
+#EXTINF:-1 tvg-id="warnertv.fr" tvg-name="FR: WARNER TV" tvg-logo="http://pro.netmos.ovh:6051/imgss/warnertv.png" group-title="FRANCE CINEMA",FR: WARNER TV
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3118
+#EXTINF:-1 tvg-id="" tvg-name="FR: MAISON & TRAVAUX" tvg-logo="" group-title="FRANCE DOCUMENTAIRE",FR: MAISON & TRAVAUX
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/60914
+#EXTINF:-1 tvg-id="" tvg-name="FR: TV7 Colmar" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/tv7.png" group-title="FRANCE DOCUMENTAIRE",FR: TV7 Colmar
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/27467
+#EXTINF:-1 tvg-id="" tvg-name="MOVIES CENTRAL" tvg-logo="" group-title="FRANCE DOCUMENTAIRE",MOVIES CENTRAL
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/188387
+#EXTINF:-1 tvg-id="" tvg-name="THE LOVE PLANET" tvg-logo="https://app.vevolution.com/images/uploads/2021/07/18/D3WsueMEYbg3rMFnnvcV/thumbnail-RkzjjIX6JYxX4Uei5W7I.jpg?1653482239" group-title="FRANCE DOCUMENTAIRE",THE LOVE PLANET
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233174
+#EXTINF:-1 tvg-id="animaux.fr" tvg-name="FR: ANIMAUX" tvg-logo="http://pro.netmos.ovh:6051/imgss/animaux.png" group-title="FRANCE DOCUMENTAIRE",FR: ANIMAUX
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1172
+#EXTINF:-1 tvg-id="chassepeche.fr" tvg-name="FR: CHASSE ET PECHE" tvg-logo="http://pro.netmos.ovh:6051/imgss/chasseetpeche.png" group-title="FRANCE DOCUMENTAIRE",FR: CHASSE ET PECHE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2739
+#EXTINF:-1 tvg-id="crimedistrict.fr" tvg-name="FR: CRIME DISTRICT" tvg-logo="http://pro.netmos.ovh:6051/imgss/crimedistrict.png" group-title="FRANCE DOCUMENTAIRE",FR: CRIME DISTRICT
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3111
+#EXTINF:-1 tvg-id="discoverychannel.fr" tvg-name="FR: DISCOVERY" tvg-logo="http://pro.netmos.ovh:6051/imgss/discoveryinvestigation.png" group-title="FRANCE DOCUMENTAIRE",FR: DISCOVERY
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2740
+#EXTINF:-1 tvg-id="discoveryscience.fr" tvg-name="FR: DISCOVERY SCIENCE" tvg-logo="http://pro.netmos.ovh:6051/imgss/discoveryscience.png" group-title="FRANCE DOCUMENTAIRE",FR: DISCOVERY SCIENCE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2741
+#EXTINF:-1 tvg-id="eentertainment.fr" tvg-name="FR: E!" tvg-logo="http://pro.netmos.ovh:6051/img/eentertainment.png" group-title="FRANCE DOCUMENTAIRE",FR: E!
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1071
+#EXTINF:-1 tvg-id="histoire.fr" tvg-name="FR: HISTOIRE HD" tvg-logo="http://pro.netmos.ovh:7355/images/ac788596663a91d478f36ffb3f3c2634.png" group-title="FRANCE DOCUMENTAIRE",FR: HISTOIRE HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/11563
+#EXTINF:-1 tvg-id="natgeo.fr" tvg-name="FR: NAT GEO WILD" tvg-logo="http://pro.netmos.ovh:6051/imgss/nationalgeowild.png" group-title="FRANCE DOCUMENTAIRE",FR: NAT GEO WILD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/852
+#EXTINF:-1 tvg-id="natgeo.fr" tvg-name="FR: NATIONAL GEO HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/nationalgeographic.png" group-title="FRANCE DOCUMENTAIRE",FR: NATIONAL GEO HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/851
+#EXTINF:-1 tvg-id="planeteadventureexperience.fr" tvg-name="FR: PLANETE AE" tvg-logo="http://pro.netmos.ovh:6051/imgss/planeteplusaande.png" group-title="FRANCE DOCUMENTAIRE",FR: PLANETE AE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/848
+#EXTINF:-1 tvg-id="planetecrimeinvestigation.fr" tvg-name="FR: PLANETE+ CRIME HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/planeteplusci.png" group-title="FRANCE DOCUMENTAIRE",FR: PLANETE+ CRIME HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/850
+#EXTINF:-1 tvg-id="planeteplus.fr" tvg-name="FR: PLANETE+ HD" tvg-logo="http://pro.netmos.ovh:6051/img/planeteplus.png" group-title="FRANCE DOCUMENTAIRE",FR: PLANETE+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/849
+#EXTINF:-1 tvg-id="scienceandvie.fr" tvg-name="FR: SCIENCE ET VIE" tvg-logo="http://pro.netmos.ovh:6051/imgss/scienceetvie.png" group-title="FRANCE DOCUMENTAIRE",FR: SCIENCE ET VIE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2743
+#EXTINF:-1 tvg-id="seasons.fr" tvg-name="FR: SEASONS" tvg-logo="http://pro.netmos.ovh:6051/img/seasons.png" group-title="FRANCE DOCUMENTAIRE",FR: SEASONS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3110
+#EXTINF:-1 tvg-id="toutehistoire.fr" tvg-name="FR: TOUTE L'HISTOIRE" tvg-logo="http://pro.netmos.ovh:6051/imgss/toutelhistoire.png" group-title="FRANCE DOCUMENTAIRE",FR: TOUTE L'HISTOIRE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2744
+#EXTINF:-1 tvg-id="trek.fr" tvg-name="FR: TREK" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/trek.png" group-title="FRANCE DOCUMENTAIRE",FR: TREK
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2745
+#EXTINF:-1 tvg-id="ushuaiatv.fr" tvg-name="FR: USHUAIA TV" tvg-logo="http://pro.netmos.ovh:6051/imgss/ushuaia.png" group-title="FRANCE DOCUMENTAIRE",FR: USHUAIA TV
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2746
+#EXTINF:-1 tvg-id="" tvg-name=" USHUAIA TV FHD" tvg-logo="http://pro.netmos.ovh:6051/imgss/ushuaia.png" group-title="FRANCE FHD", USHUAIA TV FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/234486
+#EXTINF:-1 tvg-id="" tvg-name="ANIMAUX FHD" tvg-logo="http://pro.netmos.ovh:6051/imgss/animaux.png" group-title="FRANCE FHD",ANIMAUX FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/234485
+#EXTINF:-1 tvg-id="" tvg-name="CNEWS FHD" tvg-logo="http://pro.netmos.ovh:6051/img/cnews.png" group-title="FRANCE FHD",CNEWS FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/234487
+#EXTINF:-1 tvg-id="" tvg-name="FR: BFM FHD" tvg-logo="http://pro.netmos.ovh:6051/img/bfmtv.png" group-title="FRANCE FHD",FR: BFM FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/94283
+#EXTINF:-1 tvg-id="" tvg-name="R.M.C SP⚽️RT 4 FHD" tvg-logo="" group-title="FRANCE FHD",R.M.C SP⚽️RT 4 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/180879
+#EXTINF:-1 tvg-id="" tvg-name="STAND UP FHD" tvg-logo="https://img.magnific.com/vecteurs-libre/logo-comedie-debout-microphone_1308-95780.jpg?semt=ais_hybrid&w=740&q=80" group-title="FRANCE FHD",STAND UP FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239642
+#EXTINF:-1 tvg-id="cartoonnetwork.fr" tvg-name="CARTOON NETWORK FHD" tvg-logo="" group-title="FRANCE FHD",CARTOON NETWORK FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/180880
+#EXTINF:-1 tvg-id="france2.fr" tvg-name="FR: FRANCE 2 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/france2.png" group-title="FRANCE FHD",FR: FRANCE 2 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156587
+#EXTINF:-1 tvg-id="france3.fr" tvg-name="FR: FRANCE 3 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/france3.png" group-title="FRANCE FHD",FR: FRANCE 3 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156588
+#EXTINF:-1 tvg-id="france4.fr" tvg-name="FR: FRANCE 4 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/france4.png" group-title="FRANCE FHD",FR: FRANCE 4 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156589
+#EXTINF:-1 tvg-id="france5.fr" tvg-name="FR: FRANCE 5 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/france5.png" group-title="FRANCE FHD",FR: FRANCE 5 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156590
+#EXTINF:-1 tvg-id="m6.fr" tvg-name="FR:M6_FHD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/m6.png" group-title="FRANCE FHD",FR:M6_FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156591
+#EXTINF:-1 tvg-id="rmcsport1.fr" tvg-name="R_C SPORT 1 FHD" tvg-logo="" group-title="FRANCE FHD",R_C SPORT 1 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/180876
+#EXTINF:-1 tvg-id="rmcsport2.fr" tvg-name="R.M.C SP⚽️RT 2 FHD" tvg-logo="" group-title="FRANCE FHD",R.M.C SP⚽️RT 2 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/180877
+#EXTINF:-1 tvg-id="rmcsport2.fr" tvg-name="R.M.C SP⚽️RT 3 FHD" tvg-logo="" group-title="FRANCE FHD",R.M.C SP⚽️RT 3 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/180878
+#EXTINF:-1 tvg-id="tf1.fr" tvg-name="FR:TF1_FHD" tvg-logo="http://pro.netmos.ovh:6051/imgss/tf1.png" group-title="FRANCE FHD",FR:TF1_FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156584
+#EXTINF:-1 tvg-id="tf1seriesfilms.fr" tvg-name="FR:TF1_SERIES_FILMS_FHD" tvg-logo="http://pro.netmos.ovh:6051/imgss/tf1seriesfilms.png" group-title="FRANCE FHD",FR:TF1_SERIES_FILMS_FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156585
+#EXTINF:-1 tvg-id="tfx.fr" tvg-name="FR:TFX_FHD" tvg-logo="http://pro.netmos.ovh:6051/imgss/tfx.png" group-title="FRANCE FHD",FR:TFX_FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156586
+#EXTINF:-1 tvg-id="w9.fr" tvg-name="FR: W9 FHD" tvg-logo="http://pro.netmos.ovh:6051/imgss/w9.png" group-title="FRANCE FHD",FR: W9 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156593
+#EXTINF:-1 tvg-id="" tvg-name="---●★| French TNT |★●---" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE GENERAL",---●★| French TNT |★●---
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2702
+#EXTINF:-1 tvg-id="" tvg-name="---●★| INFO |★●---" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE GENERAL",---●★| INFO |★●---
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2772
+#EXTINF:-1 tvg-id="" tvg-name="---●★| Music |★●---" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="FRANCE GENERAL",---●★| Music |★●---
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3087
+#EXTINF:-1 tvg-id="" tvg-name="COMEDY CENTRAL" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kAJLqd9yq7LAjo_YrwG59Zf7dVuR-vYqlkmnaLb3HrcA=s900-c-k-c0x00ffffff-no-rj" group-title="FRANCE GENERAL",COMEDY CENTRAL
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233646
+#EXTINF:-1 tvg-id="" tvg-name="FR: LE FIGARO" tvg-logo="" group-title="FRANCE GENERAL",FR: LE FIGARO
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/74554
+#EXTINF:-1 tvg-id="" tvg-name="FR: MCM TOP HD" tvg-logo="http://pro.netmos.ovh:6051/img/mcm-top.png" group-title="FRANCE GENERAL",FR: MCM TOP HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3091
+#EXTINF:-1 tvg-id="" tvg-name="FR: ROUGE TV" tvg-logo="http://pro.netmos.ovh:6051/img/rougetv.png" group-title="FRANCE GENERAL",FR: ROUGE TV
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3123
+#EXTINF:-1 tvg-id="" tvg-name="RT France" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtaI041mDqN1a6UQMZz4iE2LaE2jAgZFwX2g&s" group-title="FRANCE GENERAL",RT France
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/238398
+#EXTINF:-1 tvg-id="01tv.fr" tvg-name="FR: AB3" tvg-logo="http://pro.netmos.ovh:6051/img/ab3.png" group-title="FRANCE GENERAL",FR: AB3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1076
+#EXTINF:-1 tvg-id="6ter.fr" tvg-name="FR: 6TER" tvg-logo="http://pro.netmos.ovh:6051/imgss/6ter.png" group-title="FRANCE GENERAL",FR: 6TER
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1930
+#EXTINF:-1 tvg-id="ab1.fr" tvg-name="FR: AB1" tvg-logo="http://pro.netmos.ovh:6051/img/ab1.png" group-title="FRANCE GENERAL",FR: AB1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1075
+#EXTINF:-1 tvg-id="arte.fr" tvg-name="FR: ARTE HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/arte.png" group-title="FRANCE GENERAL",FR: ARTE HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2715
+#EXTINF:-1 tvg-id="bet.fr" tvg-name="FR: BET HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/bet.png" group-title="FRANCE GENERAL",FR: BET HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3116
+#EXTINF:-1 tvg-id="bfmbusiness.fr" tvg-name="FR: BFM Business" tvg-logo="http://pro.netmos.ovh:6051/img/bfmtv.png" group-title="FRANCE GENERAL",FR: BFM Business
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/11677
+#EXTINF:-1 tvg-id="bfmtv.fr" tvg-name="FR: BFM" tvg-logo="http://pro.netmos.ovh:6051/img/bfmtv.png" group-title="FRANCE GENERAL",FR: BFM
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2721
+#EXTINF:-1 tvg-id="bfmtv.fr" tvg-name="FR: RFM TV" tvg-logo="http://pro.netmos.ovh:6051/img/RFM_TV_2002-2005.png" group-title="FRANCE GENERAL",FR: RFM TV
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3094
+#EXTINF:-1 tvg-id="cherie25.fr" tvg-name="FR: CHERIE 25" tvg-logo="http://pro.netmos.ovh:6051/imgss/cherie25.png" group-title="FRANCE GENERAL",FR: CHERIE 25
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2729
+#EXTINF:-1 tvg-id="cnews.fr" tvg-name="FR: CNEWS" tvg-logo="http://pro.netmos.ovh:6051/img/cnews.png" group-title="FRANCE GENERAL",FR: CNEWS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2722
+#EXTINF:-1 tvg-id="cstar.fr" tvg-name="FR: CSTAR" tvg-logo="http://pro.netmos.ovh:6051/imgss/cstar.png" group-title="FRANCE GENERAL",FR: CSTAR
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2723
+#EXTINF:-1 tvg-id="euronews.fr" tvg-name="FR: EURONEWS" tvg-logo="http://pro.netmos.ovh:6051/img/euronews.png" group-title="FRANCE GENERAL",FR: EURONEWS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3119
+#EXTINF:-1 tvg-id="france2.fr" tvg-name="FR: FRANCE 2 HD" tvg-logo="ttp://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/france2.png" group-title="FRANCE GENERAL",FR: FRANCE 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/161
+#EXTINF:-1 tvg-id="france24.fr" tvg-name="FR: FRANCE 24" tvg-logo="http://pro.netmos.ovh:6051/img/france24.png" group-title="FRANCE GENERAL",FR: FRANCE 24
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/521
+#EXTINF:-1 tvg-id="france3.fr" tvg-name="FR: FRANCE 3 HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/france3.png" group-title="FRANCE GENERAL",FR: FRANCE 3 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/158
+#EXTINF:-1 tvg-id="france4.fr" tvg-name="FR: FRANCE 4 HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/france4.png" group-title="FRANCE GENERAL",FR: FRANCE 4 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/845
+#EXTINF:-1 tvg-id="france5.fr" tvg-name="FR: FRANCE 5 HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/france5.png" group-title="FRANCE GENERAL",FR: FRANCE 5 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/846
+#EXTINF:-1 tvg-id="franceinfo.fr" tvg-name="FR: FRANCE INFO HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/franceinfo.png" group-title="FRANCE GENERAL",FR: FRANCE INFO HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3122
+#EXTINF:-1 tvg-id="lachainemeteo.fr" tvg-name="FR: LA CHAINE METEO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkncTfHNlNYVkmu8c3Z1OXavbeXu-ptvsaZICiRoS2MQ&s&ec=121630468" group-title="FRANCE GENERAL",FR: LA CHAINE METEO
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/159156
+#EXTINF:-1 tvg-id="lci.fr" tvg-name="FR: LCI" tvg-logo="http://pro.netmos.ovh:6051/img/lci.png" group-title="FRANCE GENERAL",FR: LCI
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2730
+#EXTINF:-1 tvg-id="m6.fr" tvg-name="FR:M6_HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/FR.prince/m6.png" group-title="FRANCE GENERAL",FR:M6_HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/151
+#EXTINF:-1 tvg-id="m6music.fr" tvg-name="FR:M6_MUSIC" tvg-logo="http://pro.netmos.ovh:6051/img/m6-music.png" group-title="FRANCE GENERAL",FR:M6_MUSIC
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3088
+#EXTINF:-1 tvg-id="mezzo.fr" tvg-name="FR: MEZZO LIVE HD" tvg-logo="http://pro.netmos.ovh:6051/img/mezzo-live.png" group-title="FRANCE GENERAL",FR: MEZZO LIVE HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3090
+#EXTINF:-1 tvg-id="mtv.fr" tvg-name="FR: MTV BASE HD" tvg-logo="http://pro.netmos.ovh:6051/img/mtvbase.png" group-title="FRANCE GENERAL",FR: MTV BASE HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/9792
+#EXTINF:-1 tvg-id="mtv.fr" tvg-name="FR: MTV HITS" tvg-logo="http://pro.netmos.ovh:6051/img/mtv-hits.png" group-title="FRANCE GENERAL",FR: MTV HITS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3093
+#EXTINF:-1 tvg-id="novelastv.fr" tvg-name="FR: NOVELAS TV" tvg-logo="http://pro.netmos.ovh:6051/img/novelastv.png" group-title="FRANCE GENERAL",FR: NOVELAS TV
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/9789
+#EXTINF:-1 tvg-id="nrj12.fr" tvg-name="FR: NRJ 12" tvg-logo="http://pro.netmos.ovh:6051/imgss/nrj12.png" group-title="FRANCE GENERAL",FR: NRJ 12
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2719
+#EXTINF:-1 tvg-id="nrj12.fr" tvg-name="FR: NRJ TV" tvg-logo="http://pro.netmos.ovh:6051/img/nrj.png" group-title="FRANCE GENERAL",FR: NRJ TV
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3097
+#EXTINF:-1 tvg-id="rtl9.fr" tvg-name="FR: RTL9 HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/rtl9.png" group-title="FRANCE GENERAL",FR: RTL9 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1074
+#EXTINF:-1 tvg-id="teva.fr" tvg-name="FR: TEVA" tvg-logo="http://pro.netmos.ovh:6051/imgss/teva.png" group-title="FRANCE GENERAL",FR: TEVA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1073
+#EXTINF:-1 tvg-id="tf1.fr" tvg-name="FR:TF1_HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/tf1.png" group-title="FRANCE GENERAL",FR:TF1_HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/83617
+#EXTINF:-1 tvg-id="tf1seriesfilms.fr" tvg-name="FR:TF1_SERIES_FILMS_HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/tf1seriesfilms.png" group-title="FRANCE GENERAL",FR:TF1_SERIES_FILMS_HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2725
+#EXTINF:-1 tvg-id="tfx.fr" tvg-name="FR:TFX_HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/tfx.png" group-title="FRANCE GENERAL",FR:TFX_HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2718
+#EXTINF:-1 tvg-id="tmc.fr" tvg-name="FR: TMC" tvg-logo="http://pro.netmos.ovh:6051/imgss/tmc.png" group-title="FRANCE GENERAL",FR: TMC
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2717
+#EXTINF:-1 tvg-id="traceurban.fr" tvg-name="FR: TRACE URBAN INTER" tvg-logo="http://pro.netmos.ovh:6051/img/trace-tropical.png" group-title="FRANCE GENERAL",FR: TRACE URBAN INTER
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3099
+#EXTINF:-1 tvg-id="tv5monde.fr" tvg-name="FR: TV5 MONDE" tvg-logo="http://pro.netmos.ovh:6051/img/tv5monde.png" group-title="FRANCE GENERAL",FR: TV5 MONDE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3120
+#EXTINF:-1 tvg-id="tvbreizh.fr" tvg-name="FR: TV BREIZH" tvg-logo="http://pro.netmos.ovh:6051/imgss/tvbreizh.png" group-title="FRANCE GENERAL",FR: TV BREIZH
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1078
+#EXTINF:-1 tvg-id="w9.fr" tvg-name="FR: W9 HD" tvg-logo="http://pro.netmos.ovh:6051/imgss/w9.png" group-title="FRANCE GENERAL",FR: W9 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1931
+#EXTINF:-1 tvg-id="weo.fr" tvg-name="FR: WEO" tvg-logo="http://pro.netmos.ovh:6051/img/weo-3.png" group-title="FRANCE GENERAL",FR: WEO
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/12223
+#EXTINF:-1 tvg-id="" tvg-name="FR: RMC ALERTE SECOUR" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/canalplusafrique/RMCALERTESECOURS.png" group-title="FRANCE RMC",FR: RMC ALERTE SECOUR
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/113638
+#EXTINF:-1 tvg-id="" tvg-name="FR: RMC MECANIC" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/canalplusafrique/RMCMecanicBlanc.png" group-title="FRANCE RMC",FR: RMC MECANIC
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/113639
+#EXTINF:-1 tvg-id="" tvg-name="FR: RMC MYSTERE" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/canalplusafrique/RMCMystereBlanc.png" group-title="FRANCE RMC",FR: RMC MYSTERE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/113646
+#EXTINF:-1 tvg-id="" tvg-name="FR: RMC TALK INFO" tvg-logo="" group-title="FRANCE RMC",FR: RMC TALK INFO
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/113640
+#EXTINF:-1 tvg-id="" tvg-name="FR: RMC TALK SPORT" tvg-logo="" group-title="FRANCE RMC",FR: RMC TALK SPORT
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/113644
+#EXTINF:-1 tvg-id="" tvg-name="FR: RMC WOW" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/canalplusafrique/RMCWOWBlanc.png" group-title="FRANCE RMC",FR: RMC WOW
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/113645
+#EXTINF:-1 tvg-id="rmcdecouverte.fr" tvg-name="FR: RMC DECOUVERTE" tvg-logo="http://pro.netmos.ovh:6051/imgss/rmcdecouverte.png" group-title="FRANCE RMC",FR: RMC DECOUVERTE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2728
+#EXTINF:-1 tvg-id="rmcstory.fr" tvg-name="FR: RMC STORY FHD" tvg-logo="http://pro.netmos.ovh:6051/img/rmc_story.png" group-title="FRANCE RMC",FR: RMC STORY FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156595
+#EXTINF:-1 tvg-id="rmcstory.fr" tvg-name="FR: RMC STORY HD" tvg-logo="http://pro.netmos.ovh:6051/img/rmc_story.png" group-title="FRANCE RMC",FR: RMC STORY HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2727
+#EXTINF:-1 tvg-id="" tvg-name="FR:  L'EQUIPE LIVE 2" tvg-logo="" group-title="FRANCE SPORTS",FR:  L'EQUIPE LIVE 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156619
+#EXTINF:-1 tvg-id="" tvg-name="FR:  LIGUE1+ MATCH 4 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR:  LIGUE1+ MATCH 4 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/232574
+#EXTINF:-1 tvg-id="" tvg-name="FR:  LIGUE1+ MATCH 5 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR:  LIGUE1+ MATCH 5 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/232575
+#EXTINF:-1 tvg-id="" tvg-name="FR:  LIGUE1+ MATCH 6 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR:  LIGUE1+ MATCH 6 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/232576
+#EXTINF:-1 tvg-id="" tvg-name="FR:  LIGUE1+ MATCH 7 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR:  LIGUE1+ MATCH 7 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/232577
+#EXTINF:-1 tvg-id="" tvg-name="FR:  LIGUE1+ MATCH 8 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR:  LIGUE1+ MATCH 8 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/232578
+#EXTINF:-1 tvg-id="" tvg-name="FR: CAN+ SP⚽RT 360 HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/Canal+Sport_360.png" group-title="FRANCE SPORTS",FR: CAN+ SP⚽RT 360 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239420
+#EXTINF:-1 tvg-id="" tvg-name="FR: CAN_L+FOOT" tvg-logo="http://pro.netmos.ovh:6051/img/foot24.png" group-title="FRANCE SPORTS",FR: CAN_L+FOOT
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/235213
+#EXTINF:-1 tvg-id="" tvg-name="FR: LIGUE 1+ MULTIPLEX FHD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR: LIGUE 1+ MULTIPLEX FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181686
+#EXTINF:-1 tvg-id="" tvg-name="FR: LIGUE1+ MATCH 9 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR: LIGUE1+ MATCH 9 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/232579
+#EXTINF:-1 tvg-id="" tvg-name="FR: RM SP⚽RT 1 HD" tvg-logo="http://pro.netmos.ovh:7355/images/6190b458f29ebd90aa52943e0d77781c.png" group-title="FRANCE SPORTS",FR: RM SP⚽RT 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239418
+#EXTINF:-1 tvg-id="beinsports1.fr" tvg-name="FR: BeIN SPORTS 1" tvg-logo="http://pro.netmos.ovh:6051/imgss/beinsports1.png" group-title="FRANCE SPORTS",FR: BeIN SPORTS 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/399
+#EXTINF:-1 tvg-id="beinsports2.fr" tvg-name="FR: BeIN SPORTS 2" tvg-logo="http://pro.netmos.ovh:6051/imgss/beinsports2.png" group-title="FRANCE SPORTS",FR: BeIN SPORTS 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/396
+#EXTINF:-1 tvg-id="beinsports3.fr" tvg-name="FR: BeIN SPORTS 3" tvg-logo="http://pro.netmos.ovh:6051/imgss/beinsports3.png" group-title="FRANCE SPORTS",FR: BeIN SPORTS 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/393
+#EXTINF:-1 tvg-id="beinsportsmax4.fr" tvg-name="FR: BeIN Sports Max 4" tvg-logo="http://pro.netmos.ovh:6051/img/beinsportsmax4.png" group-title="FRANCE SPORTS",FR: BeIN Sports Max 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/363
+#EXTINF:-1 tvg-id="beinsportsmax5.fr" tvg-name="FR: BeIN Sports Max 5" tvg-logo="http://pro.netmos.ovh:6051/img/beinsportsmax5.png" group-title="FRANCE SPORTS",FR: BeIN Sports Max 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/361
+#EXTINF:-1 tvg-id="beinsportsmax6.fr" tvg-name="FR: BeIN Sports Max 6" tvg-logo="http://pro.netmos.ovh:6051/img/beinsportsmax6.png" group-title="FRANCE SPORTS",FR: BeIN Sports Max 6
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/359
+#EXTINF:-1 tvg-id="beinsportsmax7.fr" tvg-name="FR: BeIN Sports Max 7" tvg-logo="http://pro.netmos.ovh:6051/img/beinsportsmax7.png" group-title="FRANCE SPORTS",FR: BeIN Sports Max 7
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/357
+#EXTINF:-1 tvg-id="beinsportsmax8.fr" tvg-name="FR: BeIN Sports Max 8" tvg-logo="http://pro.netmos.ovh:6051/img/beinsportsmax10.png" group-title="FRANCE SPORTS",FR: BeIN Sports Max 8
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/351
+#EXTINF:-1 tvg-id="beinsportsmax9.fr" tvg-name="FR: BeIN Sports Max 9" tvg-logo="http://pro.netmos.ovh:6051/img/beinsportsmax9.png" group-title="FRANCE SPORTS",FR: BeIN Sports Max 9
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/353
+#EXTINF:-1 tvg-id="canalplusfoot.fr" tvg-name="FR: CAN_L+ FOOT" tvg-logo="http://pro.netmos.ovh:6051/img/foot24.png" group-title="FRANCE SPORTS",FR: CAN_L+ FOOT
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2751
+#EXTINF:-1 tvg-id="canalpluspremierleague.fr" tvg-name="FR: CAN+ PREM⚽IER LG" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/Canal_PremierLeague.png" group-title="FRANCE SPORTS",FR: CAN+ PREM⚽IER LG
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/53854
+#EXTINF:-1 tvg-id="canalplussport.fr" tvg-name="FR: CAN_L+ SPORT" tvg-logo="http://pro.netmos.ovh:6051/imgss/canalplussport.png" group-title="FRANCE SPORTS",FR: CAN_L+ SPORT
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/168
+#EXTINF:-1 tvg-id="daznligue1.fr" tvg-name="FR:  LIGUE1+ MATCH 1 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR:  LIGUE1+ MATCH 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181687
+#EXTINF:-1 tvg-id="daznligue1m2.fr" tvg-name="FR: LIGUE1+ MATCH 2 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR: LIGUE1+ MATCH 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181688
+#EXTINF:-1 tvg-id="daznligue1m3.fr" tvg-name="FR: LIGUE1+ MATCH 3 HD" tvg-logo="https://www.lequipe.fr/_medias/img-photo-jpg/ligue-1-quelle-offre-d-abonnement-est-faite-pour-vous/1500000002258913/24:0,1176:768-1200-800-75/dc2b0.jpg" group-title="FRANCE SPORTS",FR: LIGUE1+ MATCH 3 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181689
+#EXTINF:-1 tvg-id="equidia.fr" tvg-name="FR: EQUIDIA LIVE" tvg-logo="http://pro.netmos.ovh:6051/img/equidialive.png" group-title="FRANCE SPORTS",FR: EQUIDIA LIVE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2748
+#EXTINF:-1 tvg-id="eurosport1.fr" tvg-name="FR: EUROSPORT 1" tvg-logo="http://pro.netmos.ovh:6051/img/eurosport1.png" group-title="FRANCE SPORTS",FR: EUROSPORT 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2749
+#EXTINF:-1 tvg-id="eurosport2.fr" tvg-name="FR: EUROSPORT 2" tvg-logo="http://pro.netmos.ovh:6051/img/eurosport2.png" group-title="FRANCE SPORTS",FR: EUROSPORT 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2750
+#EXTINF:-1 tvg-id="golfplus.fr" tvg-name="FR: GOLF" tvg-logo="http://pro.netmos.ovh:6051/img/golf.png" group-title="FRANCE SPORTS",FR: GOLF
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2752
+#EXTINF:-1 tvg-id="infosportplus.fr" tvg-name="FR: INFOSPORT+ HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/InfosportPlus.png" group-title="FRANCE SPORTS",FR: INFOSPORT+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/43661
+#EXTINF:-1 tvg-id="lequipe21.fr" tvg-name="FR: L'EQUIPE LIVE 1" tvg-logo="" group-title="FRANCE SPORTS",FR: L'EQUIPE LIVE 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156618
+#EXTINF:-1 tvg-id="lequipe21.fr" tvg-name="FR: L'EQUIPE" tvg-logo="http://pro.netmos.ovh:6051/img/lequipe21.png" group-title="FRANCE SPORTS",FR: L'EQUIPE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2755
+#EXTINF:-1 tvg-id="multisports6.fr" tvg-name="FR: MULTISPORTS FHD" tvg-logo="" group-title="FRANCE SPORTS",FR: MULTISPORTS FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230352
+#EXTINF:-1 tvg-id="rmcsport1.fr" tvg-name="FR: RM SP⚽RT 1 FHD" tvg-logo="http://pro.netmos.ovh:7355/images/6190b458f29ebd90aa52943e0d77781c.png" group-title="FRANCE SPORTS",FR: RM SP⚽RT 1 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/156594
+#EXTINF:-1 tvg-id="rmcsport2.fr" tvg-name="FR: RM SP⚽RT 2" tvg-logo="http://pro.netmos.ovh:6051/imgss/rmcsport2.png" group-title="FRANCE SPORTS",FR: RM SP⚽RT 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/417
+#EXTINF:-1 tvg-id="rmcsportlive13.fr" tvg-name="FR: RM SP⚽RT 3" tvg-logo="http://pro.netmos.ovh:6051/imgss/rmcsport3.png" group-title="FRANCE SPORTS",FR: RM SP⚽RT 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/414
+#EXTINF:-1 tvg-id="rmcsportlive14.fr" tvg-name="FR: RM SP⚽RT 4" tvg-logo="http://pro.netmos.ovh:6051/imgss/rmcsport4.png" group-title="FRANCE SPORTS",FR: RM SP⚽RT 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/411
+#EXTINF:-1 tvg-id="rmcsportlive5.fr" tvg-name="FR: RM SP⚽RT 5" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/RMC_Sport512.png" group-title="FRANCE SPORTS",FR: RM SP⚽RT 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/531
+#EXTINF:-1 tvg-id="rmcsportlive6.fr" tvg-name="FR: RM SP⚽RT 6" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/RMC_Sport512.png" group-title="FRANCE SPORTS",FR: RM SP⚽RT 6
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/1069
+#EXTINF:-1 tvg-id="rmcsportlive8.fr" tvg-name="FR: RM SP⚽RT 8" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/FR/RMC_Sport512.png" group-title="FRANCE SPORTS",FR: RM SP⚽RT 8
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3095
+#EXTINF:-1 tvg-id="sportenfrance.fr" tvg-name="FR: SPORT EN FRANCE" tvg-logo="https://www.sportbuzzbusiness.fr/wp-content/uploads/2025/04/sport-en-france.jpg" group-title="FRANCE SPORTS",FR: SPORT EN FRANCE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/60009
+#EXTINF:-1 tvg-id="tracesportstars.fr" tvg-name="FR: TRACE SPORT STARS FHD" tvg-logo="" group-title="FRANCE SPORTS",FR: TRACE SPORT STARS FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213993
+#EXTINF:-1 tvg-id="" tvg-name="---●★| DISNEY-FR |★●---" tvg-logo="http://pro.netmos.ovh:6051/img/fr.png" group-title="KIDS FRANCE",---●★| DISNEY-FR |★●---
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2756
+#EXTINF:-1 tvg-id="" tvg-name="ENFANT 1 FHD" tvg-logo="https://www.anpaoareeiro.com/wp-content/uploads/2024/09/istockphoto-871046604-612x612-1.jpg" group-title="KIDS FRANCE",ENFANT 1 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239643
+#EXTINF:-1 tvg-id="" tvg-name="ENFANT 2 FHD" tvg-logo="https://www.anpaoareeiro.com/wp-content/uploads/2024/09/istockphoto-871046604-612x612-1.jpg" group-title="KIDS FRANCE",ENFANT 2 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239644
+#EXTINF:-1 tvg-id="" tvg-name="ENFANT 3 FHD" tvg-logo="https://www.anpaoareeiro.com/wp-content/uploads/2024/09/istockphoto-871046604-612x612-1.jpg" group-title="KIDS FRANCE",ENFANT 3 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239645
+#EXTINF:-1 tvg-id="" tvg-name="ENFANT 4 FHD" tvg-logo="https://www.anpaoareeiro.com/wp-content/uploads/2024/09/istockphoto-871046604-612x612-1.jpg" group-title="KIDS FRANCE",ENFANT 4 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239646
+#EXTINF:-1 tvg-id="" tvg-name="ENFANT 5 FHD" tvg-logo="https://www.anpaoareeiro.com/wp-content/uploads/2024/09/istockphoto-871046604-612x612-1.jpg" group-title="KIDS FRANCE",ENFANT 5 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239647
+#EXTINF:-1 tvg-id="" tvg-name="ENFANT 6 FHD" tvg-logo="https://www.anpaoareeiro.com/wp-content/uploads/2024/09/istockphoto-871046604-612x612-1.jpg" group-title="KIDS FRANCE",ENFANT 6 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239648
+#EXTINF:-1 tvg-id="" tvg-name="ENFANT 7 FHD" tvg-logo="https://www.anpaoareeiro.com/wp-content/uploads/2024/09/istockphoto-871046604-612x612-1.jpg" group-title="KIDS FRANCE",ENFANT 7 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/239649
+#EXTINF:-1 tvg-id="" tvg-name="FR: BABY TV" tvg-logo="https://www.babytv.com/app/uploads/2019/07/logo-baby-tv-2019-main-logo.png" group-title="KIDS FRANCE",FR: BABY TV
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/106079
+#EXTINF:-1 tvg-id="" tvg-name="FR: J ONE" tvg-logo="http://pro.netmos.ovh:6051/img/j-one.png" group-title="KIDS FRANCE",FR: J ONE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3085
+#EXTINF:-1 tvg-id="" tvg-name="FR: TELETOON+ HD" tvg-logo="http://iptv.netmos.ovh/teletoonplus.png" group-title="KIDS FRANCE",FR: TELETOON+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2769
+#EXTINF:-1 tvg-id="" tvg-name="LES SIMPSONS 1 FHD" tvg-logo="https://static-media.fox.com/fmc/prod/artwork/MC-1346368/h24z28dg2iwjcbue.jpg" group-title="KIDS FRANCE",LES SIMPSONS 1 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260254
+#EXTINF:-1 tvg-id="" tvg-name="LES SIMPSONS 2 FHD" tvg-logo="https://static-media.fox.com/fmc/prod/artwork/MC-1346368/h24z28dg2iwjcbue.jpg" group-title="KIDS FRANCE",LES SIMPSONS 2 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260255
+#EXTINF:-1 tvg-id="" tvg-name="LES SIMPSONS 3 FHD" tvg-logo="https://static-media.fox.com/fmc/prod/artwork/MC-1346368/h24z28dg2iwjcbue.jpg" group-title="KIDS FRANCE",LES SIMPSONS 3 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260256
+#EXTINF:-1 tvg-id="" tvg-name="LES SIMPSONS 4 FHD" tvg-logo="https://static-media.fox.com/fmc/prod/artwork/MC-1346368/h24z28dg2iwjcbue.jpg" group-title="KIDS FRANCE",LES SIMPSONS 4 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260257
+#EXTINF:-1 tvg-id="" tvg-name="POKEMON S1/S2/S3/S4/S5" tvg-logo="https://lafrikileria.com/blog/wp-content/uploads/2024/01/curiosidades-pokemon-640x506.jpg" group-title="KIDS FRANCE",POKEMON S1/S2/S3/S4/S5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260258
+#EXTINF:-1 tvg-id="" tvg-name="POKEMON S11/S12/S13/S14/S15" tvg-logo="https://lafrikileria.com/blog/wp-content/uploads/2024/01/curiosidades-pokemon-640x506.jpg" group-title="KIDS FRANCE",POKEMON S11/S12/S13/S14/S15
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260260
+#EXTINF:-1 tvg-id="" tvg-name="POKEMON S16/S17/S18/S19/S20" tvg-logo="https://lafrikileria.com/blog/wp-content/uploads/2024/01/curiosidades-pokemon-640x506.jpg" group-title="KIDS FRANCE",POKEMON S16/S17/S18/S19/S20
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260261
+#EXTINF:-1 tvg-id="" tvg-name="POKEMON S21/S22/S23/S24/S25" tvg-logo="https://lafrikileria.com/blog/wp-content/uploads/2024/01/curiosidades-pokemon-640x506.jpg" group-title="KIDS FRANCE",POKEMON S21/S22/S23/S24/S25
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260262
+#EXTINF:-1 tvg-id="" tvg-name="POKEMON S6/S7/S8/S9/S10" tvg-logo="https://lafrikileria.com/blog/wp-content/uploads/2024/01/curiosidades-pokemon-640x506.jpg" group-title="KIDS FRANCE",POKEMON S6/S7/S8/S9/S10
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/260259
+#EXTINF:-1 tvg-id="boomerang.fr" tvg-name="FR: BOOMERANG" tvg-logo="http://pro.netmos.ovh:6051/imgss/boomerang.png" group-title="KIDS FRANCE",FR: BOOMERANG
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2757
+#EXTINF:-1 tvg-id="canalj.fr" tvg-name="FR: Canal J" tvg-logo="http://pro.netmos.ovh:6051/imgss/canalj.png" group-title="KIDS FRANCE",FR: Canal J
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3086
+#EXTINF:-1 tvg-id="cartoonnetwork.fr" tvg-name="FR: CARTOON NETWORK" tvg-logo="http://pro.netmos.ovh:6051/imgss/cartoonnetwork.png" group-title="KIDS FRANCE",FR: CARTOON NETWORK
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2758
+#EXTINF:-1 tvg-id="disneychannel.fr" tvg-name="FR: DISNEY CHANNEL" tvg-logo="http://iptv.netmos.ovh/disneychannel.png" group-title="KIDS FRANCE",FR: DISNEY CHANNEL
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2771
+#EXTINF:-1 tvg-id="disneyjunior.fr" tvg-name="FR: DISNEY JUNIOR" tvg-logo="http://pro.netmos.ovh:6051/imgss/disneyjunior.png" group-title="KIDS FRANCE",FR: DISNEY JUNIOR
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2760
+#EXTINF:-1 tvg-id="gameone.fr" tvg-name="FR: GAME ONE" tvg-logo="" group-title="KIDS FRANCE",FR: GAME ONE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2762
+#EXTINF:-1 tvg-id="gulli.fr" tvg-name="FR: GULLI" tvg-logo="http://pro.netmos.ovh:6051/imgss/gulli.png" group-title="KIDS FRANCE",FR: GULLI
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2724
+#EXTINF:-1 tvg-id="mangas.fr" tvg-name="FR: MANGA" tvg-logo="http://pro.netmos.ovh:6051/img/mangas.png" group-title="KIDS FRANCE",FR: MANGA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2763
+#EXTINF:-1 tvg-id="nickelodeon.fr" tvg-name="FR: NICKELODEON" tvg-logo="http://pro.netmos.ovh:6051/imgs/nickelodeon.png" group-title="KIDS FRANCE",FR: NICKELODEON
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2764
+#EXTINF:-1 tvg-id="nickelodeon4teen.fr" tvg-name="FR: NICKELODEON TEEN" tvg-logo="http://pro.netmos.ovh:6051/imgss/nickelodeon4teen.png" group-title="KIDS FRANCE",FR: NICKELODEON TEEN
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2765
+#EXTINF:-1 tvg-id="nickjr.fr" tvg-name="FR: NICKElODEON JUNIOR" tvg-logo="http://pro.netmos.ovh:6051/imgss/nickelodeonjunior.png" group-title="KIDS FRANCE",FR: NICKElODEON JUNIOR
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/3082
+#EXTINF:-1 tvg-id="piwi.fr" tvg-name="FR: PIWI+" tvg-logo="http://pro.netmos.ovh:6051/imgss/piwiplus.png" group-title="KIDS FRANCE",FR: PIWI+
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2766
+#EXTINF:-1 tvg-id="teletoonplus.fr" tvg-name="FR: TELETOON +1" tvg-logo="http://pro.netmos.ovh:6051/imgss/teletoonplus.png" group-title="KIDS FRANCE",FR: TELETOON +1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2768
+#EXTINF:-1 tvg-id="tiji.fr" tvg-name="FR: TIJI" tvg-logo="http://iptv.netmos.ovh/tiji.png" group-title="KIDS FRANCE",FR: TIJI
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2767
+#EXTINF:-1 tvg-id="toonami.fr" tvg-name="FR: TOONAMI" tvg-logo="http://iptv.netmos.ovh/toonami.png" group-title="KIDS FRANCE",FR: TOONAMI
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/2770
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATUR TIME FR" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATUR TIME FR
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233634
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 1" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230726
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 10" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 10
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230735
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 11" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 11
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230736
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 12" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 12
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230737
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 13" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 13
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230738
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 14" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 14
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230739
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 15" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 15
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230740
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 16" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 16
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230741
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 17" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 17
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230742
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 18" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 18
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230743
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 2" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230727
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 3" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230728
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 4" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230729
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 5" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230730
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 6" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 6
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230731
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 7" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 7
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230732
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 8" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 8
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230733
+#EXTINF:-1 tvg-id="" tvg-name="Discovery+ 9" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",Discovery+ 9
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230734
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] Animal Planet" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] Animal Planet
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233930
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] DMAX" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] DMAX
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233933
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] Discovery Channel" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] Discovery Channel
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233929
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] Discovery History" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] Discovery History
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233935
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] Discovery Science" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] Discovery Science
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233932
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] Discovery Turbo" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] Discovery Turbo
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233940
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] Food Network" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] Food Network
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233934
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] ID" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] ID
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233936
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] Really" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] Really
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233931
+#EXTINF:-1 tvg-id="" tvg-name="[DiscoveryTV+] TLC" tvg-logo="https://m.media-amazon.com/images/I/714taEPoQoL.png" group-title="DISCOVERY+",[DiscoveryTV+] TLC
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233939
+#EXTINF:-1 tvg-id="" tvg-name="CA: LOVE NATURE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",CA: LOVE NATURE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233537
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY NATURE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",DE: SKY NATURE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233539
+#EXTINF:-1 tvg-id="" tvg-name="NL: LOVE NATURE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",NL: LOVE NATURE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233541
+#EXTINF:-1 tvg-id="" tvg-name="---●★| BEIN SPORTS F |★●---" tvg-logo="" group-title="B. SPORTS F",---●★| BEIN SPORTS F |★●---
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/166014
+#EXTINF:-1 tvg-id="beinsports1.qa" tvg-name="AR: BEIN SPORTS 1 HD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports1ar.png" group-title="B. SPORTS F",AR: BEIN SPORTS 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78797
+#EXTINF:-1 tvg-id="beinsports1.qa" tvg-name="AR: BeIN SPORTS 1 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports1ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 1 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28262
+#EXTINF:-1 tvg-id="beinsports1.qa" tvg-name="AR: BeIN SPORTS 1 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports1ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 1 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217222
+#EXTINF:-1 tvg-id="beinsports1.qa" tvg-name="AR: BeIN SPORTS 1 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports1ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 1 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28242
+#EXTINF:-1 tvg-id="beinsports2.qa" tvg-name="AR: BEIN SPORTS 2 HD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports2ar.png" group-title="B. SPORTS F",AR: BEIN SPORTS 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78798
+#EXTINF:-1 tvg-id="beinsports2.qa" tvg-name="AR: BeIN SPORTS 2 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports2ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 2 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28263
+#EXTINF:-1 tvg-id="beinsports2.qa" tvg-name="AR: BeIN SPORTS 2 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports2ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 2 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217223
+#EXTINF:-1 tvg-id="beinsports2.qa" tvg-name="AR: BeIN SPORTS 2 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports2ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 2 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28243
+#EXTINF:-1 tvg-id="beinsports3.qa" tvg-name="AR: BEIN SPORTS 3 HD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports3ar.png" group-title="B. SPORTS F",AR: BEIN SPORTS 3 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78799
+#EXTINF:-1 tvg-id="beinsports3.qa" tvg-name="AR: BeIN SPORTS 3 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports3ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 3 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28264
+#EXTINF:-1 tvg-id="beinsports3.qa" tvg-name="AR: BeIN SPORTS 3 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports3ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 3 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217224
+#EXTINF:-1 tvg-id="beinsports3.qa" tvg-name="AR: BeIN SPORTS 3 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports3ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 3 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28244
+#EXTINF:-1 tvg-id="beinsports4.qa" tvg-name="AR: BEIN SPORTS 4 HD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports4ar.png" group-title="B. SPORTS F",AR: BEIN SPORTS 4 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78800
+#EXTINF:-1 tvg-id="beinsports4.qa" tvg-name="AR: BeIN SPORTS 4 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports4ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 4 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28265
+#EXTINF:-1 tvg-id="beinsports4.qa" tvg-name="AR: BeIN SPORTS 4 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports4ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 4 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217225
+#EXTINF:-1 tvg-id="beinsports4.qa" tvg-name="AR: BeIN SPORTS 4 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports4ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 4 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28245
+#EXTINF:-1 tvg-id="beinsports5.qa" tvg-name="AR: BEIN SPORTS 5 HD" tvg-logo="http://pro.netmos.ovh:7355/images/f9f60b2042862d449fdbac16b2a7e65f.png" group-title="B. SPORTS F",AR: BEIN SPORTS 5 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78801
+#EXTINF:-1 tvg-id="beinsports5.qa" tvg-name="AR: BeIN SPORTS 5 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports5ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 5 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217226
+#EXTINF:-1 tvg-id="beinsports5.qa" tvg-name="AR: BeIN SPORTS 5 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports5ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 5 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28246
+#EXTINF:-1 tvg-id="beinsports6.qa" tvg-name="AR: BEIN SPORTS 6 HD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports6ar.png" group-title="B. SPORTS F",AR: BEIN SPORTS 6 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78802
+#EXTINF:-1 tvg-id="beinsports6.qa" tvg-name="AR: BeIN SPORTS 6 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports6ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 6 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28267
+#EXTINF:-1 tvg-id="beinsports6.qa" tvg-name="AR: BeIN SPORTS 6 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports6ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 6 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217227
+#EXTINF:-1 tvg-id="beinsports6.qa" tvg-name="AR: BeIN SPORTS 6 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports6ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 6 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28247
+#EXTINF:-1 tvg-id="beinsports7.qa" tvg-name="AR: BEIN SPORTS 7 HD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports7ar.png" group-title="B. SPORTS F",AR: BEIN SPORTS 7 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78803
+#EXTINF:-1 tvg-id="beinsports7.qa" tvg-name="AR: BeIN SPORTS 7 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports7ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 7 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217228
+#EXTINF:-1 tvg-id="beinsports7.qa" tvg-name="AR: BeIN SPORTS 7 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports7ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 7 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/28248
+#EXTINF:-1 tvg-id="beinsports8.qa" tvg-name="AR: BEIN SPORTS 8 HD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports8ar.png" group-title="B. SPORTS F",AR: BEIN SPORTS 8 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78804
+#EXTINF:-1 tvg-id="beinsports8.qa" tvg-name="AR: BeIN SPORTS 8 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports8ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 8 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78786
+#EXTINF:-1 tvg-id="beinsports8.qa" tvg-name="AR: BeIN SPORTS 8 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports8ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 8 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217229
+#EXTINF:-1 tvg-id="beinsports8.qa" tvg-name="AR: BeIN SPORTS 8 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports8ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 8 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78792
+#EXTINF:-1 tvg-id="beinsports9.qa" tvg-name="AR: BEIN SPORTS 9 HD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports9ar.png" group-title="B. SPORTS F",AR: BEIN SPORTS 9 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78805
+#EXTINF:-1 tvg-id="beinsports9.qa" tvg-name="AR: BeIN SPORTS 9 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports9ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 9 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78787
+#EXTINF:-1 tvg-id="beinsports9.qa" tvg-name="AR: BeIN SPORTS 9 H 265" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports9ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 9 H 265
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217230
+#EXTINF:-1 tvg-id="beinsports9.qa" tvg-name="AR: BeIN SPORTS 9 SD" tvg-logo="http://pro.netmos.ovh:6051/img/beinsports9ar.png" group-title="B. SPORTS F",AR: BeIN SPORTS 9 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78793
+#EXTINF:-1 tvg-id="beinsportsglobal.qa" tvg-name="BeIN SPORTS GLOBAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRItJ0fGBMirmU-rKoUyeakFCdYvQPuPrRGiQ&s" group-title="B. SPORTS F",BeIN SPORTS GLOBAL
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/231677
+#EXTINF:-1 tvg-id="beinsportsnews.qa" tvg-name="AR: Be News HD*" tvg-logo="https://assets.bein.com/bmg/2022/11/NEWS_Channel_Full_Color.jpg" group-title="B. SPORTS F",AR: Be News HD*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/166015
+#EXTINF:-1 tvg-id="beinsportsxtra1.qa" tvg-name="AR: BEIN SPORTS XTRA 1 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/bein/xtra1.png" group-title="B. SPORTS F",AR: BEIN SPORTS XTRA 1 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78788
+#EXTINF:-1 tvg-id="beinsportsxtra1.qa" tvg-name="AR: BEIN SPORTS XTRA 1 HD " tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/bein/xtra1.png" group-title="B. SPORTS F",AR: BEIN SPORTS XTRA 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78806
+#EXTINF:-1 tvg-id="beinsportsxtra2.qa" tvg-name="AR: BEIN SPORTS XTRA 2 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/bein/xtra2.png" group-title="B. SPORTS F",AR: BEIN SPORTS XTRA 2 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78789
+#EXTINF:-1 tvg-id="beinsportsxtra2.qa" tvg-name="AR: BEIN SPORTS XTRA 2 HD " tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/bein/xtra2.png" group-title="B. SPORTS F",AR: BEIN SPORTS XTRA 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/78807
+#EXTINF:-1 tvg-id="" tvg-name="AR:  FOX MOVIES ACTION" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/bein/BEIN.FOX.HD.png" group-title="BEIN MOVIES",AR:  FOX MOVIES ACTION
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/25477
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN Fatafeat" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.FATAFEAT.png" group-title="BEIN MOVIES",AR: BEIN Fatafeat
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/96063
+#EXTINF:-1 tvg-id="" tvg-name="AR: Bein boxoffice 1" tvg-logo="" group-title="BEIN MOVIES",AR: Bein boxoffice 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/183105
+#EXTINF:-1 tvg-id="" tvg-name="AR: Bein boxoffice 2" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/2.png" group-title="BEIN MOVIES",AR: Bein boxoffice 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/61099
+#EXTINF:-1 tvg-id="" tvg-name="AR: Bein boxoffice 3" tvg-logo="" group-title="BEIN MOVIES",AR: Bein boxoffice 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/183106
+#EXTINF:-1 tvg-id="" tvg-name="AR: FOX LIFE HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/Fox_life_it.png" group-title="BEIN MOVIES",AR: FOX LIFE HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/55324
+#EXTINF:-1 tvg-id="" tvg-name="AR: beIN GOURMET" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.GOURMET.png" group-title="BEIN MOVIES",AR: beIN GOURMET
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/10155
+#EXTINF:-1 tvg-id="aljazeeradocumentary.qa" tvg-name="AR: BEIN JEEM" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.jeem.png" group-title="BEIN MOVIES",AR: BEIN JEEM
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/96060
+#EXTINF:-1 tvg-id="bbcearthenglish.qa" tvg-name="AR: BEIN BBC EARTH" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.BBCEarth.png" group-title="BEIN MOVIES",AR: BEIN BBC EARTH
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/96066
+#EXTINF:-1 tvg-id="beindrama.qa" tvg-name="AR: beIN DRAMA 1" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.DRAMA1.png" group-title="BEIN MOVIES",AR: beIN DRAMA 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/12366
+#EXTINF:-1 tvg-id="beinmovies1.qa" tvg-name="AR: beIN MOVIES 1 HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.MOVIES1.PREMIERE.png" group-title="BEIN MOVIES",AR: beIN MOVIES 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/10148
+#EXTINF:-1 tvg-id="beinmovies2.qa" tvg-name="AR: beIN MOVIES 2 ACTION" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.MOVIES2.ACTION.png" group-title="BEIN MOVIES",AR: beIN MOVIES 2 ACTION
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/10150
+#EXTINF:-1 tvg-id="beinmovies3.qa" tvg-name="AR: beIN MOVIES 3 DRAMA" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.MOVIES3.DRAMA.png" group-title="BEIN MOVIES",AR: beIN MOVIES 3 DRAMA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/10151
+#EXTINF:-1 tvg-id="beinmovies4.qa" tvg-name="AR: beIN MOVIES 4 FAMILY" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.MOVIES4.FAMILY.png" group-title="BEIN MOVIES",AR: beIN MOVIES 4 FAMILY
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/25476
+#EXTINF:-1 tvg-id="beinseries1.qa" tvg-name="AR: beIN Series 1 HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.SERIES1.png" group-title="BEIN MOVIES",AR: beIN Series 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/10152
+#EXTINF:-1 tvg-id="beinseries2.qa" tvg-name="AR: beIN Series 2 HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.SERIES2.png" group-title="BEIN MOVIES",AR: beIN Series 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/10153
+#EXTINF:-1 tvg-id="bejunior.qa" tvg-name="AR: beIN Junior" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Bein.Entertainment/bein.JUNIOR.png" group-title="BEIN MOVIES",AR: beIN Junior
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/10154
+#EXTINF:-1 tvg-id="natgeo.qa" tvg-name="AR: BEIN NAT GEO" tvg-logo="http://pro.netmos.ovh:6051/img/nationalgeographic.png" group-title="BEIN MOVIES",AR: BEIN NAT GEO
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/96055
+#EXTINF:-1 tvg-id="" tvg-name="PL: POLSAT VIASAT NATURE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",PL: POLSAT VIASAT NATURE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233542
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DOUMENTARY HD 1" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Netflix/netflix.png" group-title="NETFLIX DOUMENTARY",NETFLIX DOUMENTARY HD 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214625
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DOUMENTARY HD 2" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Netflix/netflix.png" group-title="NETFLIX DOUMENTARY",NETFLIX DOUMENTARY HD 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214626
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DOUMENTARY HD 3" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Netflix/netflix.png" group-title="NETFLIX DOUMENTARY",NETFLIX DOUMENTARY HD 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214627
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DOUMENTARY HD 4" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Netflix/netflix.png" group-title="NETFLIX DOUMENTARY",NETFLIX DOUMENTARY HD 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214628
+#EXTINF:-1 tvg-id="" tvg-name="NETFLIX DOUMENTARY HD 5" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Netflix/netflix.png" group-title="NETFLIX DOUMENTARY",NETFLIX DOUMENTARY HD 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214629
+#EXTINF:-1 tvg-id="" tvg-name="HALA ACTION 1 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",HALA ACTION 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109103
+#EXTINF:-1 tvg-id="" tvg-name="HALA ACTION 2 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",HALA ACTION 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109104
+#EXTINF:-1 tvg-id="" tvg-name="HALA ARABI 1 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",HALA ARABI 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109100
+#EXTINF:-1 tvg-id="" tvg-name="HALA ARABI 2 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",HALA ARABI 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109101
+#EXTINF:-1 tvg-id="" tvg-name="HALA ZAMAN HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",HALA ZAMAN HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109102
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 01+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 01+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109121
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 02+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 02+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109122
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 03+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 03+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109123
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 04+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 04+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109124
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 05+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 05+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109125
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 06+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 06+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109126
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 07+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 07+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109127
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 08+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 08+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109128
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 09+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 09+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109129
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 10+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 10+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109130
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 11+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 11+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109131
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 12+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 12+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109132
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 13+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 13+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109133
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 14+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 14+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109134
+#EXTINF:-1 tvg-id="" tvg-name="Home Cinema 15+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",Home Cinema 15+ HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109135
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 1 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109143
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 10 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 10 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109152
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 11 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 11 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109153
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 12 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 12 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109154
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 2 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109144
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 3 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 3 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109145
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 4 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 4 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109146
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 5 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 5 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109147
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 6 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 6 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109148
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 7 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 7 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109149
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 8 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 8 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109150
+#EXTINF:-1 tvg-id="" tvg-name="MY Cinema 9 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",MY Cinema 9 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109151
+#EXTINF:-1 tvg-id="" tvg-name="SONY Action 1 4k (256)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",SONY Action 1 4k (256)
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109138
+#EXTINF:-1 tvg-id="" tvg-name="SONY Action 2 4k (256)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",SONY Action 2 4k (256)
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109139
+#EXTINF:-1 tvg-id="" tvg-name="SONY Arabic 1 4k (256)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",SONY Arabic 1 4k (256)
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109136
+#EXTINF:-1 tvg-id="" tvg-name="SONY Arabic 2 4k (256)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",SONY Arabic 2 4k (256)
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109137
+#EXTINF:-1 tvg-id="" tvg-name="SONY Horror  4k (256)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",SONY Horror  4k (256)
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109140
+#EXTINF:-1 tvg-id="" tvg-name="SONY Kids 1 4k (256)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",SONY Kids 1 4k (256)
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109141
+#EXTINF:-1 tvg-id="" tvg-name="SONY Kids 2 4k (256)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zZEddzw2EA50utZQShD-vXvdOr2VG54wAQ&s" group-title="24 CIMA",SONY Kids 2 4k (256)
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/109142
+#EXTINF:-1 tvg-id="" tvg-name="5 KIDS" tvg-logo="https://pbs.twimg.com/media/DWQDqJBVoAEhMU8.jpg" group-title="KIDS ARABE",5 KIDS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217387
+#EXTINF:-1 tvg-id="" tvg-name="AR: Al MAJD Rawda" tvg-logo="https://pbs.twimg.com/profile_images/539825690455969792/3v9M9y2x_400x400.jpeg" group-title="KIDS ARABE",AR: Al MAJD Rawda
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/43421
+#EXTINF:-1 tvg-id="" tvg-name="AR: Atfal & mawaheb" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.enfant.mawahed.png" group-title="KIDS ARABE",AR: Atfal & mawaheb
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/11275
+#EXTINF:-1 tvg-id="" tvg-name="AR: BARAEEM TV" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.Baraem.png" group-title="KIDS ARABE",AR: BARAEEM TV
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/9771
+#EXTINF:-1 tvg-id="" tvg-name="AR: HODHOD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.HodHodArabic.png" group-title="KIDS ARABE",AR: HODHOD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/11276
+#EXTINF:-1 tvg-id="" tvg-name="AR: Jeem" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.jeem.png" group-title="KIDS ARABE",AR: Jeem
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/36407
+#EXTINF:-1 tvg-id="" tvg-name="AR: KARAMEESH" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.KARAMEESH.png" group-title="KIDS ARABE",AR: KARAMEESH
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/769
+#EXTINF:-1 tvg-id="" tvg-name="AR: MAJID" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.Majid.png" group-title="KIDS ARABE",AR: MAJID
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/9813
+#EXTINF:-1 tvg-id="" tvg-name="AR: SPACETOON" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.Spacetoon.png" group-title="KIDS ARABE",AR: SPACETOON
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/11271
+#EXTINF:-1 tvg-id="" tvg-name="AR: TAHA" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.TAHA.png" group-title="KIDS ARABE",AR: TAHA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/11274
+#EXTINF:-1 tvg-id="" tvg-name="AR: TOYOR ALJANAH" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.Toyour.El.Jannah.png" group-title="KIDS ARABE",AR: TOYOR ALJANAH
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/767
+#EXTINF:-1 tvg-id="" tvg-name="AR: أبطال التايتنز انطلقوا" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/teen.titans200.png" group-title="KIDS ARABE",AR: أبطال التايتنز انطلقوا
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/164681
+#EXTINF:-1 tvg-id="" tvg-name="AR: أوكتونوتس" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/octonauts.png" group-title="KIDS ARABE",AR: أوكتونوتس
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/53266
+#EXTINF:-1 tvg-id="" tvg-name="AR: ترو ومملكة قوس قزح" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/True_and_the_Rainbow_Kingdom.png" group-title="KIDS ARABE",AR: ترو ومملكة قوس قزح
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/53255
+#EXTINF:-1 tvg-id="" tvg-name="AR: سبونج بوب" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/spngebob.png" group-title="KIDS ARABE",AR: سبونج بوب
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/52309
+#EXTINF:-1 tvg-id="" tvg-name="AR: سمبا" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/simba100.png" group-title="KIDS ARABE",AR: سمبا
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/160410
+#EXTINF:-1 tvg-id="" tvg-name="AR: سوبا ستريكاس" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/supa.strikas.png" group-title="KIDS ARABE",AR: سوبا ستريكاس
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/54224
+#EXTINF:-1 tvg-id="" tvg-name="AR: عالم غامبول المدهش" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/gumballrond.png" group-title="KIDS ARABE",AR: عالم غامبول المدهش
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/162382
+#EXTINF:-1 tvg-id="" tvg-name="AR: غريزي و الليمنغز" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/grizzy.png" group-title="KIDS ARABE",AR: غريزي و الليمنغز
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/51889
+#EXTINF:-1 tvg-id="" tvg-name="AR: مدار وراشد" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/Madar.and.Rashed.circul.50.png" group-title="KIDS ARABE",AR: مدار وراشد
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/160173
+#EXTINF:-1 tvg-id="" tvg-name="AR: مغامرات ساسوكي" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/sasouki100.png" group-title="KIDS ARABE",AR: مغامرات ساسوكي
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/160126
+#EXTINF:-1 tvg-id="" tvg-name="AR: ميراكولوس" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/miraculous100.png" group-title="KIDS ARABE",AR: ميراكولوس
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/160409
+#EXTINF:-1 tvg-id="" tvg-name="AR: هايدي" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/haidi48.png" group-title="KIDS ARABE",AR: هايدي
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/160382
+#EXTINF:-1 tvg-id="" tvg-name="AR: واحة اوسكار" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/oscar.png" group-title="KIDS ARABE",AR: واحة اوسكار
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/51915
+#EXTINF:-1 tvg-id="" tvg-name="MARAIA KIDS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM1N4leybWDkAEN84CJNZTyNL-NnMvnbquoQ&s" group-title="KIDS ARABE",MARAIA KIDS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217386
+#EXTINF:-1 tvg-id="" tvg-name="MASHA AND THE BEAR" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/masha.png" group-title="KIDS ARABE",MASHA AND THE BEAR
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217390
+#EXTINF:-1 tvg-id="" tvg-name="MR BEAN" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/mrbean.png" group-title="KIDS ARABE",MR BEAN
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217396
+#EXTINF:-1 tvg-id="" tvg-name="PAW Patrol 1" tvg-logo="https://www.shutterstock.com/image-photo/carnikava-latvia-07092024-paw-patrol-260nw-2572355437.jpg" group-title="KIDS ARABE",PAW Patrol 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217398
+#EXTINF:-1 tvg-id="" tvg-name="TOM AND JERRY 1" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/tom.png" group-title="KIDS ARABE",TOM AND JERRY 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217388
+#EXTINF:-1 tvg-id="" tvg-name="|AR| Shaun the Sheep" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/ship.png" group-title="KIDS ARABE",|AR| Shaun the Sheep
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/66014
+#EXTINF:-1 tvg-id="" tvg-name="|AR| Tom & Jerry 5" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/tom.png" group-title="KIDS ARABE",|AR| Tom & Jerry 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/66013
+#EXTINF:-1 tvg-id="" tvg-name="|AR| أغاني طيور الجنة" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/jana.png" group-title="KIDS ARABE",|AR| أغاني طيور الجنة
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/66420
+#EXTINF:-1 tvg-id="" tvg-name="|AR| السنافر" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/sanfour.png" group-title="KIDS ARABE",|AR| السنافر
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/65925
+#EXTINF:-1 tvg-id="" tvg-name="|AR| بن 10" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/ben10.png" group-title="KIDS ARABE",|AR| بن 10
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/65926
+#EXTINF:-1 tvg-id="" tvg-name="|AR| دوريات المخلاب" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/mkh.png" group-title="KIDS ARABE",|AR| دوريات المخلاب
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/65927
+#EXTINF:-1 tvg-id="" tvg-name="|AR| سبونج بوب" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/spngebob.png" group-title="KIDS ARABE",|AR| سبونج بوب
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/65924
+#EXTINF:-1 tvg-id="" tvg-name="|AR| ماشا والدب" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/masha.png" group-title="KIDS ARABE",|AR| ماشا والدب
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/65923
+#EXTINF:-1 tvg-id="" tvg-name="|AR| مستر بين" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/mrbean.png" group-title="KIDS ARABE",|AR| مستر بين
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/66028
+#EXTINF:-1 tvg-id="babytv.qa" tvg-name="AR: TOYOR BABY" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/KIDS.toyour.baby.png" group-title="KIDS ARABE",AR: TOYOR BABY
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/768
+#EXTINF:-1 tvg-id="mbc3.ae" tvg-name="AR: MBC 3 HD" tvg-logo="http://pro.netmos.ovh:6051/img/mbc3.png" group-title="KIDS ARABE",AR: MBC 3 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/721
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATUR TIME EN 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATUR TIME EN 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233635
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATUR TIME EN 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATUR TIME EN 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233636
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATUR TIME EN 4K" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATUR TIME EN 4K
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233637
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATURE ARABIYA HD 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATURE ARABIYA HD 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214620
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATURE ARABIYA HD 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATURE ARABIYA HD 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214621
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATURE ARABIYA HD 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATURE ARABIYA HD 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214622
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATURE ARABIYA HD 4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATURE ARABIYA HD 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214623
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATURE ARABIYA HD 5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE NATURE ARABIYA HD 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214624
+#EXTINF:-1 tvg-id="" tvg-name="LOVE WILD NATUR EN 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",LOVE WILD NATUR EN 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233638
+#EXTINF:-1 tvg-id="" tvg-name="Love Nature 4K" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",Love Nature 4K
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233941
+#EXTINF:-1 tvg-id="" tvg-name="MAYZENTV 4K" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",MAYZENTV 4K
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233943
+#EXTINF:-1 tvg-id="" tvg-name="Museum 4K" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",Museum 4K
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233942
+#EXTINF:-1 tvg-id="" tvg-name="Travel XP 4K" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",Travel XP 4K
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233944
+#EXTINF:-1 tvg-id="" tvg-name="USA: Love Nature" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",USA: Love Nature
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233543
+#EXTINF:-1 tvg-id="" tvg-name=" QUEST EN HD 11" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA", QUEST EN HD 11
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233937
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 1" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214606
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 10" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 10
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214615
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 2" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214607
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 3" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214608
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 4" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214609
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 5" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214610
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 6" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 6
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214611
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 7" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 7
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214612
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 8" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 8
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214613
+#EXTINF:-1 tvg-id="" tvg-name="Quest Arabiya HD 9" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Arabiya HD 9
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214614
+#EXTINF:-1 tvg-id="" tvg-name="Quest Red EN HD 12" tvg-logo="http://pro.netmos.ovh:6051/imgs/quest.jpeg" group-title="QUEST ARABIYA",Quest Red EN HD 12
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233938
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KASS 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/52507
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KASS 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/52508
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KASS 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/53840
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",AL-KASS 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/53841
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Al-Kass 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/159120
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",DUBAI SPORT 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230823
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",DUBAI SPORT 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/740
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",DUBAI SPORT 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/42994
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Nile SPORT
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230810
+#EXTINF:-1 group-title="عرب سبورت" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",onTIME_SPORT
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/230805
+#EXTINF:-1 tvg-id="" tvg-name="BG: VIASAT NATURE" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",BG: VIASAT NATURE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233536
+#EXTINF:-1 tvg-id="" tvg-name="MBC TOONS KIDS HD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/MBC/mbc.1.png" group-title="KIDS ARABE",MBC TOONS KIDS HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/216273
+#EXTINF:-1 tvg-id="mbc3.ae" tvg-name="AR: MBC 3 HD" tvg-logo="http://pro.netmos.ovh:6051/img/mbc3.png" group-title="KIDS ARABE",AR: MBC 3 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/721
+#EXTINF:-1 tvg-id="" tvg-name="AL YAWM HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",AL YAWM HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221149
+#EXTINF:-1 tvg-id="" tvg-name="ANIMAL PLANET -HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",ANIMAL PLANET -HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221150
+#EXTINF:-1 tvg-id="" tvg-name="FOX LIFE HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",FOX LIFE HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221152
+#EXTINF:-1 tvg-id="" tvg-name="NAT GEO WILD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",NAT GEO WILD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221153
+#EXTINF:-1 tvg-id="" tvg-name="OSN AL FANN" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN AL FANN
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179918
+#EXTINF:-1 tvg-id="" tvg-name="OSN AL SAFWA" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN AL SAFWA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179917
+#EXTINF:-1 tvg-id="" tvg-name="OSN ALFA MUSALSALAT 01" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN ALFA MUSALSALAT 01
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179921
+#EXTINF:-1 tvg-id="" tvg-name="OSN ALFA MUSALSALAT 02" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN ALFA MUSALSALAT 02
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179928
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART AFLAM 01" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN ART AFLAM 01
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179943
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART AFLAM 02" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN ART AFLAM 02
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179942
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART CINEMA" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN ART CINEMA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179934
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART HEKAYAT 01" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN ART HEKAYAT 01
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179936
+#EXTINF:-1 tvg-id="" tvg-name="OSN ART HEKAYAT 02" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN ART HEKAYAT 02
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179930
+#EXTINF:-1 tvg-id="" tvg-name="OSN Alfa Alyoum HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Alfa Alyoum HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221154
+#EXTINF:-1 tvg-id="" tvg-name="OSN Alfa Cinema 1 HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Alfa Cinema 1 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221155
+#EXTINF:-1 tvg-id="" tvg-name="OSN Alfa Cinema 2 HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Alfa Cinema 2 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221156
+#EXTINF:-1 tvg-id="" tvg-name="OSN Alfa Music Now HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Alfa Music Now HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221157
+#EXTINF:-1 tvg-id="" tvg-name="OSN CINEMA 1" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN CINEMA 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179932
+#EXTINF:-1 tvg-id="" tvg-name="OSN CINEMA 2" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN CINEMA 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179916
+#EXTINF:-1 tvg-id="" tvg-name="OSN Discovry ID" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Discovry ID
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221162
+#EXTINF:-1 tvg-id="" tvg-name="OSN Disney Junior HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Disney Junior HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221163
+#EXTINF:-1 tvg-id="" tvg-name="OSN E! HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN E! HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221165
+#EXTINF:-1 tvg-id="" tvg-name="OSN MOVIES ACTION" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN MOVIES ACTION
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179907
+#EXTINF:-1 tvg-id="" tvg-name="OSN MOVIES CRIME" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN MOVIES CRIME
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179908
+#EXTINF:-1 tvg-id="" tvg-name="OSN MOVIES ONE" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN MOVIES ONE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179909
+#EXTINF:-1 tvg-id="" tvg-name="OSN Moonbug Kids" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Moonbug Kids
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221173
+#EXTINF:-1 tvg-id="" tvg-name="OSN News HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN News HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221175
+#EXTINF:-1 tvg-id="" tvg-name="OSN SERIES COMEDY" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN SERIES COMEDY
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179922
+#EXTINF:-1 tvg-id="" tvg-name="OSN SERRIES PRIME" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN SERRIES PRIME
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221178
+#EXTINF:-1 tvg-id="" tvg-name="OSN STAR WORLD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN STAR WORLD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179939
+#EXTINF:-1 tvg-id="" tvg-name="OSN Series FHD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Series FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221177
+#EXTINF:-1 tvg-id="" tvg-name="OSN TLC" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN TLC
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179912
+#EXTINF:-1 tvg-id="" tvg-name="OSN WWE" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN WWE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/182795
+#EXTINF:-1 tvg-id="" tvg-name="Osn E!" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",Osn E!
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221164
+#EXTINF:-1 tvg-id="" tvg-name="Osn H2" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",Osn H2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221168
+#EXTINF:-1 tvg-id="" tvg-name="Osn MOVIES DISNEY HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",Osn MOVIES DISNEY HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221148
+#EXTINF:-1 tvg-id="" tvg-name="Osn NEWS" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",Osn NEWS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221174
+#EXTINF:-1 tvg-id="" tvg-name="Osn Series 1" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",Osn Series 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221176
+#EXTINF:-1 tvg-id="" tvg-name="STAR MOVIES.HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",STAR MOVIES.HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221179
+#EXTINF:-1 tvg-id="OSN Art Aflam 1" tvg-name=" OSN box office 1" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN", OSN box office 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/67634
+#EXTINF:-1 tvg-id="discovery.ae" tvg-name="OSN Discovery HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Discovery HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221159
+#EXTINF:-1 tvg-id="discovery.ae" tvg-name="Osn DISCOVERY" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",Osn DISCOVERY
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221158
+#EXTINF:-1 tvg-id="discoveryid.ae" tvg-name="OSN Discovery SC HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Discovery SC HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221161
+#EXTINF:-1 tvg-id="discoveryid.ae" tvg-name="Osn Discovery Sc" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",Osn Discovery Sc
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221160
+#EXTINF:-1 tvg-id="mbcaction.ae" tvg-name="FOX ACTION MOVIES" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",FOX ACTION MOVIES
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221151
+#EXTINF:-1 tvg-id="nationalgeographicabudhabiae" tvg-name="OSN Nat Geographic" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Nat Geographic
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/67630
+#EXTINF:-1 tvg-id="osncomedyae" tvg-name="OSN MOVIES COMEDY" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN MOVIES COMEDY
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179927
+#EXTINF:-1 tvg-id="osnkidsae" tvg-name="OSN KIDS ZONE" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN KIDS ZONE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179926
+#EXTINF:-1 tvg-id="osnkidsae" tvg-name="OSN KIDS" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN KIDS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179937
+#EXTINF:-1 tvg-id="osnmoviesae" tvg-name="OSN MOVIES HOLLYWOOD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN MOVIES HOLLYWOOD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179933
+#EXTINF:-1 tvg-id="osnmoviesfamilyae" tvg-name="OSN Family HD" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN Family HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/221167
+#EXTINF:-1 tvg-id="osnmoviesremiereae" tvg-name="OSN MOVIES PREMIERE" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN MOVIES PREMIERE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179931
+#EXTINF:-1 tvg-id="osnshowcaseae" tvg-name="OSN SHOWCASE" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN SHOWCASE
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179938
+#EXTINF:-1 tvg-id="osnyahalaae" tvg-name="OSN YA HALA BIL ARABI" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN YA HALA BIL ARABI
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179920
+#EXTINF:-1 tvg-id="osnyahalaae" tvg-name="OSN YA HALA" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN YA HALA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179924
+#EXTINF:-1 tvg-id="osnyahalacinimaae" tvg-name="OSN YA HALA  AFLAM" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN YA HALA  AFLAM
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179919
+#EXTINF:-1 tvg-id="starmovies.qa" tvg-name="OSN NICKTOONS" tvg-logo="http://pro.netmos.ovh:7355/images/657e67db8e0357b6062a8a349104656f.png" group-title="OSN",OSN NICKTOONS
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/179915
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID AFLAM 2*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID AFLAM 2*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213428
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID BOLLYWOOD 2*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID BOLLYWOOD 2*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213431
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID CINEMA  AR1*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID CINEMA  AR1*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213429
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID CINEMA*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID CINEMA*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213432
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID COMEDY 1*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID COMEDY 1*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213433
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID COMEDY 2*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID COMEDY 2*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213434
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID DOCUMENTARY 1*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID DOCUMENTARY 1*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213437
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID DRAMA 1*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID DRAMA 1*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213439
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID DRAMA 2*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID DRAMA 2*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213440
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID FAMILY 2*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID FAMILY 2*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213442
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID HORROR 2*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID HORROR 2*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213444
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID Movies 3*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID Movies 3*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213417
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID Movies 5*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID Movies 5*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213419
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID Movies 6*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID Movies 6*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213420
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID Salman Khan in" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID Salman Khan in
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213465
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID Shah Rukh Khan in" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID Shah Rukh Khan in
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213466
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID THRILLER 1*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID THRILLER 1*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213449
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID THRILLER 2*" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID THRILLER 2*
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213450
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID سعاد حسني" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID سعاد حسني
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213458
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID عبد الحليم" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID عبد الحليم
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213460
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID محمـــد سعـد" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID محمـــد سعـد
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213463
+#EXTINF:-1 tvg-id="" tvg-name="AR: SHAHID محمود المليجي" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",AR: SHAHID محمود المليجي
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/213464
+#EXTINF:-1 tvg-id="" tvg-name="Goal Zone" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid/Game.zone.png" group-title="SHAHID VIP",Goal Zone
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233764
+#EXTINF:-1 tvg-id="" tvg-name="Movies Thriller" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/movies_thriller.png" group-title="SHAHID VIP",Movies Thriller
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/70833
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID Action 1" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",SHAHID Action 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108780
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID Action 2" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",SHAHID Action 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108781
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID DRAMA" tvg-logo="" group-title="SHAHID VIP",SHAHID DRAMA
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108772
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID Movie 1" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",SHAHID Movie 1
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108774
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID Movie 2" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",SHAHID Movie 2
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108775
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID Movie 3" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",SHAHID Movie 3
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108776
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID Movie 4" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",SHAHID Movie 4
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108777
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID Movie 5" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",SHAHID Movie 5
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108778
+#EXTINF:-1 tvg-id="" tvg-name="SHAHID Movie 6" tvg-logo="https://img.utdstc.com/icon/d26/5b9/d265b9a4de922be62b95617c28500c017eb1ec6d5d1993bb717ded28f67bb423:200" group-title="SHAHID VIP",SHAHID Movie 6
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/108779
+#EXTINF:-1 tvg-id="" tvg-name="UNBEATEN " tvg-logo="https://shahid.mbc.net/mediaObject/ce621de1-9a3e-4d0f-87bd-2927ffc30d3b?height=auto&width=288&croppingPoint=&version=1&type=webp" group-title="SHAHID VIP",UNBEATEN
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/71253
+#EXTINF:-1 tvg-id="" tvg-name="افلام" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/Aflam1.png" group-title="SHAHID VIP",افلام
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/70891
+#EXTINF:-1 tvg-id="" tvg-name="السورية" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid/sourya.png" group-title="SHAHID VIP",السورية
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233693
+#EXTINF:-1 tvg-id="" tvg-name="العاصوف" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid/Al.Asouf.png" group-title="SHAHID VIP",العاصوف
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233690
+#EXTINF:-1 tvg-id="" tvg-name="الكبير اوي" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid.AlKabeer.Awi.png" group-title="SHAHID VIP",الكبير اوي
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/48727
+#EXTINF:-1 tvg-id="" tvg-name="اللعبة" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid/the.game.png" group-title="SHAHID VIP",اللعبة
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233688
+#EXTINF:-1 tvg-id="" tvg-name="باب الحارة" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/Bab-Alhara.png" group-title="SHAHID VIP",باب الحارة
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/48728
+#EXTINF:-1 tvg-id="" tvg-name="جاك العلم" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid/jak.el.maalem.png" group-title="SHAHID VIP",جاك العلم
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233689
+#EXTINF:-1 tvg-id="" tvg-name="طاش" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid/Tash.png" group-title="SHAHID VIP",طاش
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233691
+#EXTINF:-1 tvg-id="" tvg-name="طرب" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid/tarab.png" group-title="SHAHID VIP",طرب
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233692
+#EXTINF:-1 tvg-id="" tvg-name="فيروز" tvg-logo="https://shahid.mbc.net/mediaObject/b731f966-55cb-4b6d-a326-9521cbea9f93?height=auto&width=288&croppingPoint=&version=1&type=webp" group-title="SHAHID VIP",فيروز
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/214068
+#EXTINF:-1 tvg-id="" tvg-name="كامل العدد" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/shahid/kamel.el.adad.png" group-title="SHAHID VIP",كامل العدد
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233687
+#EXTINF:-1 tvg-id="" tvg-name="مرايا" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=webp" group-title="SHAHID VIP",مرايا
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/100980
+#EXTINF:-1 tvg-id="" tvg-name="مسرح مصر" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/Masrah.Masr.png" group-title="SHAHID VIP",مسرح مصر
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/70705
+#EXTINF:-1 tvg-id="Shahid Movies HD" tvg-name="Movies Action" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/shahed/movies_action.png" group-title="SHAHID VIP",Movies Action
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/70880
+#EXTINF:-1 tvg-id="" tvg-name="UK: SKY NATURE VIP" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZQV9RLkBCrfqR64Sox8E-UvhWW_x5DvzKBw&s" group-title="LOVE NATURE ARABIYA",UK: SKY NATURE VIP
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/233544
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN AFLAM 01 FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN AFLAM 01 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181678
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN AFLAM 02 FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN AFLAM 02 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181679
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN ATFAL FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN ATFAL FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181681
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 01 FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 01 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181660
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 01 HD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 01 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181661
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 01 SD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 01 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181662
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 02 FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 02 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181663
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 02 HD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 02 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181664
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 02 SD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 02 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181665
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 03 FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 03 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181666
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 03 HD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 03 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181667
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 03 SD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 03 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181668
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 04 FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 04 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181669
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 04 HD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 04 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181670
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 04 SD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 04 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181671
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 05 FHD" tvg-logo="http://pro.netmos.ovh:7355/TIMESHIFTPRINCE46982/UIGWDKH7792710HDVAJ7804/182868" group-title="ALWAN",ALWAN SPORT 05 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181672
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 05 HD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 05 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181673
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 05 SD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 05 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181674
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 06 FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 06 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181675
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 06 HD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 06 HD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181676
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 06 SD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN SPORT 06 SD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181677
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN TURKEY FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",ALWAN TURKEY FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181683
+#EXTINF:-1 tvg-id="" tvg-name="Alwan Alwathaeqye FHD" tvg-logo="https://i2.wp.com/almuheet.net/wp-content/uploads/%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9.jpg" group-title="ALWAN",Alwan Alwathaeqye FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/181680
+#EXTINF:-1 tvg-id="" tvg-name="ALWAN SPORT 01 FHD" tvg-logo="http://pro.netmos.ovh:6051/img/tsawer/Kids/tom.png" group-title="KIDS ARABE",ALWAN SPORT 01 FHD
+http://pro.netmos.ovh:7355/MMTVO89S7DY7CNV7SD/P7HIDSPCN580WXH90/217389
