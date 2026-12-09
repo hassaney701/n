@@ -1,31 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="ARENA SPORT 1 HKURD (HR)" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_1_HD.png" group-title="ARENA Sport HR",ARENA SPORT 1 HKURD (HR)
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/79789
-#EXTINF:-1 tvg-name="ARENA SPORT 1 HKURD (SR)" group-title="ARENA Premium",ARENA SPORT 1 HKURD (SR)
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/79785
-#EXTINF:-1 tvg-name="ARENA SPORT 10 HD HR" group-title="ARENA Sport HR",ARENA SPORT 10 HD HR
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/192165
-#EXTINF:-1 tvg-name="ARENA SPORT 2 HKURD (HR)" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_2_HD.png" group-title="ARENA Sport HR",ARENA SPORT 2 HKURD (HR)
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/79790
-#EXTINF:-1 tvg-name="ARENA SPORT 2 HKURD (SR)" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_2_HD.png" group-title="ARENA Premium",ARENA SPORT 2 HKURD (SR)
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/79786
-#EXTINF:-1 tvg-name="ARENA SPORT 3 HKURD (HR)" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_3_HD..png" group-title="ARENA Sport HR",ARENA SPORT 3 HKURD (HR)
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/79791
-#EXTINF:-1 tvg-name="ARENA SPORT 3 HKURD (SR)" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_3_HD..png" group-title="ARENA Premium",ARENA SPORT 3 HKURD (SR)
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/79787
-#EXTINF:-1 tvg-name="ARENA SPORT 4 HKURD (HR)" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_4_HD.png" group-title="ARENA Sport HR",ARENA SPORT 4 HKURD (HR)
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/79792
-#EXTINF:-1 tvg-name="ARENA SPORT 6 HD HR" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_6_HD.png" group-title="ARENA Sport HR",ARENA SPORT 6 HD HR
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/192161
-#EXTINF:-1 tvg-name="ARENA SPORT 7 HD HR" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_7_HD..png" group-title="ARENA Sport HR",ARENA SPORT 7 HD HR
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/192162
-#EXTINF:-1 tvg-name="ARENA SPORT 8 HD HR" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_8_HD.png" group-title="ARENA Sport HR",ARENA SPORT 8 HD HR
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/192163
-#EXTINF:-1 tvg-name="ARENA SPORT 9 HD HR" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/ARENA_SPORT_9_HD..png" group-title="ARENA Sport HR",ARENA SPORT 9 HD HR
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/192164
-#EXTINF:-1 tvg-name="ARENA SPORT PREMIUM 1 FHD BACKUP" group-title="ARENA Premium",ARENA SPORT PREMIUM 1 FHD BACKUP
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/678198
-#EXTINF:-1 tvg-name="ARENA SPORT PREMIUM 2 FHD BACKUP" group-title="ARENA Premium",ARENA SPORT PREMIUM 2 FHD BACKUP
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/678199
-#EXTINF:-1 tvg-name="NOVA SPORT" tvg-logo="http://vodkom.com:25461/Logo/EXYU.SPORTS/NOVA_SPORT_HD.png" group-title="GR_ NOVA",NOVA SPORT
-http://sansatplus.net:88/FwJQIryMZEzC2oz/ocbSXlTckwnoPRQ/192157
+#EXTINF:-1 group-title="No Group" tvg-logo="https://www.kurdsat.tv/images/logofull.png",KURDSAT TV HD
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 group-title="No Group",AlTERNATIVE SHARAY TV
+https://hlspackager.akamaized.net/live/DB/ALTERNATIVE_SHORAI_TV/HLS/ALTERNATIVE_SHORAI_TV-avc1_1500000=10001.m3u8
+#EXTINF:-1 group-title="No Group",CIRA TV HD
+https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
+#EXTINF:-1 group-title="No Group",NUÇÊ TV
+https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
+#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Real MadridTV
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 tvg-logo="https://g.top4top.io/p_3472tumn95.jpg" group-title="MBC",MBC MASR 2
+https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
