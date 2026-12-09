@@ -1,23 +1,45 @@
 #EXTM3U
-#EXTINF:-1 group-title="TV mix",VIP Comedy HD
-http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
-#EXTINF:-1 group-title="TV mix",VIP Megahit HD
-http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
-#EXTINF:-1 group-title="TV mix",VIP Premiere HD
-http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8
-#EXTINF:-1 group-title="TV mix",VIP Serial HD
-http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
-#EXTINF:-1 group-title="Viju",Viju TV 1000
-http://46.53.200.153:7777/play/TV_1000/index.m3u8
-#EXTINF:-1 group-title="Viju",Viju TV1000 Romantica HD
-http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
-#EXTINF:-1 group-title="Viju",viju Explore
-http://46.53.200.153:7777/play/a01i/index.m3u8
-#EXTINF:-1 group-title="Viju",viju History
-http://46.53.200.153:7777/play/a01j/index.m3u8
-#EXTINF:-1 group-title="Viju",viju Nature
-http://46.53.200.153:7777/play/a01k/index.m3u8
-#EXTINF:-1 group-title="Viju",viju Sport
-http://46.53.200.153:7777/play/a01m/index.m3u8
-#EXTINF:-1 tvg-name="viju TV1000 novella HD (1080p)" tvg-logo="https://www.cableman.ru/sites/default/files/viju_TV1000_%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0_color_rgb_02%20%281%29.png" group-title="Viju",viju TV1000 novella HD (1080p)
-http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
+#EXTINF:-1 tvg-name="DAZN SERIE A 1" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/DAZN/DAZN.png" group-title="DAZN IT",DAZN SERIE A 1
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1025547&extension=ts&play_token=pfLVQ48ZzG
+#EXTINF:-1 tvg-name="DAZN SERIE A 10" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/DAZN/DAZN.png" group-title="DAZN IT",DAZN SERIE A 10
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1025538&extension=ts&play_token=8fMFsdOEpc
+#EXTINF:-1 tvg-name="DAZN SERIE A 2" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/DAZN/DAZN.png" group-title="DAZN IT",DAZN SERIE A 2
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1025546&extension=ts&play_token=qn9cJPcuui
+#EXTINF:-1 tvg-name="DAZN SERIE A 3" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/DAZN/DAZN.png" group-title="DAZN IT",DAZN SERIE A 3
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1025545&extension=ts&play_token=vw5HHjkLwG
+#EXTINF:-1 tvg-name="DAZN SERIE A 5" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/DAZN/DAZN.png" group-title="DAZN IT",DAZN SERIE A 5
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1025543&extension=ts&play_token=qgvDY8WM3c
+#EXTINF:-1 tvg-name="DAZN SERIE A 6" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/DAZN/DAZN.png" group-title="DAZN IT",DAZN SERIE A 6
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1025542&extension=ts&play_token=kuPuQGAcrl
+#EXTINF:-1 tvg-name="DAZN SERIE A 7" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/DAZN/DAZN.png" group-title="DAZN IT",DAZN SERIE A 7
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1025541&extension=ts&play_token=3j71fuJhld
+#EXTINF:-1 tvg-name="DAZN SERIE A 9" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/DAZN/DAZN.png" group-title="DAZN IT",DAZN SERIE A 9
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1025539&extension=ts&play_token=QADirKNj1t
+#EXTINF:-1 tvg-name="TNT SPORTS 1 SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="UK_ TNT Sport",TNT SPORTS 1 SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1311948&extension=ts&play_token=VxykeP0Dvs
+#EXTINF:-1 tvg-name="TNT SPORTS 2 SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="UK_ TNT Sport",TNT SPORTS 2 SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1311950&extension=ts&play_token=V30fQ5LRzL
+#EXTINF:-1 tvg-name="TNT SPORTS 3 SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="UK_ TNT Sport",TNT SPORTS 3 SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1311951&extension=ts&play_token=fjfbBtw8pU
+#EXTINF:-1 tvg-name="TNT SPORTS 4 SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="UK_ TNT Sport",TNT SPORTS 4 SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1311952&extension=ts&play_token=lFPMGy1PPS
+#EXTINF:-1 tvg-name="TNT SPORTS 5 SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="UK_ TNT Sport",TNT SPORTS 5 SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1311953&extension=ts&play_token=14qp8RZiU7
+#EXTINF:-1 tvg-name="TNT SPORTS 6 SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="UK_ TNT Sport",TNT SPORTS 6 SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1311954&extension=ts&play_token=SIZSUlNIKx
+#EXTINF:-1 tvg-name="TNT SPORTS 8 SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="UK_ TNT Sport",TNT SPORTS 8 SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1311956&extension=ts&play_token=ZAQ12Llma9
+#EXTINF:-1 tvg-name="TNT SPORTS 9 SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="UK_ TNT Sport",TNT SPORTS 9 SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1311957&extension=ts&play_token=Zexc7PXH9j
+#EXTINF:-1 tvg-name="UFC 24/7 8K" tvg-logo="http://picon.tivi-ott.net:25461/picon/USA/ufc.png" group-title="UK_ UFC",UFC 24/7 8K
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=828041&extension=ts&play_token=scm1rtD3xK
+#EXTINF:-1 tvg-name="UFC FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/UFC.png" group-title="UK_ UFC",UFC FHD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1312821&extension=ts&play_token=1hMIURmHrY
+#EXTINF:-1 tvg-name="UFC HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/UFC.png" group-title="UK_ UFC",UFC HD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1312832&extension=ts&play_token=LFhtbm9btX
+#EXTINF:-1 tvg-name="UFC HEVC FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/UFC.png" group-title="UK_ UFC",UFC HEVC FHD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1312807&extension=ts&play_token=epnwEDmkBO
+#EXTINF:-1 tvg-name="UFC HEVC FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/UFC.png" group-title="UK_ UFC",UFC HEVC FHD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1312809&extension=ts&play_token=eajvtcpna0
+#EXTINF:-1 tvg-name="UFC SD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/UFC.png" group-title="UK_ UFC",UFC SD
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:78:65:78&stream=1312840&extension=ts&play_token=I0MBRizDZB
