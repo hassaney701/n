@@ -1,13 +1,349 @@
 #EXTM3U
-#EXTINF:-1 group-title="No Group" tvg-logo="https://www.kurdsat.tv/images/logofull.png",KURDSAT TV HD
-https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 group-title="No Group",AlTERNATIVE SHARAY TV
-https://hlspackager.akamaized.net/live/DB/ALTERNATIVE_SHORAI_TV/HLS/ALTERNATIVE_SHORAI_TV-avc1_1500000=10001.m3u8
-#EXTINF:-1 group-title="No Group",CIRA TV HD
-https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
-#EXTINF:-1 group-title="No Group",NUÇÊ TV
-https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
-#EXTINF:-1 group-title="الرياضية" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",Real MadridTV
-https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
-#EXTINF:-1 tvg-logo="https://g.top4top.io/p_3472tumn95.jpg" group-title="MBC",MBC MASR 2
-https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1 HD FR" group-title="beIN Sport_ FR",beIN Sports 1 HD FR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2499/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 2 HD US" group-title="ESPN_ US",ESPN 2 HD US
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19155/index.m3u8
+#EXTINF:-1 tvg-name="ESPN HD US" group-title="ESPN_ US",ESPN HD US
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19156/index.m3u8
+#EXTINF:-1 tvg-name="Fox Sports 506 HD AU" group-title="FOX Sport_ AU",Fox Sports 506 HD AU
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19143/index.m3u8
+#EXTINF:-1 tvg-name="Fox Sports Racing US" group-title="FOX Sport_ US",Fox Sports Racing US
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19144/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ FR" group-title="CANAL+ FR",Canal+ FR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6005/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ HD FR" group-title="CANAL+ FR",Canal+ HD FR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6007/index.m3u8
+#EXTINF:-1 tvg-name="Spor Smart 2 HD TR" group-title="TR_ Spor Smart",Spor Smart 2 HD TR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19073/index.m3u8
+#EXTINF:-1 tvg-name="Spor Smart HD TR" group-title="TR_ Spor Smart",Spor Smart HD TR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20060/index.m3u8
+#EXTINF:-1 tvg-name="TRT Spor FHD TR" group-title="TR_ TRT Spor",TRT Spor FHD TR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19068/index.m3u8
+#EXTINF:-1 tvg-name="TRT Spor TR" group-title="TR_ TRT Spor",TRT Spor TR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19067/index.m3u8
+#EXTINF:-1 tvg-name="Tivibu Spor 1 HD TR" group-title="TR_ Tivibu Spor",Tivibu Spor 1 HD TR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19074/index.m3u8
+#EXTINF:-1 tvg-name="MS Sport HD DE" group-title="DE_ MS Sport",MS Sport HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31343/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport 1 HD DE" group-title="DE_ Sky Sport",Sky Sport 1 HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19028/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport 2 HD DE" group-title="DE_ Sky Sport",Sky Sport 2 HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2479/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport 5 HD DE" group-title="DE_ Sky Sport",Sky Sport 5 HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19032/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Austria 2 HD DE" group-title="DE_ Sky Sport",Sky Sport Austria 2 HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6113/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Bundesliga 5 HD DE" group-title="DE_ Sky Sport",Sky Sport Bundesliga 5 HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7237/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Bundesliga 7 HD DE" group-title="DE_ Sky Sport",Sky Sport Bundesliga 7 HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7239/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Bundesliga 8 HD DE" group-title="DE_ Sky Sport",Sky Sport Bundesliga 8 HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7240/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport F1 FHD DE" group-title="DE_ Sky Sport",Sky Sport F1 FHD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/10079/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport F1 HD DE" group-title="DE_ Sky Sport",Sky Sport F1 HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19022/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Golf HD DE" group-title="DE_ Sky Sport",Sky Sport Golf HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5043/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Mix HD DE" group-title="DE_ Sky Sport",Sky Sport Mix HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5039/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport News HD DE" group-title="DE_ Sky Sport",Sky Sport News HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2477/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Premier League HD DE" group-title="DE_ Sky Sport",Sky Sport Premier League HD DE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5042/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport 24 FHD IT" group-title="IT_ Sky Sport",Sky Sport 24 FHD IT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19107/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Calcio HD IT" group-title="IT_ Sky Sport",Sky Sport Calcio HD IT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19113/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport F1 HD IT" group-title="IT_ Sky Sport",Sky Sport F1 HD IT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19105/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport MotoGP HD IT" group-title="IT_ Sky Sport",Sky Sport MotoGP HD IT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19133/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Arena HD IT" group-title="IT_ Sky",Sky Sport Arena HD IT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19128/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 1 HD NL" group-title="ESPN_ NL",ESPN 1 HD NL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19201/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 3 HD NL" group-title="ESPN_ NL",ESPN 3 HD NL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19203/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 3 HD NL" group-title="NL_ Ziggo",Ziggo Sport 3 HD NL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2559/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Action HD 50 UK" group-title="UK_ Sky",Sky Sports Action HD 50 UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9155/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Action HD UK" group-title="UK_ Sky",Sky Sports Action HD UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7340/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Cricket HD UK" group-title="UK_ Sky",Sky Sports Cricket HD UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7343/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Football HD 50 UK" group-title="UK_ Sky",Sky Sports Football HD 50 UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9289/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Mix HD 50 UK" group-title="UK_ Sky",Sky Sports Mix HD 50 UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9310/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports News HD 50 UK" group-title="UK_ Sky",Sky Sports News HD 50 UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9314/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Premier League HD 50 UK" group-title="UK_ Sky",Sky Sports Premier League HD 50 UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9334/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Premier League HD UK" group-title="UK_ Sky",Sky Sports Premier League HD UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7335/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Racing HD 50 UK" group-title="UK_ Sky",Sky Sports Racing HD 50 UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/9335/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Racing HD UK" group-title="UK_ Sky",Sky Sports Racing HD UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7341/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ 360 HD PL" group-title="CANAL+ PL",Canal+ 360 HD PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6105/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Film HD PL" group-title="CANAL+ PL",Canal+ Film HD PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6101/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Kuchnia PL" group-title="CANAL+ PL",Canal+ Kuchnia PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7302/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Seriale HD PL" group-title="CANAL+ PL",Canal+ Seriale HD PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6104/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Sport 2 HD PL" group-title="CANAL+ PL",Canal+ Sport 2 HD PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6099/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Sport 5 HD PL" group-title="CANAL+ PL",Canal+ Sport 5 HD PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2519/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Sport HD PL" group-title="CANAL+ PL",Canal+ Sport HD PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6098/index.m3u8
+#EXTINF:-1 tvg-name="Eleven Sports 1 4K PL" group-title="PL_ Eleven Sport",Eleven Sports 1 4K PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20068/index.m3u8
+#EXTINF:-1 tvg-name="Eleven Sports 1 HD PL" group-title="PL_ Eleven Sport",Eleven Sports 1 HD PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2518/index.m3u8
+#EXTINF:-1 tvg-name="Eleven Sports 2 HD PL" group-title="PL_ Eleven Sport",Eleven Sports 2 HD PL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2517/index.m3u8
+#EXTINF:-1 tvg-name="TV3 Sport SE" group-title="SE_ Sport",TV3 Sport SE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/12100/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 1 HD SE" group-title="SE_ Sport",TV4 Sport Live 1 HD SE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/12036/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 2 HD SE" group-title="SE_ Sport",TV4 Sport Live 2 HD SE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/12037/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 4 HD SE" group-title="SE_ Sport",TV4 Sport Live 4 HD SE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/12039/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Football SE" group-title="SE_ V Sport",V Sport Football SE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/11110/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Motor SE" group-title="SE_ V Sport",V Sport Motor SE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/12104/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Vinter SE" group-title="SE_ V Sport",V Sport Vinter SE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/11111/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 1" group-title="VIP",ViP Sport 1
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20099/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 11" group-title="VIP",ViP Sport 11
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20101/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 12" group-title="VIP",ViP Sport 12
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20102/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 13" group-title="VIP",ViP Sport 13
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31674/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 14" group-title="VIP",ViP Sport 14
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31675/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 15" group-title="VIP",ViP Sport 15
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31676/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 16" group-title="VIP",ViP Sport 16
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31677/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 17" group-title="VIP",ViP Sport 17
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31678/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 2" group-title="VIP",ViP Sport 2
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20103/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 3" group-title="VIP",ViP Sport 3
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20104/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 4" group-title="VIP",ViP Sport 4
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20105/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 5" group-title="VIP",ViP Sport 5
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20106/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 6" group-title="VIP",ViP Sport 6
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20107/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 7" group-title="VIP",ViP Sport 7
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20108/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 8" group-title="VIP",ViP Sport 8
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20109/index.m3u8
+#EXTINF:-1 tvg-name="ViP Sport 9" group-title="VIP",ViP Sport 9
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20110/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 1 FHD PT" group-title="PT_ SportTV",Sport TV 1 FHD PT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31942/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 1 HD PT" group-title="PT_ SportTV",Sport TV 1 HD PT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2525/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 2 HD PT" group-title="PT_ SportTV",Sport TV 2 HD PT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2526/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 3 FHD PT" group-title="PT_ SportTV",Sport TV 3 FHD PT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31944/index.m3u8
+#EXTINF:-1 tvg-name="Sport TV 6 FHD PT" group-title="PT_ SportTV",Sport TV 6 FHD PT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31947/index.m3u8
+#EXTINF:-1 tvg-name="Star Sports 1 IN" group-title="IN_ Star Sport",Star Sports 1 IN
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2508/index.m3u8
+#EXTINF:-1 tvg-name="Star Sports 2 IN" group-title="IN_ Star Sport",Star Sports 2 IN
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2507/index.m3u8
+#EXTINF:-1 tvg-name="ESPNews US" group-title="TV mix",ESPNews US
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19154/index.m3u8
+#EXTINF:-1 tvg-name="Arena Premium 1 HD RS" group-title="ARENA Premium",Arena Premium 1 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31599/index.m3u8
+#EXTINF:-1 tvg-name="Arena Premium 2 HD RS" group-title="ARENA Premium",Arena Premium 2 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31600/index.m3u8
+#EXTINF:-1 tvg-name="Arena Premium 3 HD RS" group-title="ARENA Premium",Arena Premium 3 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31601/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 1 FHD HR" group-title="ARENA Sport HR",Arena Sport 1 FHD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7263/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 2 FHD HR" group-title="ARENA Sport HR",Arena Sport 2 FHD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7264/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 3 FHD HR" group-title="ARENA Sport HR",Arena Sport 3 FHD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7265/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 4 FHD HR" group-title="ARENA Sport HR",Arena Sport 4 FHD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7266/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 4 HD HR" group-title="ARENA Sport HR",Arena Sport 4 HD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7332/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 5 FHD HR" group-title="ARENA Sport HR",Arena Sport 5 FHD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7267/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 5 HD HR" group-title="ARENA Sport HR",Arena Sport 5 HD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7333/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 6 FHD HR" group-title="ARENA Sport HR",Arena Sport 6 FHD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7268/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 6 HD HR" group-title="ARENA Sport HR",Arena Sport 6 HD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7334/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 1 FHD RS" group-title="ARENA Sport SR",Arena Sport 1 FHD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2550/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 1 HD RS" group-title="ARENA Sport SR",Arena Sport 1 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31602/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 4 HD RS" group-title="ARENA Sport SR",Arena Sport 4 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31605/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 5 HD RS" group-title="ARENA Sport SR",Arena Sport 5 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31606/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 6 HD RS" group-title="ARENA Sport SR",Arena Sport 6 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31607/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 7 HD RS" group-title="ARENA Sport SR",Arena Sport 7 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31608/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 8 HD RS" group-title="ARENA Sport SR",Arena Sport 8 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31609/index.m3u8
+#EXTINF:-1 tvg-name="Arena Sport 9 HD RS" group-title="ARENA Sport SR",Arena Sport 9 HD RS
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31610/index.m3u8
+#EXTINF:-1 tvg-name="Tring Sport 1 HD AL" group-title="AL_ Tring Sport",Tring Sport 1 HD AL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31563/index.m3u8
+#EXTINF:-1 tvg-name="Tring Sport 3 HD AL" group-title="AL_ Tring Sport",Tring Sport 3 HD AL
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31565/index.m3u8
+#EXTINF:-1 tvg-name="Diema Sport 3 HD BG" group-title="BG_ Sport",Diema Sport 3 HD BG
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31917/index.m3u8
+#EXTINF:-1 tvg-name="BOX SR Sport 2 Live 4K HDR" group-title="BOX",BOX SR Sport 2 Live 4K HDR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31551/index.m3u8
+#EXTINF:-1 tvg-name="BOX SR Sport 4K HDR" group-title="BOX",BOX SR Sport 4K HDR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31455/index.m3u8
+#EXTINF:-1 tvg-name="Cytavision Sports 2 GR" group-title="GR_ Cytavision",Cytavision Sports 2 GR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31573/index.m3u8
+#EXTINF:-1 tvg-name="Sport Klub 1 HD HR" group-title="HR_ Sport Klub",Sport Klub 1 HD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7269/index.m3u8
+#EXTINF:-1 tvg-name="Sport Klub 3 HD HR" group-title="HR_ Sport Klub",Sport Klub 3 HD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7271/index.m3u8
+#EXTINF:-1 tvg-name="Sport Klub 4 HD HR" group-title="HR_ Sport Klub",Sport Klub 4 HD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7272/index.m3u8
+#EXTINF:-1 tvg-name="Sport Klub 7 HD HR" group-title="HR_ Sport Klub",Sport Klub 7 HD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7275/index.m3u8
+#EXTINF:-1 tvg-name="Sport Klub 8 HD HR" group-title="HR_ Sport Klub",Sport Klub 8 HD HR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/7276/index.m3u8
+#EXTINF:-1 tvg-name="ČT sport HD CZ" group-title="JOJ Sport",ČT sport HD CZ
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2551/index.m3u8
+#EXTINF:-1 tvg-name="Best4Sport HD LV" group-title="LV_ Best4Sport",Best4Sport HD LV
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/18016/index.m3u8
+#EXTINF:-1 tvg-name="Go3 Sport 1 HD EE" group-title="LV_ Go3 Sport",Go3 Sport 1 HD EE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/18000/index.m3u8
+#EXTINF:-1 tvg-name="Go3 Sport 2 HD EE" group-title="LV_ Go3 Sport",Go3 Sport 2 HD EE
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/18001/index.m3u8
+#EXTINF:-1 tvg-name="Go3 Sport 2 HD LT" group-title="LV_ Go3 Sport",Go3 Sport 2 HD LT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6418/index.m3u8
+#EXTINF:-1 tvg-name="Go3 Sport 2 HD LV" group-title="LV_ Go3 Sport",Go3 Sport 2 HD LV
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/18012/index.m3u8
+#EXTINF:-1 tvg-name="Go3 Sport 3 HD LV" group-title="LV_ Go3 Sport",Go3 Sport 3 HD LV
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6408/index.m3u8
+#EXTINF:-1 tvg-name="Go3 Sport Open HD LV" group-title="LV_ Go3 Sport",Go3 Sport Open HD LV
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/18025/index.m3u8
+#EXTINF:-1 tvg-name="Magenta Sport 1 HD GR" group-title="Magenta Sport",Magenta Sport 1 HD GR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31578/index.m3u8
+#EXTINF:-1 tvg-name="Magenta Sport 3 HD GR" group-title="Magenta Sport",Magenta Sport 3 HD GR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31581/index.m3u8
+#EXTINF:-1 tvg-name="Magenta Sport 4 HD GR" group-title="Magenta Sport",Magenta Sport 4 HD GR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31582/index.m3u8
+#EXTINF:-1 tvg-name="Magenta Sport 6 HD GR" group-title="Magenta Sport",Magenta Sport 6 HD GR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31584/index.m3u8
+#EXTINF:-1 tvg-name="Magenta Sport 7 HD GR" group-title="Magenta Sport",Magenta Sport 7 HD GR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31585/index.m3u8
+#EXTINF:-1 tvg-name="Magenta Sport 8 HD GR" group-title="Magenta Sport",Magenta Sport 8 HD GR
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31586/index.m3u8
+#EXTINF:-1 tvg-name="DIGI Sport 1 HD RO" group-title="RO_ DIGI Sport",DIGI Sport 1 HD RO
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2523/index.m3u8
+#EXTINF:-1 tvg-name="Sport Extra HD RO" group-title="RO_ Sport EXTRA",Sport Extra HD RO
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31595/index.m3u8
+#EXTINF:-1 tvg-name="BOX SportCast Live 1 HD" group-title="RU_ SportCast",BOX SportCast Live 1 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20166/index.m3u8
+#EXTINF:-1 tvg-name="BOX SportCast Live 3 HD" group-title="RU_ SportCast",BOX SportCast Live 3 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20168/index.m3u8
+#EXTINF:-1 tvg-name="BOX SportCast Live 4 HD" group-title="RU_ SportCast",BOX SportCast Live 4 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20169/index.m3u8
+#EXTINF:-1 tvg-name="BOX SportCast Live 5 HD" group-title="RU_ SportCast",BOX SportCast Live 5 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20170/index.m3u8
+#EXTINF:-1 tvg-name="BOX SportCast Live 6 HD" group-title="RU_ SportCast",BOX SportCast Live 6 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31648/index.m3u8
+#EXTINF:-1 tvg-name="BOX SportCast Live 7 HD" group-title="RU_ SportCast",BOX SportCast Live 7 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31649/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 1 FHD" group-title="RU_ Матч",Матч! Футбол 1 FHD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2407/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 1 HD 50 orig" group-title="RU_ Матч",Матч! Футбол 1 HD 50 orig
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5072/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 1 HD 50" group-title="RU_ Матч",Матч! Футбол 1 HD 50
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/10015/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 1 HD" group-title="RU_ Матч",Матч! Футбол 1 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/222/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 1" group-title="RU_ Матч",Матч! Футбол 1
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/124/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 2 HD 50" group-title="RU_ Матч",Матч! Футбол 2 HD 50
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/10027/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 2 HD" group-title="RU_ Матч",Матч! Футбол 2 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/211/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 3 HD 50 orig" group-title="RU_ Матч",Матч! Футбол 3 HD 50 orig
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5071/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 3 HD 50" group-title="RU_ Матч",Матч! Футбол 3 HD 50
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/10016/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 3 HD" group-title="RU_ Матч",Матч! Футбол 3 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/206/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 3" group-title="RU_ Матч",Матч! Футбол 3
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/522/index.m3u8
+#EXTINF:-1 tvg-name="Окко Спорт HD" group-title="RU_ Окко",Окко Спорт HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20138/index.m3u8
+#EXTINF:-1 tvg-name="Megogo Спорт HD" group-title="RU_ Спорт",Megogo Спорт HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31612/index.m3u8
+#EXTINF:-1 tvg-name="Суспільне Спорт FHD UA" group-title="RU_ Спорт",Суспільне Спорт FHD UA
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31751/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports 1 HD" group-title="SETANTA",Setanta Sports 1 HD
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/271/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports 2 HD orig" group-title="SETANTA",Setanta Sports 2 HD orig
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6542/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports 2" group-title="SETANTA",Setanta Sports 2
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6544/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports 1 FHD KZ" group-title="SETANTA_ KZ",Setanta Sports 1 FHD KZ
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/20065/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports FHD UA" group-title="SETANTA_ UA",Setanta Sports FHD UA
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/272/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports HD UA orig" group-title="SETANTA_ UA",Setanta Sports HD UA orig
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/15183/index.m3u8
+#EXTINF:-1 tvg-name="Setanta Sports+ FHD UA" group-title="SETANTA_ UA",Setanta Sports+ FHD UA
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5068/index.m3u8
+#EXTINF:-1 tvg-name="Viju+ Sport HD orig" group-title="Viju",Viju+ Sport HD orig
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/5065/index.m3u8
+#EXTINF:-1 tvg-name="Viju+ Sport" group-title="Viju",Viju+ Sport
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/160/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 1 FHD UK" group-title="UK_ TNT Sport",TNT Sports 1 FHD UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2505/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 1 HD UK" group-title="UK_ TNT Sport",TNT Sports 1 HD UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/6566/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 4 HD UK" group-title="UK_ TNT Sport",TNT Sports 4 HD UK
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/19054/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 1 Bar HD ES" group-title="DAZN LALIGA",DAZN 1 Bar HD ES
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31831/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 2 Bar HD ES" group-title="DAZN LALIGA",DAZN 2 Bar HD ES
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31832/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 3 Bar HD ES" group-title="DAZN LALIGA",DAZN 3 Bar HD ES
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31861/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 4 Bar HD ES" group-title="DAZN LALIGA",DAZN 4 Bar HD ES
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31862/index.m3u8
+#EXTINF:-1 tvg-name="DAZN LaLiga HD ES" group-title="DAZN LALIGA",DAZN LaLiga HD ES
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31856/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 3 HD PT" group-title="DAZN PT",DAZN 3 HD PT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31956/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 5 FHD PT" group-title="DAZN PT",DAZN 5 FHD PT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/2535/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 5 HD PT" group-title="DAZN PT",DAZN 5 HD PT
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31958/index.m3u8
+#EXTINF:-1 tvg-name="M+ Deportes 2 HD ES" group-title="ES_ M+ Deportes",M+ Deportes 2 HD ES
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31835/index.m3u8
+#EXTINF:-1 tvg-name="M+ Deportes HD ES" group-title="ES_ M+ Deportes",M+ Deportes HD ES
+http://71f76191.ucomist.net/iptv/PG8B9X5CD3K8XH/31830/index.m3u8
