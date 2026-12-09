@@ -1,33 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="(FHD REPUESTO) M+ LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_LALIGA_TV_NEW.png" group-title="ES_ M+ LALIGA",(FHD REPUESTO) M+ LALIGA
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/57362
-#EXTINF:-1 tvg-name="(FHD REPUESTO) M+ LIGA DE CAMPEONES" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Liga_de_Campeones.png" group-title="ES_ M+ LIGA",(FHD REPUESTO) M+ LIGA DE CAMPEONES
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/57363
-#EXTINF:-1 tvg-name="(FHD) M+ LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_LALIGA_TV_NEW.png" group-title="ES_ M+ LALIGA",(FHD) M+ LALIGA
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/54532
-#EXTINF:-1 tvg-name="(FHD) M+ LIGA DE CAMPEONES 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Liga_de_Campeones_2.png" group-title="ES_ M+ LIGA",(FHD) M+ LIGA DE CAMPEONES 2
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/5663
-#EXTINF:-1 tvg-name="(FHD) M+ LIGA DE CAMPEONES" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Liga_de_Campeones.png" group-title="ES_ M+ LIGA",(FHD) M+ LIGA DE CAMPEONES
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/54531
-#EXTINF:-1 tvg-name="(HD REPUESTO) M+ LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_LALIGA_TV_NEW.png" group-title="ES_ M+ LALIGA",(HD REPUESTO) M+ LALIGA
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/54535
-#EXTINF:-1 tvg-name="(HD) M+ LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_LALIGA_TV_NEW.png" group-title="ES_ M+ LALIGA",(HD) M+ LALIGA
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/5758
-#EXTINF:-1 tvg-name="(SD) M+ LIGA DE CAMPEONES" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Liga_de_Campeones.png" group-title="ES_ M+ LIGA",(SD) M+ LIGA DE CAMPEONES
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/57367
-#EXTINF:-1 tvg-name="DAZN F1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_F1.png" group-title="DAZN ES",DAZN F1 HD
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/57484
-#EXTINF:-1 tvg-name="DAZN LALIGA 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA_2.png" group-title="DAZN ES",DAZN LALIGA 2
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/57476
-#EXTINF:-1 tvg-name="DAZN LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA.png" group-title="DAZN ES",DAZN LALIGA FHD
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/54668
-#EXTINF:-1 tvg-name="DAZN LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA.png" group-title="DAZN ES",DAZN LALIGA FHD
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/57359
-#EXTINF:-1 tvg-name="DAZN LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA.png" group-title="DAZN ES",DAZN LALIGA HD
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/25125
-#EXTINF:-1 tvg-name="DAZN LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA.png" group-title="DAZN ES",DAZN LALIGA HD
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/57344
-#EXTINF:-1 tvg-name="DAZN LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA.png" group-title="DAZN ES",DAZN LALIGA HD
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/63431
-#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 4" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Liga_de_Campeones_4.png" group-title="ES_ M+ LIGA",M+ LIGA DE CAMPEONES 4
-http://neonqptan.top:8080/6321786904471/afe4b6d7deb5/5665
+#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ff/fox-sports-505-us-au.png" group-title="FOX Sport",FOX SPORTS 505
+http://starhub.pro/live/harsh2026mar/harshmar2026/4752.ts
+#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/ss/sony-bbc-earth-uk-in.png" group-title="TV mix",SONY BBC EARTH
+http://starhub.pro/live/harsh2026mar/harshmar2026/174.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0jLfKWrd/bein-movies-action-2-qa-png-(132-99).png" group-title="beIN Entertainment",BEIN MOVIES 2 ACTION
+http://starhub.pro/live/harsh2026mar/harshmar2026/274146.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fWF5PL5t/bein-movies-drama-3-qa-png-(132-99).png" group-title="beIN Entertainment",BEIN MOVIES 3 DRAMA
+http://starhub.pro/live/harsh2026mar/harshmar2026/274147.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPdMRB3H/bein-movies-family-4-qa-png-(132-99).png" group-title="beIN Entertainment",BEIN MOVIES 4 FAMILY
+http://starhub.pro/live/harsh2026mar/harshmar2026/274148.ts
