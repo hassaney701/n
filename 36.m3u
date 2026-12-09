@@ -1,11 +1,59 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3472njzde1.png" group-title="beIN Sports",beIN SPORTS 4 2K
-https://www.manar2.shop/x1/62.json?token=34c2032873719277ad982f805868f5cd4a3ce67b1479c6060d7f6253870f92bb&expires=1787856241&exp=33554432
-#EXTINF:-1 tvg-logo="https://c.top4top.io/p_3472yez4k3.png" group-title="beIN Sports",beIN SPORTS 2 2K
-https://www.manar2.shop/x1/60.json?token=34c2032873719277ad982f805868f5cd4a3ce67b1479c6060d7f6253870f92bb&expires=1787856241&exp=33554432
-#EXTINF:-1 tvg-logo="https://i.ibb.co/SXnfSrDC/Bein1.jpg" group-title="beIN Sports",beIN SPORTS 1 2K
-https://www.manar2.shop/x1/59.json?token=34c2032873719277ad982f805868f5cd4a3ce67b1479c6060d7f6253870f92bb&expires=1787856241&exp=33554432
-#EXTINF:-1 tvg-logo="https://i.ibb.co/TqNwc6JB/IMG-20250610-124142-353.png" group-title="beIN Sports",beIN SPORTS 5 2K
-https://www.manar2.shop/x1/63.json?token=34c2032873719277ad982f805868f5cd4a3ce67b1479c6060d7f6253870f92bb&expires=1787856241&exp=33554432
-#EXTINF:-1 tvg-logo="https://i.ibb.co/q3KPXXL8/IMG-20250610-124131-856.png" group-title="beIN Sports",beIN SPORTS 3 2K
-https://www.manar2.shop/x1/61.json?token=34c2032873719277ad982f805868f5cd4a3ce67b1479c6060d7f6253870f92bb&expires=1787856241&exp=33554432
+#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC AFLAM
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC DRAMA MASR
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC DRAMA PLUS
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MASR 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MASR 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 group-title="MBC PACKAGE" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",MBC MOOD SH
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+#EXTINF:-1 group-title="No Group",AR | MBC 1 TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+#EXTINF:-1 group-title="No Group",AR | MBC 3 TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 group-title="No Group",AR | MBC 4 TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 group-title="No Group",AR | MBC 5 TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 group-title="No Group",AR | MBC BOLLYWOOD TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 group-title="No Group",AR | MBC DRAMA TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+#EXTINF:-1 group-title="hani vip" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",BiG TIME+
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
+#EXTINF:-1 tvg-logo="https://e.top4top.io/p_3472jzadg3.jpg" group-title="MBC",MBC IRAQ
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+#EXTINF:-1 tvg-logo="https://g.top4top.io/p_34721m89h2.png" group-title="SHAHID",SHAHID LUBA
+https://shd-amg-fast.edgenextcdn.net/tx014/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PZVdK4Wn/Shasilfi.png" group-title="SHAHID",SHAHID SILFI
+https://shd-amg-fast.edgenextcdn.net/tx017/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QvFRSr2C/Mbc2.png" group-title="MBC",MBC 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eecb68069151/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wwd0M16/Mbc-action.jpg" group-title="MBC",MBC ACTION
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da5e61372354f5c8/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/d4JjwsPj/Shawifi.png" group-title="SHAHID",SHAHID WIFI
+https://shd-amg-fast.edgenextcdn.net/tx025/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gbvKPxxp/Shakabir.png" group-title="SHAHID",SHAHID ALKABIR
+https://shd-amg-fast.edgenextcdn.net/tx013/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mVkkGTb0/Shamraia.png" group-title="SHAHID",SHAHID MARAYA
+https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="Movies",Movies Thriller (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="Movies",Movies Action (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.top4top.io/p_3472jwngx3.png" group-title="SHAHID",SHAHID SHAM
+https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.top4top.io/p_3472ml9j95.png" group-title="SHAHID",SHAHID KHALIJI
+https://shd-amg-fast.edgenextcdn.net/tx003/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.top4top.io/p_3472rlmt67.png" group-title="MBC",MBC MAX
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-max/b628d2bbaee0431a17859963edf2975f/index.mpd
+#EXTINF:-1 tvg-logo="https://k.top4top.io/p_34723g21f5.png" group-title="MBC",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
+#EXTINF:-1 tvg-logo="https://k.top4top.io/p_3472pu1737.png" group-title="SHAHID",SHAHID TASH
+https://shd-amg-fast.edgenextcdn.net/tx015/playlist.m3u8
