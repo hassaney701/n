@@ -1,35 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Ocko.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-cz.png" group-title="Czechia 🇨🇿" tvg-status="stable",Óčko Ⓢ
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
-#EXTINF:-1 tvg-id="OckoExpres.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-expres-cz.png" group-title="Czechia 🇨🇿" tvg-status="stable",Óčko Expres Ⓢ
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
-#EXTINF:-1 tvg-id="OckoStar.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-star-cz.png" group-title="Czechia 🇨🇿" tvg-status="stable",Óčko Star Ⓢ
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MOD3123/Ikony_TV/refs/heads/master/640/novasport3.png" group-title="GR_ NOVA",Nova sport 3
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MOD3123/Ikony_TV/refs/heads/master/Nove/novasport5.png" group-title="GR_ NOVA",Nova sport 5
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MOD3123/Ikony_TV/refs/heads/master/Nove/novasport6.png" group-title="GR_ NOVA",Nova sport 6
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/refs/heads/master/640/novasport1.png" group-title="GR_ NOVA",Nova sport 1
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport1/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/refs/heads/master/640/novasport2.png" group-title="GR_ NOVA",Nova sport 2
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/refs/heads/master/640/novasport4.png" group-title="GR_ NOVA",Nova sport 4
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 2 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="CANAL+ SK",Canal+ Sport 2 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 3 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810" group-title="CANAL+ SK",Canal+ Sport 3 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 4 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820" group-title="CANAL+ SK",Canal+ Sport 4 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 5 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829" group-title="CANAL+ SK",Canal+ Sport 5 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 6 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229" group-title="CANAL+ SK",Canal+ Sport 6 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 7 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245" group-title="CANAL+ SK",Canal+ Sport 7 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport 8 SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257" group-title="CANAL+ SK",Canal+ Sport 8 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="Canal+ Sport SK" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304" group-title="CANAL+ SK",Canal+ Sport SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-name="DAZN FORMULA 1 ᵁᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlHPglJ1QV99Jam_mIG9yHjg3yOD8m7ZWDqJS6jKfRsw&s=10" group-title="DAZN ES",DAZN FORMULA 1 ᵁᴴᴰ
+http://smart-d24k.live/live/yfhuiri4m2/zkjdvijgzb/21015.ts
+#EXTINF:-1 tvg-name="ELLAS #V FHD (SAT)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MELLAV.png" group-title="ES_ Sport",ELLAS #V FHD (SAT)
+http://smart-d24k.live/live/yfhuiri4m2/zkjdvijgzb/1279302.ts
+#EXTINF:-1 tvg-name="M+ LALIGA BAR ᵁᴴᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/LaLiga_por_Movistar_Plus%2B_2025.svg/revision/latest?cb=20251220163137" group-title="ES_ M+ LALIGA",M+ LALIGA BAR ᵁᴴᴰ
+http://smart-d24k.live/live/yfhuiri4m2/zkjdvijgzb/683809.ts
+#EXTINF:-1 tvg-name="M+ Vamos 2 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Vamos_por_Movistar_Plus%2B_2023_Logo.svg/250px-Vamos_por_Movistar_Plus%2B_2023_Logo.svg.png" group-title="ES_ VAMOS",M+ Vamos 2 FHD
+http://smart-d24k.live/live/yfhuiri4m2/zkjdvijgzb/1947043.ts
+#EXTINF:-1 tvg-name="M+LCAMPEON 11 ᵁᴴᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e5/Liga_de_Campeones_11_por_Movistar_Plus%2B.png/revision/latest/scale-to-width-down/185?cb=2023070817181" group-title="ES_ M+",M+LCAMPEON 11 ᵁᴴᴰ
+http://smart-d24k.live/live/yfhuiri4m2/zkjdvijgzb/482755.ts
