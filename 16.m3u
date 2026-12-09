@@ -1,541 +1,854 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="A LA CARTE 2 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ALACARTE.png" group-title="FR_ C+ PLAY & ALA CARTE",A LA CARTE 2 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1134177.ts
-#EXTINF:-1 tvg-name="A LA CARTE 3 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ALACARTE.png" group-title="FR_ C+ PLAY & ALA CARTE",A LA CARTE 3 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1026777.ts
-#EXTINF:-1 tvg-name="CANAL PLAY 4 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ C+ PLAY & ALA CARTE",CANAL PLAY 4 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329173.ts
-#EXTINF:-1 tvg-name="CANAL PLAY 5 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ C+ PLAY & ALA CARTE",CANAL PLAY 5 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329174.ts
-#EXTINF:-1 tvg-name="CANAL PLAY 6 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ C+ PLAY & ALA CARTE",CANAL PLAY 6 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329175.ts
-#EXTINF:-1 tvg-name="CANAL PLAY 8 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ C+ PLAY & ALA CARTE",CANAL PLAY 8 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329177.ts
-#EXTINF:-1 tvg-name="CARAC 1 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CARAC_1.png" group-title="FR_ CARAC",CARAC 1 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60125.ts
-#EXTINF:-1 tvg-name="CARAC 3 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CARAC_3.png" group-title="FR_ CARAC",CARAC 3 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60101.ts
-#EXTINF:-1 tvg-name="CARAC 3 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CARAC_3.png" group-title="FR_ CARAC",CARAC 3 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60083.ts
-#EXTINF:-1 tvg-name="CINE+ CLASSIC FHD" tvg-logo="https://go4.pw/FRANCE/cinec.png" group-title="FR_ Cine+",CINE+ CLASSIC FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56851.ts
-#EXTINF:-1 tvg-name="CINE+ CLASSIC HEVC" tvg-logo="https://go4.pw/FRANCE/cinec.png" group-title="FR_ Cine+",CINE+ CLASSIC HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56826.ts
-#EXTINF:-1 tvg-name="CINE+ CLASSIC SD" tvg-logo="https://go4.pw/FRANCE/cinec.png" group-title="FR_ Cine+",CINE+ CLASSIC SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56801.ts
-#EXTINF:-1 tvg-name="CINE+ CLUB FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CINECLUB.png" group-title="FR_ Cine+",CINE+ CLUB FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56850.ts
-#EXTINF:-1 tvg-name="CINE+ EMOTION HEVC" tvg-logo="https://go4.pw/FRANCE/cinee.png" group-title="FR_ Cine+",CINE+ EMOTION HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56811.ts
-#EXTINF:-1 tvg-name="CINE+ EMOTION SD" tvg-logo="https://go4.pw/FRANCE/cinee.png" group-title="FR_ Cine+",CINE+ EMOTION SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56786.ts
-#EXTINF:-1 tvg-name="CINE+ FAMIZ FHD" tvg-logo="https://go4.pw/FRANCE/cinefa.png" group-title="FR_ Cine+",CINE+ FAMIZ FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56849.ts
-#EXTINF:-1 tvg-name="CINE+ FAMIZ HEVC" tvg-logo="https://go4.pw/FRANCE/cinefa.png" group-title="FR_ Cine+",CINE+ FAMIZ HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56824.ts
-#EXTINF:-1 tvg-name="CINE+ FAMIZ SD" tvg-logo="https://go4.pw/FRANCE/cinefa.png" group-title="FR_ Cine+",CINE+ FAMIZ SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56799.ts
-#EXTINF:-1 tvg-name="CINE+ FRISSON HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CINEFRISSON.png" group-title="FR_ Cine+",CINE+ FRISSON HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56807.ts
-#EXTINF:-1 tvg-name="CINE+ PREMIER FHD" tvg-logo="https://go4.pw/FRANCE/cinepre.png" group-title="FR_ Cine+",CINE+ PREMIER FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56835.ts
-#EXTINF:-1 tvg-name="CINE+ PREMIER HEVC" tvg-logo="https://go4.pw/FRANCE/cinepre.png" group-title="FR_ Cine+",CINE+ PREMIER HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56810.ts
-#EXTINF:-1 tvg-name="CINE+ PREMIER SD" tvg-logo="https://go4.pw/FRANCE/cinepre.png" group-title="FR_ Cine+",CINE+ PREMIER SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56785.ts
-#EXTINF:-1 tvg-name="CINÉ NANAR HD" tvg-logo="https://go4.pw/FRANCE/CINÉ_NANAR.png" group-title="FR_ Cine+",CINÉ NANAR HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/981260.ts
-#EXTINF:-1 tvg-name="ANIMAUX FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ANIMAUX.png" group-title="FR_ Documentary",ANIMAUX FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57096.ts
-#EXTINF:-1 tvg-name="ANIMAUX SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ANIMAUX.png" group-title="FR_ Documentary",ANIMAUX SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57036.ts
-#EXTINF:-1 tvg-name="ARTE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ARTE.png" group-title="FR_ Documentary",ARTE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57002.ts
-#EXTINF:-1 tvg-name="ARTE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ARTE.png" group-title="FR_ Documentary",ARTE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56916.ts
-#EXTINF:-1 tvg-name="CHASSE&PECHE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CHASSE_PECHE.png" group-title="FR_ Documentary",CHASSE&PECHE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57061.ts
-#EXTINF:-1 tvg-name="CHASSE&PECHE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CHASSE_PECHE.png" group-title="FR_ Documentary",CHASSE&PECHE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57031.ts
-#EXTINF:-1 tvg-name="CRIME DISTRICT FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CRIME_DISTRICT.png" group-title="FR_ Documentary",CRIME DISTRICT FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62679.ts
-#EXTINF:-1 tvg-name="CRIME DISTRICT SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CRIME_DISTRICT.png" group-title="FR_ Documentary",CRIME DISTRICT SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62677.ts
-#EXTINF:-1 tvg-name="DISCOVERY CHANNEL FHD" tvg-logo="https://go4.pw/AFRICA/CANAL+/Discovery-Channel.png" group-title="FR_ Documentary",DISCOVERY CHANNEL FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329874.ts
-#EXTINF:-1 tvg-name="DISCOVERY CHANNEL SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/DISCOVERYCHANNELHD.png" group-title="FR_ Documentary",DISCOVERY CHANNEL SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57026.ts
-#EXTINF:-1 tvg-name="DISCOVERY ID FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/DISCOVERYCHANNELHD.png" group-title="FR_ Documentary",DISCOVERY ID FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57086.ts
-#EXTINF:-1 tvg-name="DISCOVERY ID HEVC" tvg-logo="https://go4.pw/LATINO/DiscoveryInv.png" group-title="FR_ Documentary",DISCOVERY ID HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62681.ts
-#EXTINF:-1 tvg-name="DISCOVERY INVESTIGATION FHD" tvg-logo="https://go4.pw/AFRICA/CANAL+/Discovery-Channel.png" group-title="FR_ Documentary",DISCOVERY INVESTIGATION FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57089.ts
-#EXTINF:-1 tvg-name="HISTOIRE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/HISTOIRE_sd.png" group-title="FR_ Documentary",HISTOIRE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62676.ts
-#EXTINF:-1 tvg-name="HISTOIRE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/HISTOIRE_sd.png" group-title="FR_ Documentary",HISTOIRE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62675.ts
-#EXTINF:-1 tvg-name="HISTOIRE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/HISTOIRE_sd.png" group-title="FR_ Documentary",HISTOIRE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62674.ts
-#EXTINF:-1 tvg-name="MUSEUM FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/MUSEUM_SD.png" group-title="FR_ Documentary",MUSEUM FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57084.ts
-#EXTINF:-1 tvg-name="MUSEUM HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/MUSEUM_SD.png" group-title="FR_ Documentary",MUSEUM HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57054.ts
-#EXTINF:-1 tvg-name="MY ZEN NATURE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/MY_ZEN_NATURE.png" group-title="FR_ Documentary",MY ZEN NATURE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/231635.ts
-#EXTINF:-1 tvg-name="MY ZEN NATURE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/MY_ZEN_NATURE.png" group-title="FR_ Documentary",MY ZEN NATURE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/231646.ts
-#EXTINF:-1 tvg-name="NAT GEO WILD SD" tvg-logo="https://go4.pw/EUROPE/EXYU/EXYO/NATGEOWILD-1.png" group-title="FR_ Documentary",NAT GEO WILD SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57028.ts
-#EXTINF:-1 tvg-name="NATIONAL GEO SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/NATIONIALGEOGRAPHICCHANNELHD.png" group-title="FR_ Documentary",NATIONAL GEO SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57019.ts
-#EXTINF:-1 tvg-name="PLANETE A&E HEVC" tvg-logo="https://go4.pw/FRANCE/avent.png" group-title="FR_ Documentary",PLANETE A&E HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57053.ts
-#EXTINF:-1 tvg-name="PLANETE A&E SD" tvg-logo="https://go4.pw/FRANCE/avent.png" group-title="FR_ Documentary",PLANETE A&E SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57023.ts
-#EXTINF:-1 tvg-name="PLANETE CRIME HEVC" tvg-logo="https://go4.pw/FRANCE/crime.png" group-title="FR_ Documentary",PLANETE CRIME HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57062.ts
-#EXTINF:-1 tvg-name="PLANETE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/PLANETE-1.png" group-title="FR_ Documentary",PLANETE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57035.ts
-#EXTINF:-1 tvg-name="RMC DECOUVERTE SD" tvg-logo="https://go4.pw/FRANCE/15.png" group-title="FR_ Documentary",RMC DECOUVERTE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57033.ts
-#EXTINF:-1 tvg-name="RMC LIFE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CHERIE25.png" group-title="FR_ Documentary",RMC LIFE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60087.ts
-#EXTINF:-1 tvg-name="RMC STORY HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_STORY.png" group-title="FR_ Documentary",RMC STORY HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57057.ts
-#EXTINF:-1 tvg-name="SCI FI HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/SYFYHD.png" group-title="FR_ Documentary",SCI FI HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56805.ts
-#EXTINF:-1 tvg-name="SCIENCE&VIE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/SCIENCE_VIE.png" group-title="FR_ Documentary",SCIENCE&VIE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57052.ts
-#EXTINF:-1 tvg-name="SCIENCE&VIE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SCIENCE_VIE.png" group-title="FR_ Documentary",SCIENCE&VIE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57022.ts
-#EXTINF:-1 tvg-name="SEASONS FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SEASONS_SD.png" group-title="FR_ Documentary",SEASONS FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57081.ts
-#EXTINF:-1 tvg-name="SEASONS HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/SEASONS_SD.png" group-title="FR_ Documentary",SEASONS HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57051.ts
-#EXTINF:-1 tvg-name="SEASONS SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SEASONS_SD.png" group-title="FR_ Documentary",SEASONS SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57021.ts
-#EXTINF:-1 tvg-name="TOUTE L HISTOIRE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TOUTELHISTOIRE.png" group-title="FR_ Documentary",TOUTE L HISTOIRE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57080.ts
-#EXTINF:-1 tvg-name="TOUTE L'HISTOIRE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TOUTELHISTOIRE.png" group-title="FR_ Documentary",TOUTE L'HISTOIRE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57050.ts
-#EXTINF:-1 tvg-name="TOUTE L'HISTOIRE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TOUTELHISTOIRE.png" group-title="FR_ Documentary",TOUTE L'HISTOIRE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57020.ts
-#EXTINF:-1 tvg-name="TV5 MONDE EUROPE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/Tv5_monde_HD.png" group-title="FR_ Documentary",TV5 MONDE EUROPE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329454.ts
-#EXTINF:-1 tvg-name="TV5 MONDE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/Tv5_monde_HD.png" group-title="FR_ Documentary",TV5 MONDE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56975.ts
-#EXTINF:-1 tvg-name="TV5 MONDE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/Tv5_monde_HD.png" group-title="FR_ Documentary",TV5 MONDE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56932.ts
-#EXTINF:-1 tvg-name="TV5 MONDE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/Tv5_monde_HD.png" group-title="FR_ Documentary",TV5 MONDE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56889.ts
-#EXTINF:-1 tvg-name="USHUAIA FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/USHUAIA_FHD.png" group-title="FR_ Documentary",USHUAIA FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56967.ts
-#EXTINF:-1 tvg-name="USHUAIA HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/USHUAIA_FHD.png" group-title="FR_ Documentary",USHUAIA HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56924.ts
-#EXTINF:-1 tvg-name="USHUAIA SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/USHUAIA_FHD.png" group-title="FR_ Documentary",USHUAIA SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56881.ts
-#EXTINF:-1 tvg-name="EQUIDIA FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIDIALIVEFHD.png" group-title="FR_ EQUIDIA",EQUIDIA FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56639.ts
-#EXTINF:-1 tvg-name="FANSEAT EVENT 10 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 10 FHD ONLY ON LIVE
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258159.ts
-#EXTINF:-1 tvg-name="FANSEAT EVENT 12 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 12 FHD ONLY ON LIVE
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258161.ts
-#EXTINF:-1 tvg-name="FANSEAT EVENT 13 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 13 FHD ONLY ON LIVE
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258162.ts
-#EXTINF:-1 tvg-name="FANSEAT EVENT 14 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 14 FHD ONLY ON LIVE
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258163.ts
-#EXTINF:-1 tvg-name="FANSEAT EVENT 4 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 4 FHD ONLY ON LIVE
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258153.ts
-#EXTINF:-1 tvg-name="FFF TV 06" tvg-logo="https://go4.pw/EUROPE/FRANCE/fff_tv.png" group-title="FR_ FFF",FFF TV 06
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/766556.ts
-#EXTINF:-1 tvg-name="FFF TV 07" tvg-logo="https://go4.pw/EUROPE/FRANCE/fff_tv.png" group-title="FR_ FFF",FFF TV 07
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/766557.ts
-#EXTINF:-1 tvg-name="6TER SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/6TER.png" group-title="FR_ France",6TER SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56920.ts
-#EXTINF:-1 tvg-name="ACTION FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ACTIONHD-1.png" group-title="FR_ France",ACTION FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56842.ts
-#EXTINF:-1 tvg-name="AUTO MOTO SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/AUTOMOTO.png" group-title="FR_ France",AUTO MOTO SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56526.ts
-#EXTINF:-1 tvg-name="COMEDIE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/COMEDIE.png" group-title="FR_ France",COMEDIE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57001.ts
-#EXTINF:-1 tvg-name="COMEDIE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/COMEDIE.png" group-title="FR_ France",COMEDIE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56958.ts
-#EXTINF:-1 tvg-name="COMEDIE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/COMEDIE.png" group-title="FR_ France",COMEDIE SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56915.ts
-#EXTINF:-1 tvg-name="COMEDY CENTRAL FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/COMEDYCENTRAL-1.png" group-title="FR_ France",COMEDY CENTRAL FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56834.ts
-#EXTINF:-1 tvg-name="FRANCE 2 4K HDR" tvg-logo="https://go4.pw/FRANCE/francetv.png" group-title="FR_ France",FRANCE 2 4K HDR
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1044110.ts
-#EXTINF:-1 tvg-name="FRANCE 2 SD" tvg-logo="https://go4.pw/FRANCE/francetv.png" group-title="FR_ France",FRANCE 2 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56917.ts
-#EXTINF:-1 tvg-name="FRANCE 3 AUVERGNE FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 AUVERGNE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146350.ts
-#EXTINF:-1 tvg-name="FRANCE 3 LORRAINE FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 LORRAINE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146340.ts
-#EXTINF:-1 tvg-name="FRANCE 3 MIDI PYRÉNÉES FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 MIDI PYRÉNÉES FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146339.ts
-#EXTINF:-1 tvg-name="FRANCE 3 NORD PAS DE CALAIS FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 NORD PAS DE CALAIS FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146338.ts
-#EXTINF:-1 tvg-name="FRANCE 3 PARIS ILE DE FRANCE FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 PARIS ILE DE FRANCE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146337.ts
-#EXTINF:-1 tvg-name="FRANCE 3 PICARDIE FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 PICARDIE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146335.ts
-#EXTINF:-1 tvg-name="FRANCE 4 FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 4 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57004.ts
-#EXTINF:-1 tvg-name="FRANCE 4 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/FRANCE4FHD.png" group-title="FR_ France",FRANCE 4 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56961.ts
-#EXTINF:-1 tvg-name="FRANCE 5 FHD" tvg-logo="https://go4.pw/FRANCE/francetv.png" group-title="FR_ France",FRANCE 5 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57005.ts
-#EXTINF:-1 tvg-name="FRANCE 5 HEVC" tvg-logo="https://go4.pw/FRANCE/francetv.png" group-title="FR_ France",FRANCE 5 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56962.ts
-#EXTINF:-1 tvg-name="GOLF FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/GOLF%20FHD.png" group-title="FR_ France",GOLF FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330263.ts
-#EXTINF:-1 tvg-name="GOLF+ FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/GOLF%2B.png" group-title="FR_ France",GOLF+ FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56636.ts
-#EXTINF:-1 tvg-name="M6 FHD BK" tvg-logo="https://go4.pw/EUROPE/FRANCE/M6.png" group-title="FR_ France",M6 FHD BK
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1430114.ts
-#EXTINF:-1 tvg-name="M6 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/M6.png" group-title="FR_ France",M6 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57012.ts
-#EXTINF:-1 tvg-name="PARIS PREMIERE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/PARISPREMIERE.png" group-title="FR_ France",PARIS PREMIERE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56939.ts
-#EXTINF:-1 tvg-name="POLAR+ HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/POLAR.png" group-title="FR_ France",POLAR+ HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1028709.ts
-#EXTINF:-1 tvg-name="RTL 9 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RTL9.png" group-title="FR_ France",RTL 9 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56990.ts
-#EXTINF:-1 tvg-name="SKWEEK LIVE 2 FHD (ONLY ON EVENT )" tvg-logo="https://go4.pw/EUROPE/FRANCE/sweek11.png" group-title="FR_ France",SKWEEK LIVE 2 FHD (ONLY ON EVENT )
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330756.ts
-#EXTINF:-1 tvg-name="SKWEEK LIVE 4 FHD (ONLY ON EVENT )" tvg-logo="https://go4.pw/EUROPE/FRANCE/sweek11.png" group-title="FR_ France",SKWEEK LIVE 4 FHD (ONLY ON EVENT )
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330758.ts
-#EXTINF:-1 tvg-name="SKWEEK LIVE 7 FHD (ONLY ON EVENT )" tvg-logo="https://go4.pw/EUROPE/FRANCE/sweek11.png" group-title="FR_ France",SKWEEK LIVE 7 FHD (ONLY ON EVENT )
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330761.ts
-#EXTINF:-1 tvg-name="TCM CINEMA FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TCM_CINEMA.png" group-title="FR_ France",TCM CINEMA FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56794.ts
-#EXTINF:-1 tvg-name="TF1 HEVC" tvg-logo="https://go4.pw/FRANCE/TF1_FRANCE.png" group-title="FR_ France",TF1 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56945.ts
-#EXTINF:-1 tvg-name="TF1 SERIES FILMS HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TF1_SERIES-FILMS.png" group-title="FR_ France",TF1 SERIES FILMS HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60110.ts
-#EXTINF:-1 tvg-name="TF1 SERIES FILMS SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TF1_SERIES-FILMS.png" group-title="FR_ France",TF1 SERIES FILMS SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60091.ts
-#EXTINF:-1 tvg-name="TFX HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TFX.png" group-title="FR_ France",TFX HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60104.ts
-#EXTINF:-1 tvg-name="TFX SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TFX.png" group-title="FR_ France",TFX SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60092.ts
-#EXTINF:-1 tvg-name="TMC FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TMC_1.png" group-title="FR_ France",TMC FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56848.ts
-#EXTINF:-1 tvg-name="TMC HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TMC_1.png" group-title="FR_ France",TMC HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56823.ts
-#EXTINF:-1 tvg-name="TMC PLUS 1 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TMC_PLUS.png" group-title="FR_ France",TMC PLUS 1 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1086023.ts
-#EXTINF:-1 tvg-name="TMC PLUS 1 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TMC_PLUS.png" group-title="FR_ France",TMC PLUS 1 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/333601.ts
-#EXTINF:-1 tvg-name="TREK FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TREKFHD.png" group-title="FR_ France",TREK FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56983.ts
-#EXTINF:-1 tvg-name="TREK SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TREKFHD.png" group-title="FR_ France",TREK SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56897.ts
-#EXTINF:-1 tvg-name="TV BREIZH SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TVBREIZH.png" group-title="FR_ France",TV BREIZH SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56901.ts
-#EXTINF:-1 tvg-name="AB3 FHD" tvg-logo="https://go4.pw/FRANCE/ab33.png" group-title="FR_ GENERAL",AB3 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60127.ts
-#EXTINF:-1 tvg-name="AB3 HEVC" tvg-logo="https://go4.pw/FRANCE/ab33.png" group-title="FR_ GENERAL",AB3 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60107.ts
-#EXTINF:-1 tvg-name="AUTOMOTO LA CHAINE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/AUTOMOTO.png" group-title="FR_ GENERAL",AUTOMOTO LA CHAINE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1231356.ts
-#EXTINF:-1 tvg-name="F3 COTE D'AZUR FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ GENERAL",F3 COTE D'AZUR FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/920029.ts
-#EXTINF:-1 tvg-name="FANSEAT EVENT 2 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ GENERAL",FANSEAT EVENT 2 FHD ONLY ON LIVE
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258151.ts
-#EXTINF:-1 tvg-name="IDF 1 FHD" tvg-logo="https://go4.pw/FRANCE/idf.png" group-title="FR_ GENERAL",IDF 1 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56980.ts
-#EXTINF:-1 tvg-name="MAGNUS EVENT 6 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ GENERAL",MAGNUS EVENT 6 FHD (LIVE ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404775.ts
-#EXTINF:-1 tvg-name="NOVELAS+ HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/novelas.png" group-title="FR_ GENERAL",NOVELAS+ HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56934.ts
-#EXTINF:-1 tvg-name="TECH & CO HEVC" tvg-logo="https://go4.pw/AFRICA/EGYPT/ONE_TV.png" group-title="FR_ GENERAL",TECH & CO HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60103.ts
-#EXTINF:-1 tvg-name="TECH & CO SD" tvg-logo="https://go4.pw/AFRICA/EGYPT/ONE_TV.png" group-title="FR_ GENERAL",TECH & CO SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60124.ts
-#EXTINF:-1 tvg-name="TLC SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TLC.png" group-title="FR_ GENERAL",TLC SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57025.ts
-#EXTINF:-1 tvg-name="TV7 BORDEAUX FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TV7_BORDEAUX.png" group-title="FR_ GENERAL",TV7 BORDEAUX FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1248789.ts
-#EXTINF:-1 tvg-name="L'EQUIPE LIVE 21 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/LEQUIPE21HD.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE 21 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56642.ts
-#EXTINF:-1 tvg-name="L'EQUIPE LIVE 21 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/LEQUIPE21HD.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE 21 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56567.ts
-#EXTINF:-1 tvg-name="L'EQUIPE LIVE 21 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/LEQUIPE21HD.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE 21 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56531.ts
-#EXTINF:-1 tvg-name="L'EQUIPE LIVE FOOT FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE FOOT FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1140768.ts
-#EXTINF:-1 tvg-name="L'EQUIPE LIVE FOOT HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE FOOT HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1140769.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 10 FHD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 10 FHD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923161.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 10 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 10 HD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923162.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 3 FHD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 3 FHD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923147.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 4 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 4 HD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923150.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 6 FHD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 6 FHD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923153.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 6 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 6 HD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923154.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 7 FHD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 7 FHD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923155.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 7 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 7 HD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923156.ts
-#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 9 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 9 HD (EVENT ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923160.ts
-#EXTINF:-1 tvg-name="MAGNUS EVENT 10 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ MAGNUS",MAGNUS EVENT 10 FHD (LIVE ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404771.ts
-#EXTINF:-1 tvg-name="MAGNUS EVENT 3 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ MAGNUS",MAGNUS EVENT 3 FHD (LIVE ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404778.ts
-#EXTINF:-1 tvg-name="MAGNUS EVENT 8 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ MAGNUS",MAGNUS EVENT 8 FHD (LIVE ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404773.ts
-#EXTINF:-1 tvg-name="MAGNUS EVENT 9 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ MAGNUS",MAGNUS EVENT 9 FHD (LIVE ONLY)
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404772.ts
-#EXTINF:-1 tvg-name="RMC DECOUVERTE FHD" tvg-logo="https://go4.pw/FRANCE/15.png" group-title="FR_ RMC",RMC DECOUVERTE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57093.ts
-#EXTINF:-1 tvg-name="RMC DECOUVERTE HEVC" tvg-logo="https://go4.pw/FRANCE/15.png" group-title="FR_ RMC",RMC DECOUVERTE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57063.ts
-#EXTINF:-1 tvg-name="RMC LIFE FHD" tvg-logo="https://go4.pw/FRANCE/rmclife.png" group-title="FR_ RMC",RMC LIFE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60126.ts
-#EXTINF:-1 tvg-name="RMC LIFE HEVC" tvg-logo="https://go4.pw/FRANCE/rmclife.png" group-title="FR_ RMC",RMC LIFE HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60106.ts
-#EXTINF:-1 tvg-name="RMC MECANIC FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMCMecanic.png" group-title="FR_ RMC",RMC MECANIC FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/829334.ts
-#EXTINF:-1 tvg-name="RMC MYSTÈRE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMCMystere.png" group-title="FR_ RMC",RMC MYSTÈRE FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/829330.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56671.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 FHD²" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 FHD²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/157017.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56596.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 HEVC²" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 HEVC²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/157027.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56560.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 2 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE2.png" group-title="FR_ RMC",RMC SPORT LIVE 2 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/349337.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 2 FHD²" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE2.png" group-title="FR_ RMC",RMC SPORT LIVE 2 FHD²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/163513.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 2 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE2.png" group-title="FR_ RMC",RMC SPORT LIVE 2 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56595.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 2 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE2.png" group-title="FR_ RMC",RMC SPORT LIVE 2 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56559.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 3 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE3.png" group-title="FR_ RMC",RMC SPORT LIVE 3 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/215571.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 4 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE4.png" group-title="FR_ RMC",RMC SPORT LIVE 4 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/215574.ts
-#EXTINF:-1 tvg-name="RMC SPORT LIVE 4 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE4.png" group-title="FR_ RMC",RMC SPORT LIVE 4 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/215575.ts
-#EXTINF:-1 tvg-name="RMC STORY SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_STORY.png" group-title="FR_ RMC",RMC STORY SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57027.ts
-#EXTINF:-1 tvg-name="SKWEEK LIVE 1 FHD (ONLY ON EVENT )" tvg-logo="https://go4.pw/EUROPE/FRANCE/sweek11.png" group-title="FR_ SKWEEK",SKWEEK LIVE 1 FHD (ONLY ON EVENT )
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330755.ts
-#EXTINF:-1 tvg-name="CANAL+ 360 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/360_SD.png" group-title="CANAL+ FR",CANAL+ 360 HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/311208.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 1 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 1 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069960.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 1 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 1 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019732.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 10 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 10 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069969.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 12 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 12 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019743.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 13 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 13 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069972.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 13 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 13 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019744.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 15 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 15 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069975.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 3 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 3 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069962.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 8 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 8 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069967.ts
-#EXTINF:-1 tvg-name="CANAL PLAY 3 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ CANAL+",CANAL PLAY 3 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329172.ts
-#EXTINF:-1 tvg-name="CANAL+ 4K HDR" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal+.png" group-title="FR_ CANAL+",CANAL+ 4K HDR
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1044112.ts
-#EXTINF:-1 tvg-name="CANAL+ 4K+" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal+.png" group-title="FR_ CANAL+",CANAL+ 4K+
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/427609.ts
-#EXTINF:-1 tvg-name="CANAL+ BOX OFFICE HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+BOX_OFFICE.png" group-title="FR_ CANAL+",CANAL+ BOX OFFICE HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/876959.ts
-#EXTINF:-1 tvg-name="CANAL+ CINEMA HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+CINEMA.png" group-title="FR_ CANAL+",CANAL+ CINEMA HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56815.ts
-#EXTINF:-1 tvg-name="CANAL+ DOCS FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+DOCS.png" group-title="FR_ CANAL+",CANAL+ DOCS FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/285950.ts
-#EXTINF:-1 tvg-name="CANAL+ DOCS HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+DOCS.png" group-title="FR_ CANAL+",CANAL+ DOCS HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/285951.ts
-#EXTINF:-1 tvg-name="CANAL+ FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal+.png" group-title="FR_ CANAL+",CANAL+ FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56993.ts
-#EXTINF:-1 tvg-name="CANAL+ FOOT FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+FOOT.png" group-title="FR_ CANAL+",CANAL+ FOOT FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/311116.ts
-#EXTINF:-1 tvg-name="CANAL+ GRAND ECRAN FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/GRANDECRAN.png" group-title="FR_ CANAL+",CANAL+ GRAND ECRAN FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/288410.ts
-#EXTINF:-1 tvg-name="CANAL+ HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal+.png" group-title="FR_ CANAL+",CANAL+ HEVC
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56950.ts
-#EXTINF:-1 tvg-name="CANAL+ KIDS FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+KIDS.png" group-title="FR_ CANAL+",CANAL+ KIDS FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56838.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 10 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 10 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019741.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 14 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 14 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069973.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 18 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 18 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069978.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 2 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 2 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069961.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 2 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 2 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019733.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 5 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 5 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069964.ts
-#EXTINF:-1 tvg-name="CANAL+ LIVE 5 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 5 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019736.ts
-#EXTINF:-1 tvg-name="TOD CUATRO HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD CUATRO HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060075.ts
-#EXTINF:-1 tvg-name="TOD DIECIOCHO HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD DIECIOCHO HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060089.ts
-#EXTINF:-1 tvg-name="TOD DIECISÉIS HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD DIECISÉIS HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060087.ts
-#EXTINF:-1 tvg-name="TOD DOCE HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD DOCE HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060083.ts
-#EXTINF:-1 tvg-name="TOD QUINCE HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD QUINCE HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060086.ts
-#EXTINF:-1 tvg-name="TOD TRES HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD TRES HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060074.ts
-#EXTINF:-1 tvg-name="TOD UNA HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD UNA HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060072.ts
-#EXTINF:-1 tvg-name="BEIN GOURMET HD" tvg-logo="https://go4.pw/ARABE/BEIN_GOURMET.png" group-title="beIN Entertainment",BEIN GOURMET HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/27965.ts
-#EXTINF:-1 tvg-name="BEIN MOVIES 2 HD" tvg-logo="https://go4.pw/ARABE/BEIN_MOVIES2.png" group-title="beIN Entertainment",BEIN MOVIES 2 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/27973.ts
-#EXTINF:-1 tvg-name="BEIN MOVIES 4 4k" tvg-logo="https://go4.pw/ARABE/BEIN_MOVIES4.png" group-title="beIN Entertainment",BEIN MOVIES 4 4k
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1348404.ts
-#EXTINF:-1 tvg-name="BEIN MOVIES 4 HD" tvg-logo="https://go4.pw/ARABE/BEIN_MOVIES4.png" group-title="beIN Entertainment",BEIN MOVIES 4 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/27971.ts
-#EXTINF:-1 tvg-name="BEIN OD 1 MOVIES UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 1 MOVIES UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224820.ts
-#EXTINF:-1 tvg-name="BEIN OD 2 UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 2 UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224829.ts
-#EXTINF:-1 tvg-name="BEIN OD 3 UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 3 UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224830.ts
-#EXTINF:-1 tvg-name="BEIN OD 6 MOVIES UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 6 MOVIES UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224825.ts
-#EXTINF:-1 tvg-name="BEIN OD 8 MOVIES UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 8 MOVIES UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224827.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS AFC 4K" tvg-logo="https://go4.pw/ARABE/AFC111.png" group-title="beIN Sport_ AFC",BEIN SPORTS AFC 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/331736.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS ENGLISH 1 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_1_ENGLISH1.png" group-title="beIN Sport_ EN",BEIN SPORTS ENGLISH 1 4K²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552082.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS ENGLISH 2 4K+" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2_ENGLISH2.png" group-title="beIN Sport_ EN",BEIN SPORTS ENGLISH 2 4K+
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/334052.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 2 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_2.png" group-title="beIN Sport_ FR",BEIN SPORTS 2 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56654.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 2 FHD²" tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_2.png" group-title="beIN Sport_ FR",BEIN SPORTS 2 FHD²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/157012.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 3 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_3.png" group-title="beIN Sport_ FR",BEIN SPORTS 3 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56542.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS FRENCH 1 4K+" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_1_FRENCH1.png" group-title="beIN Sport_ FR",BEIN SPORTS FRENCH 1 4K+
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/334054.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS FRENCH 2 4K+" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2_FRENCH2.png" group-title="beIN Sport_ FR",BEIN SPORTS FRENCH 2 4K+
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/334055.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS FRENCH 2 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2_FRENCH2.png" group-title="beIN Sport_ FR",BEIN SPORTS FRENCH 2 4K²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552085.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS FRENCH 2 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2_FRENCH2.png" group-title="beIN Sport_ FR",BEIN SPORTS FRENCH 2 UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/211673.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS MAX 4 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_4.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 4 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62502.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS MAX 5 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_5.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 5 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62501.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS MAX 6 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_6.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 6 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62500.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS MAX 7 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_7.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 7 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62499.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS MAX 8 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_8.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 8 FHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62498.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 3 XTRA 4K" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_XTRA_3.png" group-title="beIN Sport_ Xtra",BEIN SPORTS 3 XTRA 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552081.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 9 XTRA 4K" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_9.png" group-title="beIN Sport_ Xtra",BEIN SPORTS 9 XTRA 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1150954.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS XTRA 2 UHD" tvg-logo="https://go4.pw/ARABE/BEIN SPORTS XTRA 2.png" group-title="beIN Sport_ Xtra",BEIN SPORTS XTRA 2 UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/334040.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 2 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2.png" group-title="beIN Sports",BEIN SPORTS 2 4K²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552068.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 3 4K" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_3.png" group-title="beIN Sports",BEIN SPORTS 3 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/203887.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 3 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_3.png" group-title="beIN Sports",BEIN SPORTS 3 UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/149615.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 4 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_4.png" group-title="beIN Sports",BEIN SPORTS 4 4K²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552073.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 4 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_4.png" group-title="beIN Sports",BEIN SPORTS 4 UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/149616.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 8 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_8.png" group-title="beIN Sports",BEIN SPORTS 8 UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/418586.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 9 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_9.png" group-title="beIN Sports",BEIN SPORTS 9 4K²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552078.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS 9 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_9.png" group-title="beIN Sports",BEIN SPORTS 9 UHD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/418590.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS GLOBAL 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_GLOBAL.png" group-title="beIN Sports",BEIN SPORTS GLOBAL 4K²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552066.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS NBA 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_NBA.png" group-title="beIN Sports",BEIN SPORTS NBA 4K²
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552087.ts
-#EXTINF:-1 tvg-name="BEIN SPORTS NEWS 4K" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_NEWS1.png" group-title="beIN Sports",BEIN SPORTS NEWS 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/333932.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN F1 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339211.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN F1 4K¹
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1322608.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 1 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339213.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 1 4K¹
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1322607.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 1 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339223.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 1 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339229.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 10 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339222.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 2 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339214.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 2 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339224.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 2 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339230.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 3 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339215.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 3 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339225.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 3 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339231.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 4 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339216.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 4 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339226.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 4 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339232.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 5 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339217.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 5 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339227.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 5 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339233.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 6 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339218.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 6 HD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339228.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 6 SD
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339234.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 7 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339219.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 8 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339220.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 9 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339221.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN UFC 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339212.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN WWE 4K
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339210.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="AR _ ALWAN SPORTS",##### AR - ALWAN SPORTS #####
-http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339208.ts
+#EXTINF:-1 tvg-id="936495" tvg-name="BEIN  SPORTS NEWS FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS NEWS FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936495
+#EXTINF:-1 tvg-id="936496" tvg-name="BEIN  SPORTS GLOBAL FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS GLOBAL FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936496
+#EXTINF:-1 tvg-id="83628" tvg-name="BEIN  SPORTS 1 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83628
+#EXTINF:-1 tvg-id="83627" tvg-name="BEIN  SPORTS 2 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 2 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83627
+#EXTINF:-1 tvg-id="83626" tvg-name="BEIN  SPORTS 3 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 3 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83626
+#EXTINF:-1 tvg-id="83625" tvg-name="BEIN  SPORTS 4 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 4 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83625
+#EXTINF:-1 tvg-id="83624" tvg-name="BEIN  SPORTS 5 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 5 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83624
+#EXTINF:-1 tvg-id="83623" tvg-name="BEIN  SPORTS 6 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 6 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83623
+#EXTINF:-1 tvg-id="83622" tvg-name="BEIN  SPORTS 7 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 7 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83622
+#EXTINF:-1 tvg-id="97378" tvg-name="BEIN  SPORTS 8 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 8 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/97378
+#EXTINF:-1 tvg-id="83621" tvg-name="BEIN  SPORTS 9 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 9 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83621
+#EXTINF:-1 tvg-id="936497" tvg-name="BEIN  SPORTS 1 FHD FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 1 FHD FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936497
+#EXTINF:-1 tvg-id="936498" tvg-name="BEIN  SPORTS 2 FHD FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 2 FHD FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936498
+#EXTINF:-1 tvg-id="936499" tvg-name="BEIN  SPORTS 3 FHD FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 3 FHD FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936499
+#EXTINF:-1 tvg-id="83619" tvg-name="BEIN  SPORTS 1 FHD EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 1 FHD EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83619
+#EXTINF:-1 tvg-id="83618" tvg-name="BEIN  SPORTS 2 FHD EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS 2 FHD EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83618
+#EXTINF:-1 tvg-id="936500" tvg-name="BEIN SPORTS  3 FHD EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS  3 FHD EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936500
+#EXTINF:-1 tvg-id="216544" tvg-name="BEIN SPORTS XTRA 1 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS XTRA 1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/216544
+#EXTINF:-1 tvg-id="216546" tvg-name="BEIN SPORTS XTRA 2 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS XTRA 2 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/216546
+#EXTINF:-1 tvg-id="83620" tvg-name="BEIN  SPORTS Xtra 3 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS Xtra 3 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83620
+#EXTINF:-1 tvg-id="1763621" tvg-name="BEIN SPORTS Xtra 4 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS Xtra 4 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763621
+#EXTINF:-1 tvg-id="1763620" tvg-name="BEIN SPORTS Xtra 5 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS Xtra 5 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763620
+#EXTINF:-1 tvg-id="1763619" tvg-name="BEIN SPORTS Xtra 6 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS Xtra 6 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763619
+#EXTINF:-1 tvg-id="1763618" tvg-name="BEIN SPORTS Xtra 7 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS Xtra 7 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763618
+#EXTINF:-1 tvg-id="1763617" tvg-name="BEIN SPORTS Xtra 8 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS Xtra 8 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763617
+#EXTINF:-1 tvg-id="1763616" tvg-name="BEIN SPORTS Xtra 9 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS Xtra 9 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763616
+#EXTINF:-1 tvg-id="1763615" tvg-name="BEIN SPORTS Xtra 10 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN SPORTS Xtra 10 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763615
+#EXTINF:-1 tvg-id="936501" tvg-name="BEIN  SPORTS NBA FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS FHD", BEIN  SPORTS NBA FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936501
+#EXTINF:-1 tvg-id="936482" tvg-name="BEIN  SPORTS NEWS 4k" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS NEWS 4k
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936482
+#EXTINF:-1 tvg-id="936483" tvg-name="BEIN SPORTS GLOBAL 4k" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS GLOBAL 4k
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936483
+#EXTINF:-1 tvg-id="192818" tvg-name="BEIN  SPORTS 1 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 1 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/192818
+#EXTINF:-1 tvg-id="193636" tvg-name="BEIN  SPORTS 2 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 2 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193636
+#EXTINF:-1 tvg-id="193637" tvg-name="BEIN  SPORTS 3 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 3 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193637
+#EXTINF:-1 tvg-id="193638" tvg-name="BEIN SPORTS 4 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS 4 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193638
+#EXTINF:-1 tvg-id="193639" tvg-name="BEIN SPORTS 5 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS 5 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193639
+#EXTINF:-1 tvg-id="193640" tvg-name="BEIN SPORTS 6 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS 6 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193640
+#EXTINF:-1 tvg-id="193641" tvg-name="BEIN SPORTS 7 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS 7 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193641
+#EXTINF:-1 tvg-id="193642" tvg-name="BEIN  SPORTS 8 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 8 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193642
+#EXTINF:-1 tvg-id="193643" tvg-name="BEIN  SPORTS 9 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 9 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193643
+#EXTINF:-1 tvg-id="936484" tvg-name="BEIN  SPORTS 1 4k FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 1 4k FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936484
+#EXTINF:-1 tvg-id="936485" tvg-name="BEIN  SPORTS 2 4k FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 2 4k FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936485
+#EXTINF:-1 tvg-id="936486" tvg-name="BEIN  SPORTS 3 4k FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 3 4k FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936486
+#EXTINF:-1 tvg-id="936487" tvg-name="BEIN  SPORTS 1 4k EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 1 4k EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936487
+#EXTINF:-1 tvg-id="936488" tvg-name="BEIN  SPORTS 2 4k EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS 2 4k EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936488
+#EXTINF:-1 tvg-id="936489" tvg-name="BEIN SPORTS  3 4k EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS  3 4k EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936489
+#EXTINF:-1 tvg-id="936490" tvg-name="BEIN SPORTS XTRA 1 4k" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS XTRA 1 4k
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936490
+#EXTINF:-1 tvg-id="936491" tvg-name="BEIN SPORTS XTRA 2 4k" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS XTRA 2 4k
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936491
+#EXTINF:-1 tvg-id="193644" tvg-name="BEIN  SPORTS Xtra 3 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS Xtra 3 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/193644
+#EXTINF:-1 tvg-id="1763628" tvg-name="BEIN SPORTS Xtra 4 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS Xtra 4 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763628
+#EXTINF:-1 tvg-id="1763627" tvg-name="BEIN SPORTS Xtra 5 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS Xtra 5 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763627
+#EXTINF:-1 tvg-id="1763626" tvg-name="BEIN SPORTS Xtra 6 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS Xtra 6 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763626
+#EXTINF:-1 tvg-id="1763625" tvg-name="BEIN SPORTS Xtra 7 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS Xtra 7 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763625
+#EXTINF:-1 tvg-id="1763624" tvg-name="BEIN SPORTS Xtra 8 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS Xtra 8 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763624
+#EXTINF:-1 tvg-id="1763623" tvg-name="BEIN SPORTS Xtra 9 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS Xtra 9 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763623
+#EXTINF:-1 tvg-id="1763622" tvg-name="BEIN SPORTS Xtra 10 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS Xtra 10 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763622
+#EXTINF:-1 tvg-id="936494" tvg-name="BEIN  SPORTS NBA 4k" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN  SPORTS NBA 4k
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936494
+#EXTINF:-1 tvg-id="936503" tvg-name="BEIN  SPORTS NEWS HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS NEWS HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936503
+#EXTINF:-1 tvg-id="936502" tvg-name="BEIN  SPORTS GLOBAL HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS GLOBAL HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936502
+#EXTINF:-1 tvg-id="83616" tvg-name="BEIN  SPORTS 1 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 1 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83616
+#EXTINF:-1 tvg-id="83615" tvg-name="BEIN  SPORTS 2 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 2 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83615
+#EXTINF:-1 tvg-id="83614" tvg-name="BEIN  SPORTS 3 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 3 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83614
+#EXTINF:-1 tvg-id="83613" tvg-name="BEIN  SPORTS 4 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 4 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83613
+#EXTINF:-1 tvg-id="83612" tvg-name="BEIN  SPORTS 5 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 5 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83612
+#EXTINF:-1 tvg-id="83611" tvg-name="BEIN  SPORTS 6 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 6 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83611
+#EXTINF:-1 tvg-id="83610" tvg-name="BEIN  SPORTS 7 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 7 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83610
+#EXTINF:-1 tvg-id="121347" tvg-name="BEIN  SPORTS 8 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 8 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/121347
+#EXTINF:-1 tvg-id="83608" tvg-name="BEIN  SPORTS 9 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 9 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83608
+#EXTINF:-1 tvg-id="936504" tvg-name="BEIN  SPORTS 1 HEVC FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 1 HEVC FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936504
+#EXTINF:-1 tvg-id="936505" tvg-name="BEIN  SPORTS 2 HEVC FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 2 HEVC FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936505
+#EXTINF:-1 tvg-id="936506" tvg-name="BEIN  SPORTS 3 HEVC FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 3 HEVC FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936506
+#EXTINF:-1 tvg-id="936507" tvg-name="BEIN  SPORTS 1 HEVC EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 1 HEVC EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936507
+#EXTINF:-1 tvg-id="936508" tvg-name="BEIN  SPORTS 2 HEVC EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS 2 HEVC EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936508
+#EXTINF:-1 tvg-id="936509" tvg-name="BEIN SPORTS  3 HEVC EN" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS  3 HEVC EN
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936509
+#EXTINF:-1 tvg-id="936510" tvg-name="BEIN SPORTS XTRA 1 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS XTRA 1 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936510
+#EXTINF:-1 tvg-id="936511" tvg-name="BEIN SPORTS XTRA 2 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS XTRA 2 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936511
+#EXTINF:-1 tvg-id="83607" tvg-name="BEIN  SPORTS Xtra 3 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS Xtra 3 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/83607
+#EXTINF:-1 tvg-id="1763635" tvg-name="BEIN SPORTS Xtra 4 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS Xtra 4 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763635
+#EXTINF:-1 tvg-id="1763634" tvg-name="BEIN SPORTS Xtra 5 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS Xtra 5 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763634
+#EXTINF:-1 tvg-id="1763633" tvg-name="BEIN SPORTS Xtra 6 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS Xtra 6 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763633
+#EXTINF:-1 tvg-id="1763632" tvg-name="BEIN SPORTS Xtra 7 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS Xtra 7 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763632
+#EXTINF:-1 tvg-id="1763631" tvg-name="BEIN SPORTS Xtra 8 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS Xtra 8 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763631
+#EXTINF:-1 tvg-id="1763630" tvg-name="BEIN SPORTS Xtra 9 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS Xtra 9 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763630
+#EXTINF:-1 tvg-id="1763629" tvg-name="BEIN SPORTS Xtra 10 HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN SPORTS Xtra 10 HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1763629
+#EXTINF:-1 tvg-id="936512" tvg-name="BEIN  SPORTS NBA HEVC" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS HEVC", BEIN  SPORTS NBA HEVC
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936512
+#EXTINF:-1 tvg-id="936492" tvg-name="BEIN SPORTS EVENT 1 4k" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS EVENT 1 4k
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936492
+#EXTINF:-1 tvg-id="936493" tvg-name="BEIN SPORTS EVENT 2 4k" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="AR- BEIN SPORTS 4K", BEIN SPORTS EVENT 2 4k
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936493
+#EXTINF:-1 tvg-id="937932" tvg-name="AR- AL FAJR 1" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/alfadjr.jpg" group-title="AR- AL FAJR الفجر", AR- AL FAJR 1
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/937932
+#EXTINF:-1 tvg-id="937933" tvg-name="AR- AL FAJR 2" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/alfadjr.jpg" group-title="AR- AL FAJR الفجر", AR- AL FAJR 2
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/937933
+#EXTINF:-1 tvg-id="937936" tvg-name="AR- AL FAJR 3" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/alfadjr.jpg" group-title="AR- AL FAJR الفجر", AR- AL FAJR 3
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/937936
+#EXTINF:-1 tvg-id="937937" tvg-name="AR- AL FAJR 4" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/alfadjr.jpg" group-title="AR- AL FAJR الفجر", AR- AL FAJR 4
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/937937
+#EXTINF:-1 tvg-id="937938" tvg-name="AR- AL FAJR 5" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/alfadjr.jpg" group-title="AR- AL FAJR الفجر", AR- AL FAJR 5
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/937938
+
+#EXTINF:-1 tvg-id="1936522" tvg-name="AR- Alwan Sport 1 FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936522
+#EXTINF:-1 tvg-id="1936521" tvg-name="AR- Alwan Sport 1 HD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 1 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936521
+#EXTINF:-1 tvg-id="1936520" tvg-name="AR- Alwan Sport 1 SD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 1 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936520
+#EXTINF:-1 tvg-id="1936519" tvg-name="AR- Alwan Sport 2 FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 2 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936519
+#EXTINF:-1 tvg-id="1936518" tvg-name="AR- Alwan Sport 2 HD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 2 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936518
+#EXTINF:-1 tvg-id="1936517" tvg-name="AR- Alwan Sport 2 SD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 2 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936517
+#EXTINF:-1 tvg-id="1936516" tvg-name="AR- Alwan Sport 3 FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 3 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936516
+#EXTINF:-1 tvg-id="1936515" tvg-name="AR- Alwan Sport 3 HD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 3 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936515
+#EXTINF:-1 tvg-id="1936514" tvg-name="AR- Alwan Sport 3 SD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 3 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936514
+#EXTINF:-1 tvg-id="1936513" tvg-name="AR- Alwan Sport 4 FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 4 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936513
+#EXTINF:-1 tvg-id="1936512" tvg-name="AR- Alwan Sport 4 HD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 4 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936512
+#EXTINF:-1 tvg-id="1936511" tvg-name="AR- Alwan Sport 4 SD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 4 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936511
+#EXTINF:-1 tvg-id="1936510" tvg-name="AR- Alwan Sport 5 FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 5 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936510
+#EXTINF:-1 tvg-id="1936509" tvg-name="AR- Alwan Sport 5 HD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 5 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936509
+#EXTINF:-1 tvg-id="1936508" tvg-name="AR- Alwan Sport 5 SD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 5 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936508
+#EXTINF:-1 tvg-id="1936507" tvg-name="AR- Alwan Sport 6 FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 6 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936507
+#EXTINF:-1 tvg-id="1936506" tvg-name="AR- Alwan Sport 6 HD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 6 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936506
+#EXTINF:-1 tvg-id="1936505" tvg-name="AR- Alwan Sport 6 SD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Sport 6 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936505
+#EXTINF:-1 tvg-id="1936499" tvg-name="AR- Alwan Turkey FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Turkey FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936499
+#EXTINF:-1 tvg-id="1936504" tvg-name="AR- Alwan Aflam 1 FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Aflam 1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936504
+#EXTINF:-1 tvg-id="1936503" tvg-name="AR- Alwan Aflam 2 FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Aflam 2 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936503
+#EXTINF:-1 tvg-id="1936502" tvg-name="AR- Alwan Alwathaeqye FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Alwathaeqye FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936502
+#EXTINF:-1 tvg-id="1936501" tvg-name="AR- Alwan Atfal FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Atfal FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936501
+#EXTINF:-1 tvg-id="1936500" tvg-name="AR- Alwan Mosalsalat FHD" tvg-logo="https://alwansports.com/wp-content/uploads/2026/07/%D8%A7%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-scaled.png" group-title="AR- ALWAN SPORTS", AR- Alwan Mosalsalat FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1936500
+#EXTINF:-1 tvg-id="963568" tvg-name="FR- M6 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/M6.png" group-title="EU- FR GENERAL", FR- M6 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963568
+#EXTINF:-1 tvg-id="963569" tvg-name="FR- M6 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/M6.png" group-title="EU- FR GENERAL", FR- M6 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963569
+#EXTINF:-1 tvg-id="963567" tvg-name="FR- M6 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/M6.png" group-title="EU- FR GENERAL", FR- M6 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963567
+#EXTINF:-1 tvg-id="963549" tvg-name="FR- TF1 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TF1.png" group-title="EU- FR GENERAL", FR- TF1 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963549
+#EXTINF:-1 tvg-id="963550" tvg-name="FR- TF1 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TF1.png" group-title="EU- FR GENERAL", FR- TF1 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963550
+#EXTINF:-1 tvg-id="963551" tvg-name="FR- TF1 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TF1.png" group-title="EU- FR GENERAL", FR- TF1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963551
+#EXTINF:-1 tvg-id="963582" tvg-name="FR- TF1 SERIES FILMS SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TF1_SERIE.png" group-title="EU- FR GENERAL", FR- TF1 SERIES FILMS SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963582
+#EXTINF:-1 tvg-id="963583" tvg-name="FR- TF1 SERIES FILMS HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TF1_SERIE.png" group-title="EU- FR GENERAL", FR- TF1 SERIES FILMS HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963583
+#EXTINF:-1 tvg-id="963584" tvg-name="FR- TF1 SERIES / FILMS FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TF1_SERIE.png" group-title="EU- FR GENERAL", FR- TF1 SERIES / FILMS FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963584
+#EXTINF:-1 tvg-id="963555" tvg-name="FR- FRANCE 2 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE2FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 2 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963555
+#EXTINF:-1 tvg-id="963556" tvg-name="FR- FRANCE 2 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE2FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 2 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963556
+#EXTINF:-1 tvg-id="963557" tvg-name="FR- FRANCE 2 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE2FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 2 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963557
+#EXTINF:-1 tvg-id="963558" tvg-name="FR- FRANCE 3 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE3FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 3 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963558
+#EXTINF:-1 tvg-id="963559" tvg-name="FR- FRANCE 3 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE3FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 3 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963559
+#EXTINF:-1 tvg-id="963560" tvg-name="FR- FRANCE 3 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE3FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 3 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963560
+#EXTINF:-1 tvg-id="963561" tvg-name="FR- FRANCE 4 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE4FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 4 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963561
+#EXTINF:-1 tvg-id="963562" tvg-name="FR- FRANCE 4 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE4FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 4 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963562
+#EXTINF:-1 tvg-id="963563" tvg-name="FR- FRANCE 4 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE4FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 4 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963563
+#EXTINF:-1 tvg-id="963564" tvg-name="FR- FRANCE 5 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE5FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 5 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963564
+#EXTINF:-1 tvg-id="963565" tvg-name="FR- FRANCE 5 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE5FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 5 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963565
+#EXTINF:-1 tvg-id="963566" tvg-name="FR- FRANCE 5 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/FRANCE5FHD.png" group-title="EU- FR GENERAL", FR- FRANCE 5 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963566
+#EXTINF:-1 tvg-id="1061447" tvg-name="FR- TV5 MONDE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TV5MONDE.png" group-title="EU- FR GENERAL", FR- TV5 MONDE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1061447
+#EXTINF:-1 tvg-id="1061448" tvg-name="FR- TV5 MONDE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TV5MONDE.png" group-title="EU- FR GENERAL", FR- TV5 MONDE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1061448
+#EXTINF:-1 tvg-id="1061449" tvg-name="FR- TV5 MONDE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TV5MONDE.png" group-title="EU- FR GENERAL", FR- TV5 MONDE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1061449
+#EXTINF:-1 tvg-id="963594" tvg-name="FR- W9 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/W9.png" group-title="EU- FR GENERAL", FR- W9 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963594
+#EXTINF:-1 tvg-id="963595" tvg-name="FR- W9 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/W9.png" group-title="EU- FR GENERAL", FR- W9 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963595
+#EXTINF:-1 tvg-id="963596" tvg-name="FR- W9 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/W9.png" group-title="EU- FR GENERAL", FR- W9 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963596
+#EXTINF:-1 tvg-id="963591" tvg-name="FR- RTL9 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RTL9.png" group-title="EU- FR GENERAL", FR- RTL9 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963591
+#EXTINF:-1 tvg-id="963592" tvg-name="FR- RTL9 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RTL9.png" group-title="EU- FR GENERAL", FR- RTL9 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963592
+#EXTINF:-1 tvg-id="963593" tvg-name="FR- RTL9 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RTL9.png" group-title="EU- FR GENERAL", FR- RTL9 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963593
+#EXTINF:-1 tvg-id="963597" tvg-name="FR- C8 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/C8.jpg" group-title="EU- FR GENERAL", FR- C8 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963597
+#EXTINF:-1 tvg-id="963598" tvg-name="FR- C8 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/C8.jpg" group-title="EU- FR GENERAL", FR- C8 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963598
+#EXTINF:-1 tvg-id="963599" tvg-name="FR- C8 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/C8.jpg" group-title="EU- FR GENERAL", FR- C8 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963599
+#EXTINF:-1 tvg-id="963588" tvg-name="FR- AB1 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/AB1.png" group-title="EU- FR GENERAL", FR- AB1 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963588
+#EXTINF:-1 tvg-id="963589" tvg-name="FR- AB1 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/AB1.png" group-title="EU- FR GENERAL", FR- AB1 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963589
+#EXTINF:-1 tvg-id="963590" tvg-name="FR- AB1 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/AB1.png" group-title="EU- FR GENERAL", FR- AB1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963590
+#EXTINF:-1 tvg-id="963573" tvg-name="FR- TMC SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TMC.png" group-title="EU- FR GENERAL", FR- TMC SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963573
+#EXTINF:-1 tvg-id="963574" tvg-name="FR- TMC HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TMC.png" group-title="EU- FR GENERAL", FR- TMC HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963574
+#EXTINF:-1 tvg-id="963575" tvg-name="FR- TMC FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TMC.png" group-title="EU- FR GENERAL", FR- TMC FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963575
+#EXTINF:-1 tvg-id="1849278" tvg-name="FR- TLC SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/tlcnorge.png" group-title="EU- FR GENERAL", FR- TLC SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1849278
+#EXTINF:-1 tvg-id="1849277" tvg-name="FR- TLC HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/tlcnorge.png" group-title="EU- FR GENERAL", FR- TLC HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1849277
+#EXTINF:-1 tvg-id="1849279" tvg-name="FR- TLC FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/tlcnorge.png" group-title="EU- FR GENERAL", FR- TLC FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1849279
+#EXTINF:-1 tvg-id="963579" tvg-name="FR- TFX SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TFX.png" group-title="EU- FR GENERAL", FR- TFX SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963579
+#EXTINF:-1 tvg-id="963580" tvg-name="FR- TFX HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TFX.png" group-title="EU- FR GENERAL", FR- TFX HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963580
+#EXTINF:-1 tvg-id="963581" tvg-name="FR- TFX FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TFX.png" group-title="EU- FR GENERAL", FR- TFX FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963581
+#EXTINF:-1 tvg-id="963585" tvg-name="FR- TEVA SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TEVAHD.png" group-title="EU- FR GENERAL", FR- TEVA SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963585
+#EXTINF:-1 tvg-id="963586" tvg-name="FR- TEVA HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TEVAHD.png" group-title="EU- FR GENERAL", FR- TEVA HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963586
+#EXTINF:-1 tvg-id="963587" tvg-name="FR- TEVA FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TEVAHD.png" group-title="EU- FR GENERAL", FR- TEVA FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963587
+#EXTINF:-1 tvg-id="968994" tvg-name="FR- 13EME RUE  SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/13-EME-RUE.png" group-title="EU- FR GENERAL", FR- 13EME RUE  SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/968994
+#EXTINF:-1 tvg-id="968993" tvg-name="FR- 13EME RUE  HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/13-EME-RUE.png" group-title="EU- FR GENERAL", FR- 13EME RUE  HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/968993
+#EXTINF:-1 tvg-id="968992" tvg-name="FR- 13EME RUE  FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/13-EME-RUE.png" group-title="EU- FR GENERAL", FR- 13EME RUE  FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/968992
+#EXTINF:-1 tvg-id="963615" tvg-name="FR- WARNER TV SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/WARNER.png" group-title="EU- FR GENERAL", FR- WARNER TV SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963615
+#EXTINF:-1 tvg-id="963616" tvg-name="FR- WARNER TV HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/WARNER.png" group-title="EU- FR GENERAL", FR- WARNER TV HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963616
+#EXTINF:-1 tvg-id="963617" tvg-name="FR- WARNER TV FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/WARNER.png" group-title="EU- FR GENERAL", FR- WARNER TV FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963617
+#EXTINF:-1 tvg-id="963606" tvg-name="FR- TV BREIZH SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TVBREIZH.png" group-title="EU- FR GENERAL", FR- TV BREIZH SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963606
+#EXTINF:-1 tvg-id="963607" tvg-name="FR- TV BREIZH HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TVBREIZH.png" group-title="EU- FR GENERAL", FR- TV BREIZH HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963607
+#EXTINF:-1 tvg-id="963608" tvg-name="FR- TV BREIZH FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TVBREIZH.png" group-title="EU- FR GENERAL", FR- TV BREIZH FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963608
+#EXTINF:-1 tvg-id="963570" tvg-name="FR- 6TER SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/6TER.png" group-title="EU- FR GENERAL", FR- 6TER SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963570
+#EXTINF:-1 tvg-id="963571" tvg-name="FR- 6TER HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/6TER.png" group-title="EU- FR GENERAL", FR- 6TER HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963571
+#EXTINF:-1 tvg-id="963572" tvg-name="FR- 6TER FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/6TER.png" group-title="EU- FR GENERAL", FR- 6TER FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963572
+#EXTINF:-1 tvg-id="963660" tvg-name="FR- A+ SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgbLhDx_OhgjxwRyXCWCLrAJfNwyudn6xWOg&s" group-title="EU- FR GENERAL", FR- A+ SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963660
+#EXTINF:-1 tvg-id="963661" tvg-name="FR- A+ HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgbLhDx_OhgjxwRyXCWCLrAJfNwyudn6xWOg&s" group-title="EU- FR GENERAL", FR- A+ HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963661
+#EXTINF:-1 tvg-id="963662" tvg-name="FR- A+ FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgbLhDx_OhgjxwRyXCWCLrAJfNwyudn6xWOg&s" group-title="EU- FR GENERAL", FR- A+ FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963662
+#EXTINF:-1 tvg-id="963663" tvg-name="FR- ARTE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/ARTEHD.png" group-title="EU- FR GENERAL", FR- ARTE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963663
+#EXTINF:-1 tvg-id="963664" tvg-name="FR- ARTE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/ARTEHD.png" group-title="EU- FR GENERAL", FR- ARTE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963664
+#EXTINF:-1 tvg-id="963665" tvg-name="FR- ARTE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/ARTE.png" group-title="EU- FR GENERAL", FR- ARTE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963665
+#EXTINF:-1 tvg-id="963639" tvg-name="FR- BET SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/BET.png" group-title="EU- FR GENERAL", FR- BET SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963639
+#EXTINF:-1 tvg-id="963640" tvg-name="FR- BET HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/BET.png" group-title="EU- FR GENERAL", FR- BET HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963640
+#EXTINF:-1 tvg-id="963641" tvg-name="FR- BET FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/BET.png" group-title="EU- FR GENERAL", FR- BET FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963641
+#EXTINF:-1 tvg-id="963630" tvg-name="FR- CHERIE 25 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CH%C3%89RIE-25.png" group-title="EU- FR GENERAL", FR- CHERIE 25 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963630
+#EXTINF:-1 tvg-id="963631" tvg-name="FR- CHERIE 25 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CH%C3%89RIE-25.png" group-title="EU- FR GENERAL", FR- CHERIE 25 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963631
+#EXTINF:-1 tvg-id="963632" tvg-name="FR- CHERIE 25 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CH%C3%89RIE-25.png" group-title="EU- FR GENERAL", FR- CHERIE 25 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963632
+#EXTINF:-1 tvg-id="963624" tvg-name="FR- COMEDIE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/COMEDIE+.png" group-title="EU- FR GENERAL", FR- COMEDIE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963624
+#EXTINF:-1 tvg-id="963625" tvg-name="FR- COMEDIE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/COMEDIE+.png" group-title="EU- FR GENERAL", FR- COMEDIE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963625
+#EXTINF:-1 tvg-id="963626" tvg-name="FR- COMEDIE+ FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/COMEDIE+.png" group-title="EU- FR GENERAL", FR- COMEDIE+ FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963626
+#EXTINF:-1 tvg-id="963600" tvg-name="FR- CSTAR SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CSTAR.png" group-title="EU- FR GENERAL", FR- CSTAR SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963600
+#EXTINF:-1 tvg-id="963601" tvg-name="FR- CSTAR HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CSTAR.png" group-title="EU- FR GENERAL", FR- CSTAR HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963601
+#EXTINF:-1 tvg-id="963602" tvg-name="FR- CSTAR FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CSTAR.png" group-title="EU- FR GENERAL", FR- CSTAR FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963602
+#EXTINF:-1 tvg-id="963657" tvg-name="FR- NOLLYWOOD SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/nollywood.png" group-title="EU- FR GENERAL", FR- NOLLYWOOD SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963657
+#EXTINF:-1 tvg-id="963658" tvg-name="FR- NOLLYWOOD HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/nollywood.png" group-title="EU- FR GENERAL", FR- NOLLYWOOD HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963658
+#EXTINF:-1 tvg-id="963659" tvg-name="FR- NOLLYWOOD FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/nollywood.png" group-title="EU- FR GENERAL", FR- NOLLYWOOD FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963659
+#EXTINF:-1 tvg-id="963672" tvg-name="FR- NOVELAS TV SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/NOVELASTV.png" group-title="EU- FR GENERAL", FR- NOVELAS TV SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963672
+#EXTINF:-1 tvg-id="963673" tvg-name="FR- NOVELAS TV HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/NOVELASTV.png" group-title="EU- FR GENERAL", FR- NOVELAS TV HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963673
+#EXTINF:-1 tvg-id="963674" tvg-name="FR- NOVELAS TV FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/NOVELASTV.png" group-title="EU- FR GENERAL", FR- NOVELAS TV FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963674
+#EXTINF:-1 tvg-id="963633" tvg-name="FR- NRJ 12 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/NRJ-12.png" group-title="EU- FR GENERAL", FR- NRJ 12 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963633
+#EXTINF:-1 tvg-id="963634" tvg-name="FR- NRJ 12 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/NRJ-12.png" group-title="EU- FR GENERAL", FR- NRJ 12 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963634
+#EXTINF:-1 tvg-id="963635" tvg-name="FR- NRJ 12 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/NRJ-12.png" group-title="EU- FR GENERAL", FR- NRJ 12 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963635
+#EXTINF:-1 tvg-id="963666" tvg-name="FR- OLYMPIA TV SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/OLYMPIA.png" group-title="EU- FR GENERAL", FR- OLYMPIA TV SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963666
+#EXTINF:-1 tvg-id="963667" tvg-name="FR- OLYMPIA TV HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/OLYMPIA.png" group-title="EU- FR GENERAL", FR- OLYMPIA TV HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963667
+#EXTINF:-1 tvg-id="963668" tvg-name="FR- OLYMPIA TV FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/OLYMPIA.png" group-title="EU- FR GENERAL", FR- OLYMPIA TV FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963668
+#EXTINF:-1 tvg-id="963621" tvg-name="FR- PARIS PREMIERE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/PARISPREMIERE.png" group-title="EU- FR GENERAL", FR- PARIS PREMIERE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963621
+#EXTINF:-1 tvg-id="963622" tvg-name="FR- PARIS PREMIERE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/PARISPREMIERE.png" group-title="EU- FR GENERAL", FR- PARIS PREMIERE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963622
+#EXTINF:-1 tvg-id="963623" tvg-name="FR- PARIS PREMIERE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/PARISPREMIERE.png" group-title="EU- FR GENERAL", FR- PARIS PREMIERE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963623
+#EXTINF:-1 tvg-id="963618" tvg-name="FR- POLAR+ SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/POLAR.png" group-title="EU- FR GENERAL", FR- POLAR+ SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963618
+#EXTINF:-1 tvg-id="963619" tvg-name="FR- POLAR+ HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/POLAR.png" group-title="EU- FR GENERAL", FR- POLAR+ HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963619
+#EXTINF:-1 tvg-id="963620" tvg-name="FR- POLAR+ FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/POLAR.png" group-title="EU- FR GENERAL", FR- POLAR+ FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963620
+#EXTINF:-1 tvg-id="963627" tvg-name="FR- RMC STORY SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMCSTORYFHD.png" group-title="EU- FR GENERAL", FR- RMC STORY SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963627
+#EXTINF:-1 tvg-id="963628" tvg-name="FR- RMC STORY HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMCSTORYFHD.png" group-title="EU- FR GENERAL", FR- RMC STORY HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963628
+#EXTINF:-1 tvg-id="963629" tvg-name="FR- RMC STORY FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMCSTORYFHD.png" group-title="EU- FR GENERAL", FR- RMC STORY FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963629
+#EXTINF:-1 tvg-id="963603" tvg-name="FR- SERIE CLUB SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/SERIECLUBTV.png" group-title="EU- FR GENERAL", FR- SERIE CLUB SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963603
+#EXTINF:-1 tvg-id="963604" tvg-name="FR- SERIE CLUB HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/SERIECLUBTV.png" group-title="EU- FR GENERAL", FR- SERIE CLUB HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963604
+#EXTINF:-1 tvg-id="963605" tvg-name="FR- SERIE CLUB FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/SERIECLUBTV.png" group-title="EU- FR GENERAL", FR- SERIE CLUB FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963605
+#EXTINF:-1 tvg-id="963612" tvg-name="FR- SYFY SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/SYFYHD.png" group-title="EU- FR GENERAL", FR- SYFY SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963612
+#EXTINF:-1 tvg-id="963613" tvg-name="FR- SYFY HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/SYFYHD.png" group-title="EU- FR GENERAL", FR- SYFY HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963613
+#EXTINF:-1 tvg-id="963614" tvg-name="FR- SYFY FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/SYFYHD.png" group-title="EU- FR GENERAL", FR- SYFY FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963614
+#EXTINF:-1 tvg-id="1061447" tvg-name="FR- TV5 MONDE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TV5MONDE.png" group-title="EU- FR GENERAL", FR- TV5 MONDE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1061447
+#EXTINF:-1 tvg-id="1061448" tvg-name="FR- TV5 MONDE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TV5MONDE.png" group-title="EU- FR GENERAL", FR- TV5 MONDE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1061448
+#EXTINF:-1 tvg-id="1061449" tvg-name="FR- TV5 MONDE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TV5MONDE.png" group-title="EU- FR GENERAL", FR- TV5 MONDE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1061449
+#EXTINF:-1 tvg-id="963891" tvg-name="FR- ACTION SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/ACTIONHD-1.png" group-title="EU- FR CINEMA", FR- ACTION SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963891
+#EXTINF:-1 tvg-id="963892" tvg-name="FR- ACTION HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/ACTIONHD-1.png" group-title="EU- FR CINEMA", FR- ACTION HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963892
+#EXTINF:-1 tvg-id="963893" tvg-name="FR- ACTION FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/ACTIONHD-1.png" group-title="EU- FR CINEMA", FR- ACTION FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963893
+#EXTINF:-1 tvg-id="963837" tvg-name="FR- CANAL+ SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+.png" group-title="EU- FR CINEMA", FR- CANAL+ SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963837
+#EXTINF:-1 tvg-id="963838" tvg-name="FR- CANAL+ HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+.png" group-title="EU- FR CINEMA", FR- CANAL+ HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963838
+#EXTINF:-1 tvg-id="963839" tvg-name="FR- CANAL+ FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+.png" group-title="EU- FR CINEMA", FR- CANAL+ FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963839
+#EXTINF:-1 tvg-id="963846" tvg-name="FR- CANAL+ BOX OFFICE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+-BOX-OFFICE-FHD.png" group-title="EU- FR CINEMA", FR- CANAL+ BOX OFFICE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963846
+#EXTINF:-1 tvg-id="963847" tvg-name="FR- CANAL+ BOX OFFICE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+-BOX-OFFICE-FHD.png" group-title="EU- FR CINEMA", FR- CANAL+ BOX OFFICE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963847
+#EXTINF:-1 tvg-id="963848" tvg-name="FR- CANAL+ BOX OFFICE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+-BOX-OFFICE-FHD.png" group-title="EU- FR CINEMA", FR- CANAL+ BOX OFFICE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963848
+#EXTINF:-1 tvg-id="963849" tvg-name="FR- CANAL+ CINEMA SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Canal+_cinema.png" group-title="EU- FR CINEMA", FR- CANAL+ CINEMA SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963849
+#EXTINF:-1 tvg-id="963850" tvg-name="FR- CANAL+ CINEMA HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Canal+_cinema.png" group-title="EU- FR CINEMA", FR- CANAL+ CINEMA HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963850
+#EXTINF:-1 tvg-id="963851" tvg-name="FR- CANAL+ CINEMA FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Canal+_cinema.png" group-title="EU- FR CINEMA", FR- CANAL+ CINEMA FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963851
+#EXTINF:-1 tvg-id="963843" tvg-name="FR- CANAL+ GRAND ECRAN SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/LCanal+Grand-%C3%89cran.png" group-title="EU- FR CINEMA", FR- CANAL+ GRAND ECRAN SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963843
+#EXTINF:-1 tvg-id="963844" tvg-name="FR- CANAL+ GRAND ECRAN HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/LCanal+Grand-%C3%89cran.png" group-title="EU- FR CINEMA", FR- CANAL+ GRAND ECRAN HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963844
+#EXTINF:-1 tvg-id="963845" tvg-name="FR- CANAL+ GRAND ECRAN FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/LCanal+Grand-%C3%89cran.png" group-title="EU- FR CINEMA", FR- CANAL+ GRAND ECRAN FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963845
+#EXTINF:-1 tvg-id="963852" tvg-name="FR- CANAL + KIDS  SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Canal+_Kids.png" group-title="EU- FR CINEMA", FR- CANAL + KIDS  SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963852
+#EXTINF:-1 tvg-id="963853" tvg-name="FR- CANAL + KIDS HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Canal+_Kids.png" group-title="EU- FR CINEMA", FR- CANAL + KIDS HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963853
+#EXTINF:-1 tvg-id="963854" tvg-name="FR- CANAL + KIDS FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Canal+_Kids.png" group-title="EU- FR CINEMA", FR- CANAL + KIDS FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963854
+#EXTINF:-1 tvg-id="963840" tvg-name="FR- CANAL+ SERIES SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+-SERIES.png" group-title="EU- FR CINEMA", FR- CANAL+ SERIES SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963840
+#EXTINF:-1 tvg-id="963841" tvg-name="FR- CANAL+ SERIES HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+-SERIES.png" group-title="EU- FR CINEMA", FR- CANAL+ SERIES HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963841
+#EXTINF:-1 tvg-id="963842" tvg-name="FR- CANAL+ SERIE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL+-SERIES.png" group-title="EU- FR CINEMA", FR- CANAL+ SERIE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963842
+#EXTINF:-1 tvg-id="963867" tvg-name="FR- CINE+ CLASSIC SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINECLASSIC.png" group-title="EU- FR CINEMA", FR- CINE+ CLASSIC SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963867
+#EXTINF:-1 tvg-id="963868" tvg-name="FR- CINE+ CLASSIC HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINECLASSIC.png" group-title="EU- FR CINEMA", FR- CINE+ CLASSIC HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963868
+#EXTINF:-1 tvg-id="963869" tvg-name="FR- CINE+ CLASSIC FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINECLASSIC.png" group-title="EU- FR CINEMA", FR- CINE+ CLASSIC FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963869
+#EXTINF:-1 tvg-id="963870" tvg-name="FR- CINE+ CLUB SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINECLUB.png" group-title="EU- FR CINEMA", FR- CINE+ CLUB SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963870
+#EXTINF:-1 tvg-id="963871" tvg-name="FR- CINE+ CLUB HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINECLUB.png" group-title="EU- FR CINEMA", FR- CINE+ CLUB HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963871
+#EXTINF:-1 tvg-id="963872" tvg-name="FR- CINE+ CLUB FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINECLUB.png" group-title="EU- FR CINEMA", FR- CINE+ CLUB FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963872
+#EXTINF:-1 tvg-id="963861" tvg-name="FR- CINE+ EMOTION SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEEMOTION.png" group-title="EU- FR CINEMA", FR- CINE+ EMOTION SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963861
+#EXTINF:-1 tvg-id="963862" tvg-name="FR- CINE+ EMOTION HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEEMOTION.png" group-title="EU- FR CINEMA", FR- CINE+ EMOTION HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963862
+#EXTINF:-1 tvg-id="963863" tvg-name="FR- CINE+ EMOTION FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEEMOTION.png" group-title="EU- FR CINEMA", FR- CINE+ EMOTION FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963863
+#EXTINF:-1 tvg-id="963864" tvg-name="FR- CINE+ FAMIZ SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/cineplusfamiz.png" group-title="EU- FR CINEMA", FR- CINE+ FAMIZ SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963864
+#EXTINF:-1 tvg-id="963865" tvg-name="FR- CINE+ FAMIZ HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEFAMIZ.png" group-title="EU- FR CINEMA", FR- CINE+ FAMIZ HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963865
+#EXTINF:-1 tvg-id="963866" tvg-name="FR- CINE+ FAMIZ FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEFAMIZ.png" group-title="EU- FR CINEMA", FR- CINE+ FAMIZ FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963866
+#EXTINF:-1 tvg-id="963858" tvg-name="FR- CINE+ FRISSON SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEFRISSON.png" group-title="EU- FR CINEMA", FR- CINE+ FRISSON SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963858
+#EXTINF:-1 tvg-id="963859" tvg-name="FR- CINE+ FRISSON HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEFRISSON.png" group-title="EU- FR CINEMA", FR- CINE+ FRISSON HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963859
+#EXTINF:-1 tvg-id="963860" tvg-name="FR- CINE+ FRISSON FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/cineplusfrisson.png" group-title="EU- FR CINEMA", FR- CINE+ FRISSON FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963860
+#EXTINF:-1 tvg-id="963855" tvg-name="FR- CINE+ PREMIER SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEPREMIER.png" group-title="EU- FR CINEMA", FR- CINE+ PREMIER SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963855
+#EXTINF:-1 tvg-id="963856" tvg-name="FR- CINE+ PREMIER HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEPREMIER.png" group-title="EU- FR CINEMA", FR- CINE+ PREMIER HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963856
+#EXTINF:-1 tvg-id="963857" tvg-name="FR- CINE+ PREMIER FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CINEPREMIER.png" group-title="EU- FR CINEMA", FR- CINE+ PREMIER FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963857
+#EXTINF:-1 tvg-id="2017591" tvg-name="FR- Comedy Central SD" tvg-logo="" group-title="EU- FR CINEMA", FR- Comedy Central SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/2017591
+#EXTINF:-1 tvg-id="2017592" tvg-name="FR- Comedy Central HD" tvg-logo="" group-title="EU- FR CINEMA", FR- Comedy Central HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/2017592
+#EXTINF:-1 tvg-id="2017593" tvg-name="FR- Comedy Central FHD" tvg-logo="" group-title="EU- FR CINEMA", FR- Comedy Central FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/2017593
+#EXTINF:-1 tvg-id="963885" tvg-name="FR- PARAMOUNT CHANNEL SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/PARAMOUNT-D%C3%89CAL%C3%89.png" group-title="EU- FR CINEMA", FR- PARAMOUNT CHANNEL SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963885
+#EXTINF:-1 tvg-id="963886" tvg-name="FR- PARAMOUNT CHANNEL HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/PARAMOUNT-D%C3%89CAL%C3%89.png" group-title="EU- FR CINEMA", FR- PARAMOUNT CHANNEL HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963886
+#EXTINF:-1 tvg-id="963887" tvg-name="FR- PARAMOUNT CHANNEL FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/PARAMOUNT-D%C3%89CAL%C3%89.png" group-title="EU- FR CINEMA", FR- PARAMOUNT CHANNEL FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963887
+#EXTINF:-1 tvg-id="963888" tvg-name="FR- PARAMOUNT DECALE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/paramount.png" group-title="EU- FR CINEMA", FR- PARAMOUNT DECALE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963888
+#EXTINF:-1 tvg-id="963889" tvg-name="FR- PARAMOUNT DECALE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/PARAMOUNT-D%C3%89CAL%C3%89.png" group-title="EU- FR CINEMA", FR- PARAMOUNT DECALE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963889
+#EXTINF:-1 tvg-id="963890" tvg-name="FR- PARAMOUNT DECALE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/PARAMOUNT-D%C3%89CAL%C3%89.png" group-title="EU- FR CINEMA", FR- PARAMOUNT DECALE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963890
+#EXTINF:-1 tvg-id="963882" tvg-name="FR- TCM CINEMA SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TCMCINEMATV.png" group-title="EU- FR CINEMA", FR- TCM CINEMA SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963882
+#EXTINF:-1 tvg-id="963883" tvg-name="FR- TCM CINEMA HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TCMCINEMATV.png" group-title="EU- FR CINEMA", FR- TCM CINEMA HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963883
+#EXTINF:-1 tvg-id="963884" tvg-name="FR- TCM CINEMA FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/TCMCINEMATV.png" group-title="EU- FR CINEMA", FR- TCM CINEMA FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963884
+#EXTINF:-1 tvg-id="963639" tvg-name="FR- BET SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/BET.png" group-title="EU- FR GENERAL", FR- BET SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963639
+#EXTINF:-1 tvg-id="963640" tvg-name="FR- BET HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/BET.png" group-title="EU- FR GENERAL", FR- BET HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963640
+#EXTINF:-1 tvg-id="963641" tvg-name="FR- BET FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/BET.png" group-title="EU- FR GENERAL", FR- BET FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963641
+#EXTINF:-1 tvg-id="1551388" tvg-name="FR- CANAL+ LIVE 1" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 1
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551388
+#EXTINF:-1 tvg-id="1865769" tvg-name="FR- CANAL+ LIVE 1 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 1 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865769
+#EXTINF:-1 tvg-id="1551387" tvg-name="FR- CANAL+ LIVE 2" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 2
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551387
+#EXTINF:-1 tvg-id="1865768" tvg-name="FR- CANAL+ LIVE 2 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 2 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865768
+#EXTINF:-1 tvg-id="1551386" tvg-name="FR- CANAL+ LIVE 3" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 3
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551386
+#EXTINF:-1 tvg-id="1865767" tvg-name="FR- CANAL+ LIVE 3 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 3 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865767
+#EXTINF:-1 tvg-id="1551369" tvg-name="FR- CANAL+ LIVE 4" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 4
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551369
+#EXTINF:-1 tvg-id="1865766" tvg-name="FR- CANAL+ LIVE 4 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 4 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865766
+#EXTINF:-1 tvg-id="1551385" tvg-name="FR- CANAL+ LIVE 5" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 5
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551385
+#EXTINF:-1 tvg-id="1865765" tvg-name="FR- CANAL+ LIVE 5 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 5 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865765
+#EXTINF:-1 tvg-id="1551384" tvg-name="FR- CANAL+ LIVE 6" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 6
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551384
+#EXTINF:-1 tvg-id="1865764" tvg-name="FR- CANAL+ LIVE 6 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 6 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865764
+#EXTINF:-1 tvg-id="1551383" tvg-name="FR- CANAL+ LIVE 7" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 7
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551383
+#EXTINF:-1 tvg-id="1865763" tvg-name="FR- CANAL+ LIVE 7 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 7 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865763
+#EXTINF:-1 tvg-id="1551381" tvg-name="FR- CANAL+ LIVE 8" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 8
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551381
+#EXTINF:-1 tvg-id="1865762" tvg-name="FR- CANAL+ LIVE 8 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 8 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865762
+#EXTINF:-1 tvg-id="1551380" tvg-name="FR- CANAL+ LIVE 9" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 9
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551380
+#EXTINF:-1 tvg-id="1865761" tvg-name="FR- CANAL+ LIVE 9 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 9 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865761
+#EXTINF:-1 tvg-id="1551379" tvg-name="FR- CANAL+ LIVE 10" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 10
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551379
+#EXTINF:-1 tvg-id="1865760" tvg-name="FR- CANAL+ LIVE 10 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 10 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865760
+#EXTINF:-1 tvg-id="1551378" tvg-name="FR- CANAL+ LIVE 11" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 11
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551378
+#EXTINF:-1 tvg-id="1865759" tvg-name="FR- CANAL+ LIVE 11 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 11 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865759
+#EXTINF:-1 tvg-id="1551377" tvg-name="FR- CANAL+ LIVE 12" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 12
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551377
+#EXTINF:-1 tvg-id="1865758" tvg-name="FR- CANAL+ LIVE 12 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 12 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865758
+#EXTINF:-1 tvg-id="1551376" tvg-name="FR- CANAL+ LIVE 13" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 13
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551376
+#EXTINF:-1 tvg-id="1865757" tvg-name="FR- CANAL+ LIVE 13 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 13 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865757
+#EXTINF:-1 tvg-id="1551375" tvg-name="FR- CANAL+ LIVE 14" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 14
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551375
+#EXTINF:-1 tvg-id="1865756" tvg-name="FR- CANAL+ LIVE 14 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 14 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865756
+#EXTINF:-1 tvg-id="1551374" tvg-name="FR- CANAL+ LIVE 15" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 15
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551374
+#EXTINF:-1 tvg-id="1865755" tvg-name="FR- CANAL+ LIVE 15 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 15 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865755
+#EXTINF:-1 tvg-id="1551373" tvg-name="FR- CANAL+ LIVE 16" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 16
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551373
+#EXTINF:-1 tvg-id="1865754" tvg-name="FR- CANAL+ LIVE 16 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 16 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865754
+#EXTINF:-1 tvg-id="1551372" tvg-name="FR- CANAL+ LIVE 17" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 17
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551372
+#EXTINF:-1 tvg-id="1865753" tvg-name="FR- CANAL+ LIVE 17 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 17 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865753
+#EXTINF:-1 tvg-id="1551371" tvg-name="FR- CANAL+ LIVE 18" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 18
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551371
+#EXTINF:-1 tvg-id="1865752" tvg-name="FR- CANAL+ LIVE 18 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 18 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865752
+#EXTINF:-1 tvg-id="1551370" tvg-name="FR- CANAL+ LIVE 19" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 19
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1551370
+#EXTINF:-1 tvg-id="1865751" tvg-name="FR- CANAL+ LIVE 19 (backup 1)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/3/35/Canal_Plus_Sport_2009.svg/308px-Canal_Plus_Sport_2009.svg.png?20101231190900" group-title="EU- FR CANAL+ LIVE", FR- CANAL+ LIVE 19 (backup 1)
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1865751
+#EXTINF:-1 tvg-id="1661086" tvg-name="FR- L' EQUIPE LIVE 1" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/L_EQUIPE.png" group-title="EU- FR SPORTS", FR- L' EQUIPE LIVE 1
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1661086
+#EXTINF:-1 tvg-id="1661087" tvg-name="FR- L' EQUIPE LIVE 2" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/L_EQUIPE.png" group-title="EU- FR SPORTS", FR- L' EQUIPE LIVE 2
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1661087
+#EXTINF:-1 tvg-id="963927" tvg-name="FR- L'EQUIPE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/L_EQUIPE.png" group-title="EU- FR SPORTS", FR- L'EQUIPE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963927
+#EXTINF:-1 tvg-id="963928" tvg-name="FR- L'EQUIPE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/L_EQUIPE.png" group-title="EU- FR SPORTS", FR- L'EQUIPE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963928
+#EXTINF:-1 tvg-id="963929" tvg-name="FR- L'EQUIPE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/L_EQUIPE.png" group-title="EU- FR SPORTS", FR- L'EQUIPE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963929
+#EXTINF:-1 tvg-id="963945" tvg-name="FR- EQUIDIA LIVE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EQUIDIALIVEFHD.png" group-title="EU- FR SPORTS", FR- EQUIDIA LIVE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963945
+#EXTINF:-1 tvg-id="963946" tvg-name="FR- EQUIDIA LIVE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EQUIDIALIVEFHD.png" group-title="EU- FR SPORTS", FR- EQUIDIA LIVE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963946
+#EXTINF:-1 tvg-id="963947" tvg-name="FR- EQUIDIA LIVE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EQUIDIALIVEFHD.png" group-title="EU- FR SPORTS", FR- EQUIDIA LIVE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963947
+#EXTINF:-1 tvg-id="964407" tvg-name="FR- INFOSPORT+ SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/INFOSPORT+.png" group-title="EU- FR SPORTS", FR- INFOSPORT+ SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/964407
+#EXTINF:-1 tvg-id="964408" tvg-name="FR- INFOSPORT+ HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/INFOSPORT+.png" group-title="EU- FR SPORTS", FR- INFOSPORT+ HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/964408
+#EXTINF:-1 tvg-id="964409" tvg-name="FR-  INFOSPORT+ FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/INFOSPORT+.png" group-title="EU- FR SPORTS", FR-  INFOSPORT+ FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/964409
+#EXTINF:-1 tvg-id="963897" tvg-name="FR- CANAL+ SPORT SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANALHD.png" group-title="EU- FR SPORTS", FR- CANAL+ SPORT SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963897
+#EXTINF:-1 tvg-id="963898" tvg-name="FR- CANAL+ SPORT HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANALHD.png" group-title="EU- FR SPORTS", FR- CANAL+ SPORT HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963898
+#EXTINF:-1 tvg-id="963899" tvg-name="FR- CANAL+ SPORT FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANALHD.png" group-title="EU- FR SPORTS", FR- CANAL+ SPORT FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963899
+#EXTINF:-1 tvg-id="963903" tvg-name="FR- CANAL+ SPORT 360 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL-360.png" group-title="EU- FR SPORTS", FR- CANAL+ SPORT 360 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963903
+#EXTINF:-1 tvg-id="963904" tvg-name="FR- CANAL+ SPORT 360 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL-360.png" group-title="EU- FR SPORTS", FR- CANAL+ SPORT 360 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963904
+#EXTINF:-1 tvg-id="963905" tvg-name="FR-  CANAL+ SPORT 360 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL-360.png" group-title="EU- FR SPORTS", FR-  CANAL+ SPORT 360 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963905
+#EXTINF:-1 tvg-id="963900" tvg-name="FR- CANAL+ FOOT SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL-FOOT.png" group-title="EU- FR SPORTS", FR- CANAL+ FOOT SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963900
+#EXTINF:-1 tvg-id="963901" tvg-name="FR- CANAL+ FOOT HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL-FOOT.png" group-title="EU- FR SPORTS", FR- CANAL+ FOOT HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963901
+#EXTINF:-1 tvg-id="963902" tvg-name="FR- CANAL+ FOOT FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/CANAL-FOOT.png" group-title="EU- FR SPORTS", FR- CANAL+ FOOT FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963902
+#EXTINF:-1 tvg-id="963906" tvg-name="FR- CANAL+ PREMIER LEAGUE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/canalpluspremierleague.png" group-title="EU- FR SPORTS", FR- CANAL+ PREMIER LEAGUE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963906
+#EXTINF:-1 tvg-id="963907" tvg-name="FR- CANAL+ PREMIER LEAGUE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/canalpluspremierleague.png" group-title="EU- FR SPORTS", FR- CANAL+ PREMIER LEAGUE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963907
+#EXTINF:-1 tvg-id="963908" tvg-name="FR- CANAL+ PREMIER LEAGUE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/canalpluspremierleague.png" group-title="EU- FR SPORTS", FR- CANAL+ PREMIER LEAGUE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963908
+#EXTINF:-1 tvg-id="963941" tvg-name="FR- AUTO MOTO LA CHAINE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/AUTOMOTO.png" group-title="EU- FR SPORTS", FR- AUTO MOTO LA CHAINE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963941
+#EXTINF:-1 tvg-id="963940" tvg-name="FR- AUTO MOTO LA CHAINE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/AUTOMOTO.png" group-title="EU- FR SPORTS", FR- AUTO MOTO LA CHAINE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963940
+#EXTINF:-1 tvg-id="963939" tvg-name="FR- AUTO MOTO LA CHAINE SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/AUTOMOTO.png" group-title="EU- FR SPORTS", FR- AUTO MOTO LA CHAINE SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963939
+#EXTINF:-1 tvg-id="963921" tvg-name="FR- EUROSPORT 1 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EUROSPORT1HD.png" group-title="EU- FR SPORTS", FR- EUROSPORT 1 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963921
+#EXTINF:-1 tvg-id="963922" tvg-name="FR- EUROSPORT 1 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EUROSPORT1HD.png" group-title="EU- FR SPORTS", FR- EUROSPORT 1 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963922
+#EXTINF:-1 tvg-id="963923" tvg-name="FR- EUROSPORT 1 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EUROSPORT1HD.png" group-title="EU- FR SPORTS", FR- EUROSPORT 1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963923
+#EXTINF:-1 tvg-id="963924" tvg-name="FR- EUROSPORT 2 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EUROSPORT2HD.png" group-title="EU- FR SPORTS", FR- EUROSPORT 2 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963924
+#EXTINF:-1 tvg-id="963925" tvg-name="FR- EUROSPORT 2 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EUROSPORT2HD.png" group-title="EU- FR SPORTS", FR- EUROSPORT 2 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963925
+#EXTINF:-1 tvg-id="963926" tvg-name="FR- EUROSPORT 2 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/EUROSPORT2HD.png" group-title="EU- FR SPORTS", FR- EUROSPORT 2 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963926
+#EXTINF:-1 tvg-id="963933" tvg-name="FR- GOLF + SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/GOLF+.png" group-title="EU- FR SPORTS", FR- GOLF + SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963933
+#EXTINF:-1 tvg-id="963934" tvg-name="FR- GOLF + HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/GOLF+.png" group-title="EU- FR SPORTS", FR- GOLF + HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963934
+#EXTINF:-1 tvg-id="963935" tvg-name="FR- GOLF+ FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/GOLF+.png" group-title="EU- FR SPORTS", FR- GOLF+ FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963935
+#EXTINF:-1 tvg-id="963930" tvg-name="FR- GOLF CHANNEL SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Golf_Channel_Logo.png" group-title="EU- FR SPORTS", FR- GOLF CHANNEL SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963930
+#EXTINF:-1 tvg-id="963931" tvg-name="FR- GOLF CHANNEL HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Golf_Channel_Logo.png" group-title="EU- FR SPORTS", FR- GOLF CHANNEL HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963931
+#EXTINF:-1 tvg-id="963932" tvg-name="FR- GOLF CHANNEL FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/Golf_Channel_Logo.png" group-title="EU- FR SPORTS", FR- GOLF CHANNEL FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/963932
+#EXTINF:-1 tvg-id="1843834" tvg-name="FR- OL TV" tvg-logo="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQBCgMBEQACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAAAQMCBAYFBwj/xABDEAABAwIEAwQFBwkJAQAAAAABAAIDBBEFEiExBkFRBxMyYRQicYGRFSNCk6Gy0RYXJFJVYoKxwTM1Q1RkcnSD0iX/xAAbAQADAQEBAQEAAAAAAAAAAAAAAQIDBAUGB//EACwRAQEAAgEEAQQCAQMFAAAAAAABAhEDBBIhMRMFIkFRMmFCFHGRBhVSobH/2gAMAwEAAhEDEQA/AOOXe7BMhBbEEJkwK7OGeHl9RfvYrZgJAQBAEwlAEgIAgCAIAgCCEX0GQ2XJfb08f4wQYghNNqFURaFNKEEJpEEIAgCAlM9CBpmuJ61EFRBCcIOyPyFfNd+H8XjcltzorShICAIAgCAlAQgCAICUAQQgCVvg5N1kNly329LHxAoFE4WxVIlBTRUXQQmQhIEwmyAgpAQEoMTNmuJ6ghIgCqA5ITVZ3Xbh/F4/JPvoqKQS2ehMaQmWhBaEBKNgQEIAgCAIJKADdTn6acf8oyGy5Y9GoKabROIFUTsOyZIQQmQEBJQWkILQgaElJTCEJ2sXG9aiEiAKoQgVg4WXTw5fh53Vcesu5C1rDGCjuadoqlTYJ7RoT2NCC0JDQnsaQjY0I2faJdw7RPY0JoApz9Lw/lGYXK9FBTQKomiaaJgQQgCZCAIAgaEghNNomSxcL1xNNEwKiEqEOTwtxu2fJh346YFdm+6PM1cLqpCzvhvjJUEG6XeeWDewZkMmIRQVTbxVIMJJ3aTsQeodZK5eNo+NEOF1MmJR4azIJ5XZWF2jXaafG1vbon8k7d0/jV0FDPXumbAAXxQulLDoSBvbzReaT2m8Va2XyT+SH8OaQ3yS+WLnTZ1OVReb9Nseln5MqmZ21WXHjPTErXG1zZQWsYWCpFEfgY+KkLmvt6GF3EpGhUzonCEEIAmBBCBoQBAQUEhUipRoLFwvXEyonEiYEAQVjEhXM7GWfFMiy233RzTC4XVSufN1YSV7uBzUtRQ1OG4iPUb8/DK0XfByc4dQNCRzAdzWGVrfsi/EqeePEGnMw1bAKmkeH3bI5pzFoPmRmHwU919Lx45r09dzYKXiiqxWijDaSaKR0sf6udof8HNdf25gouds0U48dPB4lwMYTJC+N+eKVov+4/ofaNR7D0VTOtuPHu8PFItuq3aq46QrkrnyzxjAldGOEcnJyb9MStfDmu6JyouItIzsEVCQsMp5dvHftSkqsbJklMhBaEDQgaEDQgxMqITUFNFqE4ipVp3Vi857YmQghMCZCAJhHJOWxGWEqAdVefHbNxz8PNjL217GAxU8onc6Uw1dPaaJxF2OaNHtcOltb9L72XJn4d81+FuIl8dP6C5zgKdwmo3Odc9276IPOxss2mG2xBilXiD8tFDE6b5OdDUsebCUNubtH61jsq1E5XTJ1ZDiXd0c9REAKGKldK93ilDzke3TlmAPkSiSIuWU9OblikhlfFM0tljcWvb0I3W2NjK92TGxWnfIn4sqWS+RXwVBFt1Uy8bZ3CesfNQbLXDz5c/L48flC02w0HRPabEhY5+3Rw+kpbaVCNka9FRCQEASAgCAKoVLqkVBVSM7UWVSIqUJ2sXnPeEyEJEATlITAlaA7Jz2nL+Np3Zsl/qbjlZ+FT6d34TKe1lJUSUVTFUReON2YX59R7Dsrtx5Z4Y9mfT3WTpI6Whilo5IGelRziS9JLbLHC4eIOPhynn5ea5Mp506seS38f8ADKjw6v4mmio8PL640kYhdWyDu4428gCNTp11UW6afLx4+/bqKTslYYwazFnd5baGMAfao72eXVb9RVxN2b10jW1WH1LaqdsYbI2QZXSkaAg7Xsn8lGHUY7+6PD4Y4Gkx6CoLq5lJUU8pjlppIjnYfMXTudi+Tnxl+2bjZx7s4mwihFU7Eo5AZo4soit43Bt9/NXjzfqMLzXO+fT0PzRz/RxeIf8ASfxTx6jXuIz5NzWPhH5oqn9sRfUn8Vr/AK3+nL8Z+aGp/bEX1B/FL/WX9H2K5uyOqZC9zcVic5rSQ3uSL+W6qdb59JvF4fOMrmlzXjK5pIc08iNCuvLzJRwTXh7/AAhwvPxPWT08MzYGwsD3yubm3OgXNy8vxt7HVv7Jpo2Oe/GYg1oJce5OgHvWP+rv6R2vm0oa2aRrHh7GuIa+1swuuvG7haYpkIAmBOAT0VE4m1BVRnaKozoqRaJ6SsXmPoBMhBCCEAQBB6DtZPH2nOfbV4b6oC8/LL7q9ziw1xyf0xcy+6MeS43cTycGPJj25R7XDcTsUni4fmqHxQTzBzHNFz1c332v00Xdebj5cO6+3hc3Tc/S592F+191wvDKTCaGOjw+FsMMewG5PMk8yeq4Lds8srld1NdidDh+X06rgpy7bvZA26clpNiKaOeMSQva9jxdr2uuClQ5ni+A4W+PiajbaaksKoN/xoCfWB6lu4V4+fFXMsrOz8J4/mj/ACajnzAR+l0z819Ld603+COP2mS26ej+VGBC/wD9ak+sCntp9mX6etFI2WNskbg5jwC0jYhJLWxHE6LDGNkxCqip2PNmukdYEpybDZY5sjQ9jgWkXBGxCQfBu0nCW4VxVU5W5Yam07NNNfEB77r0uDPu49X8M54zfRuynCfk/hltTI20ta/vSTvl2b9i4+fLeda1l2p4z8mcNPp4n5aitd3TbHUN+kfh/NHBh3ZpfDtrW0XpFRIaEFoTITkAqRaEpyM7UK5GdonEWivRbTZBM15b6ATAghBaEDQgaEbPyyAU9/tp8dul9l5nc+hmHgS2Ox0vZvk/LKiz2vZ+UnrlP9Lqsb5cP1HCzp6+5haPnXwPtEjq38X15rib5vmQ7buuWXyWuHNMJrT0un6K8uEyxru+xv0v5FqxMXGl7/8AR83s9a3lf7VOeffdubqeKcWWtuw4k7v8nsS722T0WS9/9pUxjxzecji+Ks47JKETXEno1Jmv19VP/Lbp4cZeo1HyVzRkNrbdFcyenlhX6RwMWwWgH+mj+6Fnfbwsv5Vw3bU0OwvDAQD+kn7hWnDdVrwY91r0+yrGTiXDTaSZ16jD3dy6+5Z9A/DT+Epck1UcuPbUdpXDUuP0uHvpWfPxVLI3m20TyA4+7Q/FVw8nZbtlY7CmgjpqeOCFuWOJgY0eQFgsd78m+FdpWNfK/FU7Y35qai/R49dCR4z7zp/CF6HT4duEJyq3CRsgCCqFUidhVJtRdPTO0VSM7RUiiqJAmSUEzXlvoaIAmXkQBBiVulTHbJoWOfI6ePgtZ5fWaOpWFz+zK/065xffhP7XLj29ftLI2Xa2cNrJcMxCnrqcXlp5BIGnY23HvFx705lq7Ry8E5OO4X8vv+EYpTYxQQ1tE/PFKL25tPMHoQuiXc8Pjubiz4s7hl7jKuwugxDL6fRwVGU3b3rA63xTTjnlh/GtiKGOCJscEbY2NFmtaLAITbb5rnuLnS4nE3AaPV9WR6S+/wDZQg+t7zsEb8urp8eyXmy9T/69ufD6SqpBSVVNFNTgD5uRt26baJ7c0yu+6Vz/ABPw5gkXDuJSQ4XRxSMpZC17IWhzTlOo0U5XU26Onzyy5sZb7se7gn9z0P8Ax4/uhE8xlyzXJlHEdsgvh2GX/wAyfuFRyZWTw9P6Phjny5TKfhyPZ5iwwjiSIPdlgqvmZL7a+E+4/wAypwyu/Lu+o9NM+H7Z5j7jbRbPmnicY4wMC4eq60H50NyQ+bzoPx9yrjx7stB+eDqbu1O5J5r1J4AmEXQSU02oKuIqE0WiplaKk0QgVATBdBLF5b6HQghBpQNJAuoucjTHitZhi5s+Z6HF02mbW2XNlm78OHTZoqT0yrbEJmRHKSC8XulMt8eUTyTs5cK9luAwDx1bneTI7fzWWm/z5fiLWYPh7PF38h83AD7E9RF5M6vbQ0LfDRsJ6uJcknvz9WvUwrE6rCX/AKCI4mu8TA31Xe1Vjl2ufn6fDnms/wDl0kPHNmD0igcXdYpBY/Fazledl9Ku/tzamIcbVk0ZZQ07Ke/03uzkf0H2pXl/TTi+l4S7zy20MH4mkwts2albUzyvzPmfIQ53lspx5LPbo5+gx5r4y1J+HoHj+oG2Gx/Xn/yq+b+mH/Z8f/P/ANNLFeOJ67Dqqjdh8bBPE6MvExOW4tfZTeXcbcX0rHj5Mc+/1f0xpu0KppKSGBuGRuEUbWZjORewt+qic2p6GX0bHPK5d/v+ngcYcUzcSU9NFJRsg7iQvBbIXZjYjoOqz5OW5T07uh+nTpc7lMt7csbggt0de48iljk788Jp3kXapWU9PHG/CYZXMaAXmpIzEc7ZV28WuSyPl+t+mzgwvJK5zjHjOp4pipoZKVtLFCS4sZLnzu67Behx8M47vbyI5dbGJlUc00UKpnahUm0TjPYqRRWmiCEATAgLV5W30QjY0Wupucipx21mGLDPmjt4ult9swxcuXI9DDp5FjWrG5uvHh0yAUdzaYaZRPMMzJRux17dRzT48tXX7ZdTx92H+3l1cbw9jXDUEXCqzV048bubZ3SNIQEoAgItfdAYFqDitzEHFLmJNJWvJHolpcyassWiNNccmlLHbVR6bbla0w9Qro6fPWccPXcPfwZY/wBNRe/7fE4ehMxOJtQU2dqE2dQrhbAqkZ2pVRNFSaIIQYkBAXAHovIuUfTY4Wsw1YZc0jr4+mtWNYubPlejxdKzDVhlyO3Dh0zDLqLltrMZE5LKV+CyAxIPKyB49PZwSpz07oHeKI2F+bTst8vM7nkzHszyxeldSvSQUDTLMhKc10BIKAlAYEIOK3hB7k9sBTTSH1IZXn91hKNUvlwn+SiqoqmFgfNBJG06AvaRf4pWNePmwy/jXnTM0UOnGtGVm6eN1lP918k7uPKf1XnbGxX0uPmR+fWduViE0Wl1UTaHZVEVCrTPYqibRVGdoqIQBAEASAgN5rF8tlzWv0Xj6Wfpm2O6wuVrrx4scVrYSTsp8tfEi1sPkgrkz7sAILuYObZI9q3IXFZQVW0E3cVrHE+q4ZHLfj842OHqJrKZuiB5DkpSkFBNvD6GoxCXu6dlyBqSbBqcx36Y8vNjxY7ye7HwjOWAuq2A9A26v43DfqMv+LKLhqOGRrcQleGudZrmeE+3onONOXXZZT7G3BgmGxCoNXntA7xF1vVsn2Rln1PPlrtX09DgWIQyR0cbHWFi4E3b5pzHGoz5Oo4spcmjw9hL6bFKv0htxE0NYSNDfn9iWOOq26nqfk452ukc2w9UDystLI4N39uB4wqvSa/uWn1IBb2nmufO7r3Oh4+zDbmZWrLT1JWlOwJbbY148otKR5r6Hp8rlxSvhuvw7Oqzx/tgV0OKoTjO0VyItFURaJxNFUTRAEAQBAEAQHtspV8a/U+6RsMpwOSEXNYIgOSei7k5AEDatwskal6FxrvSaRWUyrB481rx+K5ubHumnv0E5npY3E+sBZ3tRfFc+HnHbZzJK06jg+vp4Y5aZ7gyRzrguO60468vr+LLKzKPTxHDKyqrm1FPXOjjFrNB2V2brl4+bHDHtyx23sRnibSGnfI10sjcrQTz6p7ZceGVz7pFNRJQZS2ataA6MMkAd4rI3FTDl/EcnHVDDMVe+heXRNfpY6FvRY71l4er8fy8Umft0buKqLKCGSl1tRZafJHnz6fnv21Z+LW5T3VMb20JKPkbY/T77tcjO4vc57iS5xJJKxt29XGammpKAlWsaczdFFbY3VeJWC05svb+n5d3Fp8l9bx7ept/cU3XoSPGtQr0ztE9ItE9ItE5CEwIAgCAIAgCA7IQgcl8hp+k9ye7AS0e2DmgINU5JUql5SXGu9C4oeUmkVlOJrE6q8WOTcwibu6gxE6SC49q1ym8duXH7c9PYusmuk5j11Qm+WyyvqmNysqJQ3oHlPbO8OF9xU6V73Znvc53Vx1QqYzH1EX0N0GyDza10JsSHILQTohSt6RxRINELjVlCmto8XEm2luvV+mX3Hzn/UGH8c4017Mj5fuE9JtE9FsTSIAgCAIAgCAIAgO9cAvkX6JtU4AJLiiQhDRrvcpqpGu9yTSRrvck0kUuN0HtiSqkRaxKuRllkjMWua9psWm4W2M8acvNfVe/FKJY2vH0hdYWNpdza3MgaMyAkOQWk5kFpIdZBaTmTCb9UghxHVAkUSOaNyB70lxpyzxN3kb8U+zK+ovvwx92PJxCRkhuw3XpfT8M8c/MeD9c5uLPhmMvlo3XtvkhVotpQWxAEAQBAEAQBAEAQHdvcV8i/QpWu9xQ0xa0jik0a73FTWmKh5SaRryE3QuK7lGk5VBKuMrUErWRlawJWuE8uXlr08Lee7cOQOix5fGTbp7vjbwcVnGtMxQjurNhukpLjYXRvw1mEastU9mwb7wiVNmmpLiU40aGD2BXJtllnY134jU/r/YtceLG+3Pn1GU9RRJWTuGsjviuni6fBw8/W8snitZ8ryTdx+K9Li4OOfh4XUdd1F/yV3PVdE48J6jivNyZe8i6v16Z22iE7Lqgm6CLoBdALoBdALoBdALoBdALoD//2Q==" group-title="EU- FR SPORTS", FR- OL TV
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1843834
+#EXTINF:-1 tvg-id="65653" tvg-name="FR- BEIN  SPORTS 1 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 1 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65653
+#EXTINF:-1 tvg-id="65652" tvg-name="FR- BEIN  SPORTS 2 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 2 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65652
+#EXTINF:-1 tvg-id="65651" tvg-name="FR- BEIN  SPORTS 3 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 3 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65651
+#EXTINF:-1 tvg-id="65650" tvg-name="FR- BEIN  SPORTS MAX 4 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 4 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65650
+#EXTINF:-1 tvg-id="65649" tvg-name="FR- BEIN  SPORTS MAX 5 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 5 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65649
+#EXTINF:-1 tvg-id="65648" tvg-name="FR- BEIN  SPORTS MAX 6 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 6 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65648
+#EXTINF:-1 tvg-id="65647" tvg-name="FR- BEIN  SPORTS MAX 7 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 7 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65647
+#EXTINF:-1 tvg-id="65646" tvg-name="FR- BEIN  SPORTS MAX 8 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 8 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65646
+#EXTINF:-1 tvg-id="402311" tvg-name="FR- BEIN SPORTS MAX 9 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN SPORTS MAX 9 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/402311
+#EXTINF:-1 tvg-id="402312" tvg-name="FR- BEIN  SPORTS MAX 10 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 10 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/402312
+#EXTINF:-1 tvg-id="52862" tvg-name="FR- BEIN  SPORTS 1 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/52862
+#EXTINF:-1 tvg-id="52861" tvg-name="FR- BEIN  SPORTS 2 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 2 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/52861
+#EXTINF:-1 tvg-id="52860" tvg-name="FR- BEIN  SPORTS 3 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 3 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/52860
+#EXTINF:-1 tvg-id="936417" tvg-name="FR- BEIN  SPORTS MAX 4 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 4 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936417
+#EXTINF:-1 tvg-id="936421" tvg-name="FR- BEIN  SPORTS MAX 5 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 5 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936421
+#EXTINF:-1 tvg-id="936420" tvg-name="FR- BEIN  SPORTS MAX 6 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 6 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936420
+#EXTINF:-1 tvg-id="936419" tvg-name="FR- BEIN  SPORTS MAX 7 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 7 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936419
+#EXTINF:-1 tvg-id="936418" tvg-name="FR- BEIN  SPORTS MAX 8 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 8 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936418
+#EXTINF:-1 tvg-id="936422" tvg-name="FR- BEIN SPORTS MAX 9 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN SPORTS MAX 9 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936422
+#EXTINF:-1 tvg-id="936423" tvg-name="FR- BEIN  SPORTS MAX 10 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 10 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936423
+#EXTINF:-1 tvg-id="121403" tvg-name="FR- BEIN SPORT 1 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN SPORT 1 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/121403
+#EXTINF:-1 tvg-id="121404" tvg-name="FR- BEIN SPORT 2 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN SPORT 2 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/121404
+#EXTINF:-1 tvg-id="121405" tvg-name="FR- BEIN SPORT 3 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN SPORT 3 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/121405
+#EXTINF:-1 tvg-id="936424" tvg-name="FR- BEIN  SPORTS MAX 4 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 4 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936424
+#EXTINF:-1 tvg-id="936428" tvg-name="FR- BEIN  SPORTS MAX 5 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 5 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936428
+#EXTINF:-1 tvg-id="936427" tvg-name="FR- BEIN  SPORTS MAX 6 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 6 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936427
+#EXTINF:-1 tvg-id="936426" tvg-name="FR- BEIN  SPORTS MAX 7 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 7 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936426
+#EXTINF:-1 tvg-id="936425" tvg-name="FR- BEIN  SPORTS MAX 8 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 8 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936425
+#EXTINF:-1 tvg-id="936429" tvg-name="FR- BEIN SPORTS MAX 9 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN SPORTS MAX 9 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936429
+#EXTINF:-1 tvg-id="936430" tvg-name="FR- BEIN  SPORTS MAX 10 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 10 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936430
+#EXTINF:-1 tvg-id="962495" tvg-name="FR- BEIN  SPORTS 1 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 1 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962495
+#EXTINF:-1 tvg-id="962496" tvg-name="FR- BEIN  SPORTS 2 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 2 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962496
+#EXTINF:-1 tvg-id="962497" tvg-name="FR- BEIN  SPORTS 3 4K FR" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS 3 4K FR
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962497
+#EXTINF:-1 tvg-id="962498" tvg-name="FR- BEIN  SPORTS MAX 4 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 4 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962498
+#EXTINF:-1 tvg-id="962499" tvg-name="FR- BEIN  SPORTS MAX 5 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 5 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962499
+#EXTINF:-1 tvg-id="962500" tvg-name="FR- BEIN  SPORTS MAX 6 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 6 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962500
+#EXTINF:-1 tvg-id="962501" tvg-name="FR- BEIN  SPORTS MAX 7 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 7 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962501
+#EXTINF:-1 tvg-id="962502" tvg-name="FR- BEIN  SPORTS MAX 8 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 8 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962502
+#EXTINF:-1 tvg-id="962503" tvg-name="FR- BEIN SPORTS MAX 9 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN SPORTS MAX 9 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962503
+#EXTINF:-1 tvg-id="962504" tvg-name="FR- BEIN  SPORTS MAX 10 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/beinsports.png" group-title="EU- FR BEIN SPORTS", FR- BEIN  SPORTS MAX 10 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962504
+#EXTINF:-1 tvg-id="1992213" tvg-name="FR- RMC TALK SPORT FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC TALK SPORT FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992213
+#EXTINF:-1 tvg-id="1992212" tvg-name="FR- RMC TALK SPORT HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC TALK SPORT HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992212
+#EXTINF:-1 tvg-id="1992211" tvg-name="FR- RMC MECANIC FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC MECANIC FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992211
+#EXTINF:-1 tvg-id="1992210" tvg-name="FR- RMC MECANIC HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC MECANIC HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992210
+#EXTINF:-1 tvg-id="1992209" tvg-name="FR- RMC WOW FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC WOW FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992209
+#EXTINF:-1 tvg-id="1992208" tvg-name="FR- RMC WOW HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC WOW HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992208
+#EXTINF:-1 tvg-id="1992207" tvg-name="FR- RMC MYSTÈRE FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC MYSTÈRE FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992207
+#EXTINF:-1 tvg-id="1992206" tvg-name="FR- RMC MYSTÈRE HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC MYSTÈRE HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992206
+#EXTINF:-1 tvg-id="1992205" tvg-name="FR- RMC J'IRAI DORMIR CHEZ VOUS FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC J'IRAI DORMIR CHEZ VOUS FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992205
+#EXTINF:-1 tvg-id="1992204" tvg-name="FR- RMC J'IRAI DORMIR CHEZ VOUS HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC J'IRAI DORMIR CHEZ VOUS HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992204
+#EXTINF:-1 tvg-id="1992203" tvg-name="FR- RMC ALERTE SECOURS FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC ALERTE SECOURS FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992203
+#EXTINF:-1 tvg-id="1992202" tvg-name="FR- RMC ALERTE SECOURS HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC ALERTE SECOURS HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/1992202
+#EXTINF:-1 tvg-id="65639" tvg-name="FR- RMC SPORT 1 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 1 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65639
+#EXTINF:-1 tvg-id="65638" tvg-name="FR- RMC SPORT 2 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 2 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65638
+#EXTINF:-1 tvg-id="65637" tvg-name="FR- RMC SPORT 3 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 3 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65637
+#EXTINF:-1 tvg-id="65636" tvg-name="FR- RMC SPORT  4 HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT  4 HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65636
+#EXTINF:-1 tvg-id="65635" tvg-name="FR- RMC SPORT ACCESSS HD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT ACCESSS HD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/65635
+#EXTINF:-1 tvg-id="52863" tvg-name="FR- RMC SPORT 1 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 1 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/52863
+#EXTINF:-1 tvg-id="52864" tvg-name="FR- RMC SPORT 2 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 2 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/52864
+#EXTINF:-1 tvg-id="52865" tvg-name="FR- RMC SPORT 3 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 3 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/52865
+#EXTINF:-1 tvg-id="52866" tvg-name="FR- RMC SPORT 4 FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 4 FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/52866
+#EXTINF:-1 tvg-id="936342" tvg-name="FR- RMC SPORT ACCESS FHD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT ACCESS FHD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936342
+#EXTINF:-1 tvg-id="121406" tvg-name="FR- RMC SPORT 1 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 1 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/121406
+#EXTINF:-1 tvg-id="121407" tvg-name="FR- RMC SPORT 2 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 2 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/121407
+#EXTINF:-1 tvg-id="121408" tvg-name="FR- RMC SPORT 3 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 3 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/121408
+#EXTINF:-1 tvg-id="121409" tvg-name="FR- RMC SPORT 4 SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 4 SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/121409
+#EXTINF:-1 tvg-id="936354" tvg-name="FR- RMC SPORT ACCESS SD" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT ACCESS SD
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/936354
+#EXTINF:-1 tvg-id="962618" tvg-name="FR- RMC SPORT 1 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 1 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962618
+#EXTINF:-1 tvg-id="962619" tvg-name="FR- RMC SPORT 2 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 2 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962619
+#EXTINF:-1 tvg-id="962620" tvg-name="FR- RMC SPORT 3 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 3 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962620
+#EXTINF:-1 tvg-id="962621" tvg-name="FR- RMC SPORT 4 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT 4 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962621
+#EXTINF:-1 tvg-id="962622" tvg-name="FR- RMC SPORT ACCESS 4K" tvg-logo="http://pngpicdlogo.xyz/logos/picons/logos/france/RMC-SPORT-LIVE.png" group-title="EU- FR RMC SPORTS", FR- RMC SPORT ACCESS 4K
+http://utrecht.euro24.vip:80/4c:57:39:3d:cf:d5/3wwuw6pfm7/962622
