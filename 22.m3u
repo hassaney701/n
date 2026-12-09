@@ -1,37 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/jojcinema.png" group-title="JOJ Sport",JOJ Cinema
-http://212.102.38.45/live/test_joj_cinema_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/jojfamilyhd.png" group-title="JOJ Sport",JOJ Family SK
-http://212.102.38.45/live/test_joj_family_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novaaction.png" group-title="TV mix",Nova Action
-http://212.102.38.45/live/nova_action_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novacinema.png" group-title="TV mix",Nova Cinema
-http://212.102.38.45/live/nova_cinema_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novafun.png" group-title="TV mix",Nova Fun
-http://212.102.38.45/live/nova_fun_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primakrimi.png" group-title="RO_ Prima Sport",Prima KRIMI
-http://212.102.38.45/live/prima_krimi_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primalovehd.png" group-title="RO_ Prima Sport",Prima love SK
-http://212.102.38.45/live/prima_love_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primashow.png" group-title="RO_ Prima Sport",Prima Show
-http://212.102.38.45/live/test_prima_show_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primastar.png" group-title="RO_ Prima Sport",Prima Star
-http://212.102.38.45/live/test_prima_star_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primazoomhd.png" group-title="RO_ Prima Sport",Prima ZOOM
-http://212.102.38.45/live/test_prima_zoom_hevc/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/joj.png" group-title="JOJ Sport",JOJ
-http://212.102.38.45/live/test_joj_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jojkrimi.png" group-title="JOJ Sport",JOJ Krimi
-http://212.102.38.45/live/test_wau_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jojsport.png" group-title="JOJ Sport",JOJ Šport
-http://212.102.38.45/live/test_joj_sport_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/nova.png" group-title="TV mix",Nova
-http://212.102.38.45/live/nova_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/novalady.png" group-title="TV mix",Nova Lady
-http://212.102.38.45/live/test_nova_lady_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.sweet.tv/images/icons/channels/v2/1602-joj-svet-hd.png" group-title="Mix_ Documentary",JOJ Svet
-http://212.102.38.45/live/test_joj_svet/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://staticeu.sweet.tv/images/icons/channels/v2/863-prima-cool-hd.png" group-title="RO_ Prima Sport",Prima COOL SK
-http://212.102.38.45/live/prima_cool_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://telly.cz/wp-content/themes/telly/dist/images/channel/nova-gold-2.png" group-title="TV mix",Nova Krimi
-http://212.102.38.45/live/nova_gold_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="EX YU RS ARENA SPORT 1" group-title="ARENA Sport SR",EX YU RS ARENA SPORT 1
+http://lb.wisp.cat/lb0/ArenaSport1_HR/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-name="EX YU RS ARENA SPORT 2" group-title="ARENA Sport SR",EX YU RS ARENA SPORT 2
+https://hls8.ua3.wisp.cat/ArenaSport2_HR/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-name="EX YU RS ARENA SPORT 3" group-title="ARENA Sport SR",EX YU RS ARENA SPORT 3
+http://lb.wisp.cat/lb0/ArenaSport3_HR/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-name="EX YU RS ARENA SPORT 4" group-title="ARENA Sport SR",EX YU RS ARENA SPORT 4
+http://lb.wisp.cat/lb0/ArenaSport4_HR/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-name="EX YU RS ARENA SPORT 5" group-title="ARENA Sport SR",EX YU RS ARENA SPORT 5
+http://lb.wisp.cat/lb0/ArenaSport5_HR/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-name="EX YU RS ARENA SPORT 6" group-title="ARENA Sport SR",EX YU RS ARENA SPORT 6
+https://hls8.ua3.wisp.cat/ArenaSport6_HR/video.m3u8?token=AUSnMTD
