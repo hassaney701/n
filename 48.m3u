@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 group-title="ES_ ESPÃNA",Canal Sur Andalucia
+http://neospaxy.top:8080/751667783802229039/81701340738166/5576
+#EXTINF:-1 tvg-logo=" https://i.ibb.co/81wJ3GH/telecinco.png  " group-title="ES_ ESPÃNA",TELECINCO
+http://vivaelbetis.neospaxy.top:8080/live/1471769709099/ab333158c4c2/5734.ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Vf2GT70/la1.png" group-title="ES_ ESPÃNA",LA 1
+http://vivaelbetis.neospaxy.top:8080/live/1471769709099/ab333158c4c2/5622.ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="ES_ VAMOS",M+VAMOS
+http://neospaxy.top:8080/751667783802229039/81701340738166/5630
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q95fBKV/deportes2.png" group-title="ES_ M+ Deportes",M+ DEPORTES 2
+http://neospaxy.top:8080/751667783802229039/81701340738166/5639
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="DAZN ES",DAZN LaLiga
+http://neospaxy.top:8080/751667783802229039/81701340738166/25125
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="DAZN ES",DAZN LaLiga 2
+http://neospaxy.top:8080/751667783802229039/81701340738166/57476
