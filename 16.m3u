@@ -1,49 +1,541 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="A LA CARTE 06" group-title="FR_ C+ PLAY & ALA CARTE",A LA CARTE 06
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/70
-#EXTINF:-1 tvg-name="AUTOMOTO LA CHAINE HD" tvg-logo="http://logofun.ddns.net:25461/logo/automotolachaine.png" group-title="FR_ GENERAL",AUTOMOTO LA CHAINE HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/49262
-#EXTINF:-1 tvg-name="C NEWS HD" tvg-logo="http://logofun.ddns.net:25461/logo/cnews.png" group-title="FR_ GENERAL",C NEWS HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/50066
-#EXTINF:-1 tvg-name="CANAL+ 360 HD" group-title="FR_ CANAL+",CANAL+ 360 HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/54738
-#EXTINF:-1 tvg-name="CANAL+ HD" tvg-logo="http://logofun.ddns.net:25461/logo/canalplus.png" group-title="FR_ CANAL+",CANAL+ HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/3326
-#EXTINF:-1 tvg-name="CANAL+ sports HD" tvg-logo="http://logofun.ddns.net:25461/logo/canalplussport.png" group-title="FR_ CANAL+",CANAL+ sports HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/50145
-#EXTINF:-1 tvg-name="COMEDIE+ HD" tvg-logo="http://logofun.ddns.net:25461/logo/comedieplus.png" group-title="FR_ France",COMEDIE+ HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/1458
-#EXTINF:-1 tvg-name="DAZN 1 HD" group-title="FR_ GENERAL",DAZN 1 HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/56313
-#EXTINF:-1 tvg-name="DISNEY JUNIOR HD" tvg-logo="http://logofun.ddns.net:25461/logo/disneyjunior.png" group-title="FR_ France",DISNEY JUNIOR HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/48619
-#EXTINF:-1 tvg-name="E! HD" group-title="FR_ GENERAL",E! HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/49266
-#EXTINF:-1 tvg-name="LIGUE 1 + 2 HD" group-title="FR_ GENERAL",LIGUE 1 + 2 HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/56644
-#EXTINF:-1 tvg-name="LIGUE 1 + 3 HD" group-title="FR_ GENERAL",LIGUE 1 + 3 HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/56645
-#EXTINF:-1 tvg-name="PLANETE+ CRIME HD" group-title="FR_ Documentary",PLANETE+ CRIME HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/2058
-#EXTINF:-1 tvg-name="PLANETE+ HD" tvg-logo="http://logofun.ddns.net:25461/logo/Planete+.png" group-title="FR_ Documentary",PLANETE+ HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/4494
-#EXTINF:-1 tvg-name="Pluto TV Catastrophe" group-title="FR_ GENERAL",Pluto TV Catastrophe
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/56584
-#EXTINF:-1 tvg-name="Pluto TV Paranormal" group-title="FR_ GENERAL",Pluto TV Paranormal
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/56608
-#EXTINF:-1 tvg-name="Pluto TV Romance" group-title="FR_ GENERAL",Pluto TV Romance
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/56603
-#EXTINF:-1 tvg-name="Pluto TV Séries Fantastiques" group-title="FR_ GENERAL",Pluto TV Séries Fantastiques
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/56591
-#EXTINF:-1 tvg-name="Pluto TV Thrillers" group-title="FR_ GENERAL",Pluto TV Thrillers
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/56599
-#EXTINF:-1 tvg-name="RTL9 HD" tvg-logo="http://logofun.ddns.net:25461/logo/rtl9.png" group-title="FR_ GENERAL",RTL9 HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/375
-#EXTINF:-1 tvg-name="Rotana Kids" group-title="Kids",Rotana Kids
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/52701
-#EXTINF:-1 tvg-name="Syfy HD" tvg-logo="http://logofun.ddns.net:25461/logo/syfy.png" group-title="FR_ France",Syfy HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/3220
-#EXTINF:-1 tvg-name="TOONAMI HD" tvg-logo="http://logofun.ddns.net:25461/logo/toonami.png" group-title="FR_ GENERAL",TOONAMI HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/50800
-#EXTINF:-1 tvg-name="TV5 MONDE HD" tvg-logo="http://logofun.ddns.net:25461/logo/tv5monde.png" group-title="FR_ Documentary",TV5 MONDE HD
-http://vip.sibfungold.org:8080/gazi2po2/@RoFdf1tble@QP588zr7dj@/49608
+#EXTINF:-1 tvg-name="A LA CARTE 2 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ALACARTE.png" group-title="FR_ C+ PLAY & ALA CARTE",A LA CARTE 2 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1134177.ts
+#EXTINF:-1 tvg-name="A LA CARTE 3 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ALACARTE.png" group-title="FR_ C+ PLAY & ALA CARTE",A LA CARTE 3 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1026777.ts
+#EXTINF:-1 tvg-name="CANAL PLAY 4 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ C+ PLAY & ALA CARTE",CANAL PLAY 4 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329173.ts
+#EXTINF:-1 tvg-name="CANAL PLAY 5 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ C+ PLAY & ALA CARTE",CANAL PLAY 5 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329174.ts
+#EXTINF:-1 tvg-name="CANAL PLAY 6 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ C+ PLAY & ALA CARTE",CANAL PLAY 6 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329175.ts
+#EXTINF:-1 tvg-name="CANAL PLAY 8 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ C+ PLAY & ALA CARTE",CANAL PLAY 8 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329177.ts
+#EXTINF:-1 tvg-name="CARAC 1 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CARAC_1.png" group-title="FR_ CARAC",CARAC 1 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60125.ts
+#EXTINF:-1 tvg-name="CARAC 3 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CARAC_3.png" group-title="FR_ CARAC",CARAC 3 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60101.ts
+#EXTINF:-1 tvg-name="CARAC 3 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CARAC_3.png" group-title="FR_ CARAC",CARAC 3 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60083.ts
+#EXTINF:-1 tvg-name="CINE+ CLASSIC FHD" tvg-logo="https://go4.pw/FRANCE/cinec.png" group-title="FR_ Cine+",CINE+ CLASSIC FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56851.ts
+#EXTINF:-1 tvg-name="CINE+ CLASSIC HEVC" tvg-logo="https://go4.pw/FRANCE/cinec.png" group-title="FR_ Cine+",CINE+ CLASSIC HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56826.ts
+#EXTINF:-1 tvg-name="CINE+ CLASSIC SD" tvg-logo="https://go4.pw/FRANCE/cinec.png" group-title="FR_ Cine+",CINE+ CLASSIC SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56801.ts
+#EXTINF:-1 tvg-name="CINE+ CLUB FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CINECLUB.png" group-title="FR_ Cine+",CINE+ CLUB FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56850.ts
+#EXTINF:-1 tvg-name="CINE+ EMOTION HEVC" tvg-logo="https://go4.pw/FRANCE/cinee.png" group-title="FR_ Cine+",CINE+ EMOTION HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56811.ts
+#EXTINF:-1 tvg-name="CINE+ EMOTION SD" tvg-logo="https://go4.pw/FRANCE/cinee.png" group-title="FR_ Cine+",CINE+ EMOTION SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56786.ts
+#EXTINF:-1 tvg-name="CINE+ FAMIZ FHD" tvg-logo="https://go4.pw/FRANCE/cinefa.png" group-title="FR_ Cine+",CINE+ FAMIZ FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56849.ts
+#EXTINF:-1 tvg-name="CINE+ FAMIZ HEVC" tvg-logo="https://go4.pw/FRANCE/cinefa.png" group-title="FR_ Cine+",CINE+ FAMIZ HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56824.ts
+#EXTINF:-1 tvg-name="CINE+ FAMIZ SD" tvg-logo="https://go4.pw/FRANCE/cinefa.png" group-title="FR_ Cine+",CINE+ FAMIZ SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56799.ts
+#EXTINF:-1 tvg-name="CINE+ FRISSON HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CINEFRISSON.png" group-title="FR_ Cine+",CINE+ FRISSON HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56807.ts
+#EXTINF:-1 tvg-name="CINE+ PREMIER FHD" tvg-logo="https://go4.pw/FRANCE/cinepre.png" group-title="FR_ Cine+",CINE+ PREMIER FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56835.ts
+#EXTINF:-1 tvg-name="CINE+ PREMIER HEVC" tvg-logo="https://go4.pw/FRANCE/cinepre.png" group-title="FR_ Cine+",CINE+ PREMIER HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56810.ts
+#EXTINF:-1 tvg-name="CINE+ PREMIER SD" tvg-logo="https://go4.pw/FRANCE/cinepre.png" group-title="FR_ Cine+",CINE+ PREMIER SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56785.ts
+#EXTINF:-1 tvg-name="CINÉ NANAR HD" tvg-logo="https://go4.pw/FRANCE/CINÉ_NANAR.png" group-title="FR_ Cine+",CINÉ NANAR HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/981260.ts
+#EXTINF:-1 tvg-name="ANIMAUX FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ANIMAUX.png" group-title="FR_ Documentary",ANIMAUX FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57096.ts
+#EXTINF:-1 tvg-name="ANIMAUX SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ANIMAUX.png" group-title="FR_ Documentary",ANIMAUX SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57036.ts
+#EXTINF:-1 tvg-name="ARTE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ARTE.png" group-title="FR_ Documentary",ARTE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57002.ts
+#EXTINF:-1 tvg-name="ARTE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ARTE.png" group-title="FR_ Documentary",ARTE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56916.ts
+#EXTINF:-1 tvg-name="CHASSE&PECHE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CHASSE_PECHE.png" group-title="FR_ Documentary",CHASSE&PECHE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57061.ts
+#EXTINF:-1 tvg-name="CHASSE&PECHE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CHASSE_PECHE.png" group-title="FR_ Documentary",CHASSE&PECHE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57031.ts
+#EXTINF:-1 tvg-name="CRIME DISTRICT FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CRIME_DISTRICT.png" group-title="FR_ Documentary",CRIME DISTRICT FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62679.ts
+#EXTINF:-1 tvg-name="CRIME DISTRICT SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CRIME_DISTRICT.png" group-title="FR_ Documentary",CRIME DISTRICT SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62677.ts
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL FHD" tvg-logo="https://go4.pw/AFRICA/CANAL+/Discovery-Channel.png" group-title="FR_ Documentary",DISCOVERY CHANNEL FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329874.ts
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/DISCOVERYCHANNELHD.png" group-title="FR_ Documentary",DISCOVERY CHANNEL SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57026.ts
+#EXTINF:-1 tvg-name="DISCOVERY ID FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/DISCOVERYCHANNELHD.png" group-title="FR_ Documentary",DISCOVERY ID FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57086.ts
+#EXTINF:-1 tvg-name="DISCOVERY ID HEVC" tvg-logo="https://go4.pw/LATINO/DiscoveryInv.png" group-title="FR_ Documentary",DISCOVERY ID HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62681.ts
+#EXTINF:-1 tvg-name="DISCOVERY INVESTIGATION FHD" tvg-logo="https://go4.pw/AFRICA/CANAL+/Discovery-Channel.png" group-title="FR_ Documentary",DISCOVERY INVESTIGATION FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57089.ts
+#EXTINF:-1 tvg-name="HISTOIRE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/HISTOIRE_sd.png" group-title="FR_ Documentary",HISTOIRE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62676.ts
+#EXTINF:-1 tvg-name="HISTOIRE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/HISTOIRE_sd.png" group-title="FR_ Documentary",HISTOIRE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62675.ts
+#EXTINF:-1 tvg-name="HISTOIRE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/HISTOIRE_sd.png" group-title="FR_ Documentary",HISTOIRE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62674.ts
+#EXTINF:-1 tvg-name="MUSEUM FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/MUSEUM_SD.png" group-title="FR_ Documentary",MUSEUM FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57084.ts
+#EXTINF:-1 tvg-name="MUSEUM HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/MUSEUM_SD.png" group-title="FR_ Documentary",MUSEUM HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57054.ts
+#EXTINF:-1 tvg-name="MY ZEN NATURE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/MY_ZEN_NATURE.png" group-title="FR_ Documentary",MY ZEN NATURE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/231635.ts
+#EXTINF:-1 tvg-name="MY ZEN NATURE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/MY_ZEN_NATURE.png" group-title="FR_ Documentary",MY ZEN NATURE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/231646.ts
+#EXTINF:-1 tvg-name="NAT GEO WILD SD" tvg-logo="https://go4.pw/EUROPE/EXYU/EXYO/NATGEOWILD-1.png" group-title="FR_ Documentary",NAT GEO WILD SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57028.ts
+#EXTINF:-1 tvg-name="NATIONAL GEO SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/NATIONIALGEOGRAPHICCHANNELHD.png" group-title="FR_ Documentary",NATIONAL GEO SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57019.ts
+#EXTINF:-1 tvg-name="PLANETE A&E HEVC" tvg-logo="https://go4.pw/FRANCE/avent.png" group-title="FR_ Documentary",PLANETE A&E HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57053.ts
+#EXTINF:-1 tvg-name="PLANETE A&E SD" tvg-logo="https://go4.pw/FRANCE/avent.png" group-title="FR_ Documentary",PLANETE A&E SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57023.ts
+#EXTINF:-1 tvg-name="PLANETE CRIME HEVC" tvg-logo="https://go4.pw/FRANCE/crime.png" group-title="FR_ Documentary",PLANETE CRIME HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57062.ts
+#EXTINF:-1 tvg-name="PLANETE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/PLANETE-1.png" group-title="FR_ Documentary",PLANETE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57035.ts
+#EXTINF:-1 tvg-name="RMC DECOUVERTE SD" tvg-logo="https://go4.pw/FRANCE/15.png" group-title="FR_ Documentary",RMC DECOUVERTE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57033.ts
+#EXTINF:-1 tvg-name="RMC LIFE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CHERIE25.png" group-title="FR_ Documentary",RMC LIFE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60087.ts
+#EXTINF:-1 tvg-name="RMC STORY HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_STORY.png" group-title="FR_ Documentary",RMC STORY HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57057.ts
+#EXTINF:-1 tvg-name="SCI FI HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/SYFYHD.png" group-title="FR_ Documentary",SCI FI HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56805.ts
+#EXTINF:-1 tvg-name="SCIENCE&VIE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/SCIENCE_VIE.png" group-title="FR_ Documentary",SCIENCE&VIE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57052.ts
+#EXTINF:-1 tvg-name="SCIENCE&VIE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SCIENCE_VIE.png" group-title="FR_ Documentary",SCIENCE&VIE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57022.ts
+#EXTINF:-1 tvg-name="SEASONS FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SEASONS_SD.png" group-title="FR_ Documentary",SEASONS FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57081.ts
+#EXTINF:-1 tvg-name="SEASONS HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/SEASONS_SD.png" group-title="FR_ Documentary",SEASONS HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57051.ts
+#EXTINF:-1 tvg-name="SEASONS SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SEASONS_SD.png" group-title="FR_ Documentary",SEASONS SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57021.ts
+#EXTINF:-1 tvg-name="TOUTE L HISTOIRE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TOUTELHISTOIRE.png" group-title="FR_ Documentary",TOUTE L HISTOIRE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57080.ts
+#EXTINF:-1 tvg-name="TOUTE L'HISTOIRE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TOUTELHISTOIRE.png" group-title="FR_ Documentary",TOUTE L'HISTOIRE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57050.ts
+#EXTINF:-1 tvg-name="TOUTE L'HISTOIRE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TOUTELHISTOIRE.png" group-title="FR_ Documentary",TOUTE L'HISTOIRE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57020.ts
+#EXTINF:-1 tvg-name="TV5 MONDE EUROPE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/Tv5_monde_HD.png" group-title="FR_ Documentary",TV5 MONDE EUROPE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329454.ts
+#EXTINF:-1 tvg-name="TV5 MONDE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/Tv5_monde_HD.png" group-title="FR_ Documentary",TV5 MONDE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56975.ts
+#EXTINF:-1 tvg-name="TV5 MONDE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/Tv5_monde_HD.png" group-title="FR_ Documentary",TV5 MONDE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56932.ts
+#EXTINF:-1 tvg-name="TV5 MONDE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/Tv5_monde_HD.png" group-title="FR_ Documentary",TV5 MONDE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56889.ts
+#EXTINF:-1 tvg-name="USHUAIA FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/USHUAIA_FHD.png" group-title="FR_ Documentary",USHUAIA FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56967.ts
+#EXTINF:-1 tvg-name="USHUAIA HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/USHUAIA_FHD.png" group-title="FR_ Documentary",USHUAIA HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56924.ts
+#EXTINF:-1 tvg-name="USHUAIA SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/USHUAIA_FHD.png" group-title="FR_ Documentary",USHUAIA SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56881.ts
+#EXTINF:-1 tvg-name="EQUIDIA FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIDIALIVEFHD.png" group-title="FR_ EQUIDIA",EQUIDIA FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56639.ts
+#EXTINF:-1 tvg-name="FANSEAT EVENT 10 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 10 FHD ONLY ON LIVE
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258159.ts
+#EXTINF:-1 tvg-name="FANSEAT EVENT 12 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 12 FHD ONLY ON LIVE
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258161.ts
+#EXTINF:-1 tvg-name="FANSEAT EVENT 13 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 13 FHD ONLY ON LIVE
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258162.ts
+#EXTINF:-1 tvg-name="FANSEAT EVENT 14 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 14 FHD ONLY ON LIVE
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258163.ts
+#EXTINF:-1 tvg-name="FANSEAT EVENT 4 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ FANSEAT",FANSEAT EVENT 4 FHD ONLY ON LIVE
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258153.ts
+#EXTINF:-1 tvg-name="FFF TV 06" tvg-logo="https://go4.pw/EUROPE/FRANCE/fff_tv.png" group-title="FR_ FFF",FFF TV 06
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/766556.ts
+#EXTINF:-1 tvg-name="FFF TV 07" tvg-logo="https://go4.pw/EUROPE/FRANCE/fff_tv.png" group-title="FR_ FFF",FFF TV 07
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/766557.ts
+#EXTINF:-1 tvg-name="6TER SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/6TER.png" group-title="FR_ France",6TER SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56920.ts
+#EXTINF:-1 tvg-name="ACTION FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/ACTIONHD-1.png" group-title="FR_ France",ACTION FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56842.ts
+#EXTINF:-1 tvg-name="AUTO MOTO SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/AUTOMOTO.png" group-title="FR_ France",AUTO MOTO SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56526.ts
+#EXTINF:-1 tvg-name="COMEDIE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/COMEDIE.png" group-title="FR_ France",COMEDIE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57001.ts
+#EXTINF:-1 tvg-name="COMEDIE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/COMEDIE.png" group-title="FR_ France",COMEDIE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56958.ts
+#EXTINF:-1 tvg-name="COMEDIE SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/COMEDIE.png" group-title="FR_ France",COMEDIE SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56915.ts
+#EXTINF:-1 tvg-name="COMEDY CENTRAL FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/COMEDYCENTRAL-1.png" group-title="FR_ France",COMEDY CENTRAL FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56834.ts
+#EXTINF:-1 tvg-name="FRANCE 2 4K HDR" tvg-logo="https://go4.pw/FRANCE/francetv.png" group-title="FR_ France",FRANCE 2 4K HDR
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1044110.ts
+#EXTINF:-1 tvg-name="FRANCE 2 SD" tvg-logo="https://go4.pw/FRANCE/francetv.png" group-title="FR_ France",FRANCE 2 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56917.ts
+#EXTINF:-1 tvg-name="FRANCE 3 AUVERGNE FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 AUVERGNE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146350.ts
+#EXTINF:-1 tvg-name="FRANCE 3 LORRAINE FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 LORRAINE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146340.ts
+#EXTINF:-1 tvg-name="FRANCE 3 MIDI PYRÉNÉES FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 MIDI PYRÉNÉES FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146339.ts
+#EXTINF:-1 tvg-name="FRANCE 3 NORD PAS DE CALAIS FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 NORD PAS DE CALAIS FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146338.ts
+#EXTINF:-1 tvg-name="FRANCE 3 PARIS ILE DE FRANCE FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 PARIS ILE DE FRANCE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146337.ts
+#EXTINF:-1 tvg-name="FRANCE 3 PICARDIE FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 3 PICARDIE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1146335.ts
+#EXTINF:-1 tvg-name="FRANCE 4 FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ France",FRANCE 4 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57004.ts
+#EXTINF:-1 tvg-name="FRANCE 4 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/FRANCE4FHD.png" group-title="FR_ France",FRANCE 4 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56961.ts
+#EXTINF:-1 tvg-name="FRANCE 5 FHD" tvg-logo="https://go4.pw/FRANCE/francetv.png" group-title="FR_ France",FRANCE 5 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57005.ts
+#EXTINF:-1 tvg-name="FRANCE 5 HEVC" tvg-logo="https://go4.pw/FRANCE/francetv.png" group-title="FR_ France",FRANCE 5 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56962.ts
+#EXTINF:-1 tvg-name="GOLF FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/GOLF%20FHD.png" group-title="FR_ France",GOLF FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330263.ts
+#EXTINF:-1 tvg-name="GOLF+ FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/GOLF%2B.png" group-title="FR_ France",GOLF+ FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56636.ts
+#EXTINF:-1 tvg-name="M6 FHD BK" tvg-logo="https://go4.pw/EUROPE/FRANCE/M6.png" group-title="FR_ France",M6 FHD BK
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1430114.ts
+#EXTINF:-1 tvg-name="M6 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/M6.png" group-title="FR_ France",M6 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57012.ts
+#EXTINF:-1 tvg-name="PARIS PREMIERE HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/PARISPREMIERE.png" group-title="FR_ France",PARIS PREMIERE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56939.ts
+#EXTINF:-1 tvg-name="POLAR+ HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/POLAR.png" group-title="FR_ France",POLAR+ HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1028709.ts
+#EXTINF:-1 tvg-name="RTL 9 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RTL9.png" group-title="FR_ France",RTL 9 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56990.ts
+#EXTINF:-1 tvg-name="SKWEEK LIVE 2 FHD (ONLY ON EVENT )" tvg-logo="https://go4.pw/EUROPE/FRANCE/sweek11.png" group-title="FR_ France",SKWEEK LIVE 2 FHD (ONLY ON EVENT )
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330756.ts
+#EXTINF:-1 tvg-name="SKWEEK LIVE 4 FHD (ONLY ON EVENT )" tvg-logo="https://go4.pw/EUROPE/FRANCE/sweek11.png" group-title="FR_ France",SKWEEK LIVE 4 FHD (ONLY ON EVENT )
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330758.ts
+#EXTINF:-1 tvg-name="SKWEEK LIVE 7 FHD (ONLY ON EVENT )" tvg-logo="https://go4.pw/EUROPE/FRANCE/sweek11.png" group-title="FR_ France",SKWEEK LIVE 7 FHD (ONLY ON EVENT )
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330761.ts
+#EXTINF:-1 tvg-name="TCM CINEMA FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TCM_CINEMA.png" group-title="FR_ France",TCM CINEMA FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56794.ts
+#EXTINF:-1 tvg-name="TF1 HEVC" tvg-logo="https://go4.pw/FRANCE/TF1_FRANCE.png" group-title="FR_ France",TF1 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56945.ts
+#EXTINF:-1 tvg-name="TF1 SERIES FILMS HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TF1_SERIES-FILMS.png" group-title="FR_ France",TF1 SERIES FILMS HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60110.ts
+#EXTINF:-1 tvg-name="TF1 SERIES FILMS SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TF1_SERIES-FILMS.png" group-title="FR_ France",TF1 SERIES FILMS SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60091.ts
+#EXTINF:-1 tvg-name="TFX HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TFX.png" group-title="FR_ France",TFX HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60104.ts
+#EXTINF:-1 tvg-name="TFX SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TFX.png" group-title="FR_ France",TFX SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60092.ts
+#EXTINF:-1 tvg-name="TMC FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TMC_1.png" group-title="FR_ France",TMC FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56848.ts
+#EXTINF:-1 tvg-name="TMC HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TMC_1.png" group-title="FR_ France",TMC HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56823.ts
+#EXTINF:-1 tvg-name="TMC PLUS 1 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/TMC_PLUS.png" group-title="FR_ France",TMC PLUS 1 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1086023.ts
+#EXTINF:-1 tvg-name="TMC PLUS 1 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TMC_PLUS.png" group-title="FR_ France",TMC PLUS 1 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/333601.ts
+#EXTINF:-1 tvg-name="TREK FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TREKFHD.png" group-title="FR_ France",TREK FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56983.ts
+#EXTINF:-1 tvg-name="TREK SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TREKFHD.png" group-title="FR_ France",TREK SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56897.ts
+#EXTINF:-1 tvg-name="TV BREIZH SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TVBREIZH.png" group-title="FR_ France",TV BREIZH SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56901.ts
+#EXTINF:-1 tvg-name="AB3 FHD" tvg-logo="https://go4.pw/FRANCE/ab33.png" group-title="FR_ GENERAL",AB3 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60127.ts
+#EXTINF:-1 tvg-name="AB3 HEVC" tvg-logo="https://go4.pw/FRANCE/ab33.png" group-title="FR_ GENERAL",AB3 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60107.ts
+#EXTINF:-1 tvg-name="AUTOMOTO LA CHAINE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/AUTOMOTO.png" group-title="FR_ GENERAL",AUTOMOTO LA CHAINE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1231356.ts
+#EXTINF:-1 tvg-name="F3 COTE D'AZUR FHD" tvg-logo="https://go4.pw/FRANCE/france.png" group-title="FR_ GENERAL",F3 COTE D'AZUR FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/920029.ts
+#EXTINF:-1 tvg-name="FANSEAT EVENT 2 FHD ONLY ON LIVE" tvg-logo="https://go4.pw/FRANCE/fanseat.png" group-title="FR_ GENERAL",FANSEAT EVENT 2 FHD ONLY ON LIVE
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1258151.ts
+#EXTINF:-1 tvg-name="IDF 1 FHD" tvg-logo="https://go4.pw/FRANCE/idf.png" group-title="FR_ GENERAL",IDF 1 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56980.ts
+#EXTINF:-1 tvg-name="MAGNUS EVENT 6 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ GENERAL",MAGNUS EVENT 6 FHD (LIVE ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404775.ts
+#EXTINF:-1 tvg-name="NOVELAS+ HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/novelas.png" group-title="FR_ GENERAL",NOVELAS+ HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56934.ts
+#EXTINF:-1 tvg-name="TECH & CO HEVC" tvg-logo="https://go4.pw/AFRICA/EGYPT/ONE_TV.png" group-title="FR_ GENERAL",TECH & CO HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60103.ts
+#EXTINF:-1 tvg-name="TECH & CO SD" tvg-logo="https://go4.pw/AFRICA/EGYPT/ONE_TV.png" group-title="FR_ GENERAL",TECH & CO SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60124.ts
+#EXTINF:-1 tvg-name="TLC SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TLC.png" group-title="FR_ GENERAL",TLC SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57025.ts
+#EXTINF:-1 tvg-name="TV7 BORDEAUX FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/TV7_BORDEAUX.png" group-title="FR_ GENERAL",TV7 BORDEAUX FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1248789.ts
+#EXTINF:-1 tvg-name="L'EQUIPE LIVE 21 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/LEQUIPE21HD.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE 21 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56642.ts
+#EXTINF:-1 tvg-name="L'EQUIPE LIVE 21 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/LEQUIPE21HD.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE 21 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56567.ts
+#EXTINF:-1 tvg-name="L'EQUIPE LIVE 21 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/LEQUIPE21HD.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE 21 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56531.ts
+#EXTINF:-1 tvg-name="L'EQUIPE LIVE FOOT FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE FOOT FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1140768.ts
+#EXTINF:-1 tvg-name="L'EQUIPE LIVE FOOT HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'EQUIPE LIVE FOOT HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1140769.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 10 FHD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 10 FHD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923161.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 10 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 10 HD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923162.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 3 FHD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 3 FHD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923147.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 4 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 4 HD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923150.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 6 FHD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 6 FHD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923153.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 6 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 6 HD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923154.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 7 FHD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 7 FHD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923155.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 7 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 7 HD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923156.ts
+#EXTINF:-1 tvg-name="L'ÉQUIPE LIVE 9 HD (EVENT ONLY)" tvg-logo="https://go4.pw/EUROPE/FRANCE/EQUIPE.png" group-title="FR_ L'EQUIPE",L'ÉQUIPE LIVE 9 HD (EVENT ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/923160.ts
+#EXTINF:-1 tvg-name="MAGNUS EVENT 10 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ MAGNUS",MAGNUS EVENT 10 FHD (LIVE ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404771.ts
+#EXTINF:-1 tvg-name="MAGNUS EVENT 3 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ MAGNUS",MAGNUS EVENT 3 FHD (LIVE ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404778.ts
+#EXTINF:-1 tvg-name="MAGNUS EVENT 8 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ MAGNUS",MAGNUS EVENT 8 FHD (LIVE ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404773.ts
+#EXTINF:-1 tvg-name="MAGNUS EVENT 9 FHD (LIVE ONLY)" tvg-logo="https://go4.pw/FRANCE/MAGNUS.png" group-title="FR_ MAGNUS",MAGNUS EVENT 9 FHD (LIVE ONLY)
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1404772.ts
+#EXTINF:-1 tvg-name="RMC DECOUVERTE FHD" tvg-logo="https://go4.pw/FRANCE/15.png" group-title="FR_ RMC",RMC DECOUVERTE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57093.ts
+#EXTINF:-1 tvg-name="RMC DECOUVERTE HEVC" tvg-logo="https://go4.pw/FRANCE/15.png" group-title="FR_ RMC",RMC DECOUVERTE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57063.ts
+#EXTINF:-1 tvg-name="RMC LIFE FHD" tvg-logo="https://go4.pw/FRANCE/rmclife.png" group-title="FR_ RMC",RMC LIFE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60126.ts
+#EXTINF:-1 tvg-name="RMC LIFE HEVC" tvg-logo="https://go4.pw/FRANCE/rmclife.png" group-title="FR_ RMC",RMC LIFE HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/60106.ts
+#EXTINF:-1 tvg-name="RMC MECANIC FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMCMecanic.png" group-title="FR_ RMC",RMC MECANIC FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/829334.ts
+#EXTINF:-1 tvg-name="RMC MYSTÈRE FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMCMystere.png" group-title="FR_ RMC",RMC MYSTÈRE FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/829330.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56671.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 FHD²" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 FHD²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/157017.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56596.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 HEVC²" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 HEVC²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/157027.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 1 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE1.png" group-title="FR_ RMC",RMC SPORT LIVE 1 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56560.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 2 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE2.png" group-title="FR_ RMC",RMC SPORT LIVE 2 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/349337.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 2 FHD²" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE2.png" group-title="FR_ RMC",RMC SPORT LIVE 2 FHD²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/163513.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 2 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE2.png" group-title="FR_ RMC",RMC SPORT LIVE 2 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56595.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 2 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE2.png" group-title="FR_ RMC",RMC SPORT LIVE 2 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56559.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 3 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE3.png" group-title="FR_ RMC",RMC SPORT LIVE 3 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/215571.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 4 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE4.png" group-title="FR_ RMC",RMC SPORT LIVE 4 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/215574.ts
+#EXTINF:-1 tvg-name="RMC SPORT LIVE 4 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_SPORT_LIVE4.png" group-title="FR_ RMC",RMC SPORT LIVE 4 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/215575.ts
+#EXTINF:-1 tvg-name="RMC STORY SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/RMC_STORY.png" group-title="FR_ RMC",RMC STORY SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/57027.ts
+#EXTINF:-1 tvg-name="SKWEEK LIVE 1 FHD (ONLY ON EVENT )" tvg-logo="https://go4.pw/EUROPE/FRANCE/sweek11.png" group-title="FR_ SKWEEK",SKWEEK LIVE 1 FHD (ONLY ON EVENT )
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/330755.ts
+#EXTINF:-1 tvg-name="CANAL+ 360 HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/360_SD.png" group-title="CANAL+ FR",CANAL+ 360 HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/311208.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 1 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 1 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069960.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 1 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 1 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019732.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 10 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 10 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069969.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 12 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 12 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019743.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 13 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 13 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069972.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 13 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 13 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019744.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 15 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 15 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069975.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 3 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 3 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069962.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 8 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="CANAL+ FR",CANAL+ LIVE 8 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069967.ts
+#EXTINF:-1 tvg-name="CANAL PLAY 3 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANALPLAY.png" group-title="FR_ CANAL+",CANAL PLAY 3 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/329172.ts
+#EXTINF:-1 tvg-name="CANAL+ 4K HDR" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal+.png" group-title="FR_ CANAL+",CANAL+ 4K HDR
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1044112.ts
+#EXTINF:-1 tvg-name="CANAL+ 4K+" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal+.png" group-title="FR_ CANAL+",CANAL+ 4K+
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/427609.ts
+#EXTINF:-1 tvg-name="CANAL+ BOX OFFICE HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+BOX_OFFICE.png" group-title="FR_ CANAL+",CANAL+ BOX OFFICE HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/876959.ts
+#EXTINF:-1 tvg-name="CANAL+ CINEMA HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+CINEMA.png" group-title="FR_ CANAL+",CANAL+ CINEMA HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56815.ts
+#EXTINF:-1 tvg-name="CANAL+ DOCS FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+DOCS.png" group-title="FR_ CANAL+",CANAL+ DOCS FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/285950.ts
+#EXTINF:-1 tvg-name="CANAL+ DOCS HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+DOCS.png" group-title="FR_ CANAL+",CANAL+ DOCS HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/285951.ts
+#EXTINF:-1 tvg-name="CANAL+ FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal+.png" group-title="FR_ CANAL+",CANAL+ FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56993.ts
+#EXTINF:-1 tvg-name="CANAL+ FOOT FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+FOOT.png" group-title="FR_ CANAL+",CANAL+ FOOT FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/311116.ts
+#EXTINF:-1 tvg-name="CANAL+ GRAND ECRAN FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/GRANDECRAN.png" group-title="FR_ CANAL+",CANAL+ GRAND ECRAN FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/288410.ts
+#EXTINF:-1 tvg-name="CANAL+ HEVC" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal+.png" group-title="FR_ CANAL+",CANAL+ HEVC
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56950.ts
+#EXTINF:-1 tvg-name="CANAL+ KIDS FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/CANAL+KIDS.png" group-title="FR_ CANAL+",CANAL+ KIDS FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56838.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 10 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 10 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019741.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 14 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 14 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069973.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 18 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 18 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069978.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 2 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 2 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069961.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 2 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 2 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019733.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 5 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 5 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1069964.ts
+#EXTINF:-1 tvg-name="CANAL+ LIVE 5 HD" tvg-logo="https://go4.pw/EUROPE/FRANCE/canal[1].png" group-title="FR_ CANAL+",CANAL+ LIVE 5 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1019736.ts
+#EXTINF:-1 tvg-name="TOD CUATRO HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD CUATRO HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060075.ts
+#EXTINF:-1 tvg-name="TOD DIECIOCHO HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD DIECIOCHO HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060089.ts
+#EXTINF:-1 tvg-name="TOD DIECISÉIS HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD DIECISÉIS HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060087.ts
+#EXTINF:-1 tvg-name="TOD DOCE HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD DOCE HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060083.ts
+#EXTINF:-1 tvg-name="TOD QUINCE HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD QUINCE HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060086.ts
+#EXTINF:-1 tvg-name="TOD TRES HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD TRES HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060074.ts
+#EXTINF:-1 tvg-name="TOD UNA HD" tvg-logo="https://go4.pw/ARABE/TOD.png" group-title="TOD",TOD UNA HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1060072.ts
+#EXTINF:-1 tvg-name="BEIN GOURMET HD" tvg-logo="https://go4.pw/ARABE/BEIN_GOURMET.png" group-title="beIN Entertainment",BEIN GOURMET HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/27965.ts
+#EXTINF:-1 tvg-name="BEIN MOVIES 2 HD" tvg-logo="https://go4.pw/ARABE/BEIN_MOVIES2.png" group-title="beIN Entertainment",BEIN MOVIES 2 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/27973.ts
+#EXTINF:-1 tvg-name="BEIN MOVIES 4 4k" tvg-logo="https://go4.pw/ARABE/BEIN_MOVIES4.png" group-title="beIN Entertainment",BEIN MOVIES 4 4k
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1348404.ts
+#EXTINF:-1 tvg-name="BEIN MOVIES 4 HD" tvg-logo="https://go4.pw/ARABE/BEIN_MOVIES4.png" group-title="beIN Entertainment",BEIN MOVIES 4 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/27971.ts
+#EXTINF:-1 tvg-name="BEIN OD 1 MOVIES UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 1 MOVIES UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224820.ts
+#EXTINF:-1 tvg-name="BEIN OD 2 UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 2 UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224829.ts
+#EXTINF:-1 tvg-name="BEIN OD 3 UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 3 UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224830.ts
+#EXTINF:-1 tvg-name="BEIN OD 6 MOVIES UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 6 MOVIES UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224825.ts
+#EXTINF:-1 tvg-name="BEIN OD 8 MOVIES UHD" tvg-logo="https://go4.pw/ARABE/odbein.png" group-title="beIN Entertainment",BEIN OD 8 MOVIES UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1224827.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS AFC 4K" tvg-logo="https://go4.pw/ARABE/AFC111.png" group-title="beIN Sport_ AFC",BEIN SPORTS AFC 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/331736.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS ENGLISH 1 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_1_ENGLISH1.png" group-title="beIN Sport_ EN",BEIN SPORTS ENGLISH 1 4K²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552082.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS ENGLISH 2 4K+" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2_ENGLISH2.png" group-title="beIN Sport_ EN",BEIN SPORTS ENGLISH 2 4K+
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/334052.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 2 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_2.png" group-title="beIN Sport_ FR",BEIN SPORTS 2 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56654.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 2 FHD²" tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_2.png" group-title="beIN Sport_ FR",BEIN SPORTS 2 FHD²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/157012.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 3 SD" tvg-logo="https://go4.pw/EUROPE/FRANCE/BEIN_SPORTS_3.png" group-title="beIN Sport_ FR",BEIN SPORTS 3 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/56542.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS FRENCH 1 4K+" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_1_FRENCH1.png" group-title="beIN Sport_ FR",BEIN SPORTS FRENCH 1 4K+
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/334054.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS FRENCH 2 4K+" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2_FRENCH2.png" group-title="beIN Sport_ FR",BEIN SPORTS FRENCH 2 4K+
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/334055.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS FRENCH 2 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2_FRENCH2.png" group-title="beIN Sport_ FR",BEIN SPORTS FRENCH 2 4K²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552085.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS FRENCH 2 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2_FRENCH2.png" group-title="beIN Sport_ FR",BEIN SPORTS FRENCH 2 UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/211673.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 4 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_4.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 4 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62502.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 5 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_5.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 5 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62501.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 6 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_6.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 6 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62500.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 7 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_7.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 7 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62499.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 8 FHD" tvg-logo="https://go4.pw/EUROPE/FRANCE/SPORTS_MAX_8.png" group-title="beIN Sport_ FR",BEIN SPORTS MAX 8 FHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/62498.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 3 XTRA 4K" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_XTRA_3.png" group-title="beIN Sport_ Xtra",BEIN SPORTS 3 XTRA 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552081.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 9 XTRA 4K" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_9.png" group-title="beIN Sport_ Xtra",BEIN SPORTS 9 XTRA 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1150954.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS XTRA 2 UHD" tvg-logo="https://go4.pw/ARABE/BEIN SPORTS XTRA 2.png" group-title="beIN Sport_ Xtra",BEIN SPORTS XTRA 2 UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/334040.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 2 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_2.png" group-title="beIN Sports",BEIN SPORTS 2 4K²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552068.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 3 4K" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_3.png" group-title="beIN Sports",BEIN SPORTS 3 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/203887.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 3 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_3.png" group-title="beIN Sports",BEIN SPORTS 3 UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/149615.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 4 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_4.png" group-title="beIN Sports",BEIN SPORTS 4 4K²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552073.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 4 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_4.png" group-title="beIN Sports",BEIN SPORTS 4 UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/149616.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 8 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_8.png" group-title="beIN Sports",BEIN SPORTS 8 UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/418586.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 9 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_9.png" group-title="beIN Sports",BEIN SPORTS 9 4K²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552078.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS 9 UHD" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_9.png" group-title="beIN Sports",BEIN SPORTS 9 UHD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/418590.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS GLOBAL 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_GLOBAL.png" group-title="beIN Sports",BEIN SPORTS GLOBAL 4K²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552066.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS NBA 4K²" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_NBA.png" group-title="beIN Sports",BEIN SPORTS NBA 4K²
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/552087.ts
+#EXTINF:-1 tvg-name="BEIN SPORTS NEWS 4K" tvg-logo="https://go4.pw/ARABE/BEIN_SPORTS_NEWS1.png" group-title="beIN Sports",BEIN SPORTS NEWS 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/333932.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN F1 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339211.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN F1 4K¹
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1322608.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 1 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339213.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 1 4K¹
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1322607.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 1 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339223.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 1 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339229.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 10 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339222.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 2 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339214.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 2 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339224.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 2 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339230.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 3 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339215.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 3 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339225.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 3 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339231.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 4 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339216.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 4 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339226.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 4 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339232.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 5 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339217.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 5 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339227.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 5 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339233.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 6 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339218.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 6 HD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339228.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 6 SD
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339234.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 7 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339219.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 8 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339220.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN SPORT 9 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339221.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN UFC 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339212.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan.png" group-title="AR _ ALWAN SPORTS",AR - ALWAN WWE 4K
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339210.ts
+#EXTINF:-1 tvg-logo="https://go4.pw/ARABE/alwan1.png" group-title="AR _ ALWAN SPORTS",##### AR - ALWAN SPORTS #####
+http://coyora.cc//live/6V98D4A85QK4S7L/xS5txcwLg0/1339208.ts
