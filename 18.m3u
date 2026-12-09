@@ -1,33 +1,211 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Switzerland/Puls8.ch.png" group-title="Switzerland 🇨🇭" tvg-status="unstable",Puls 8
-https://biptv.s.gy/puls8ch
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Switzerland/TV24.ch.png" group-title="Switzerland 🇨🇭" tvg-status="unstable",3+ Adrenalin
-https://biptv.s.gy/3plusadrenalinch
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Switzerland/TV25.ch.png" group-title="Switzerland 🇨🇭" tvg-status="unstable",3+ Emotion
-https://biptv.s.gy/3plusemotionch
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/78/Updated_RT%C3%89_News_and_Current_Affairs_Logo.png" group-title="Ireland 🇮🇪" tvg-status="unstable",RTÉ News
-https://biptv.s.gy/rtenewsie
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.pbsamerica.co.uk/wp-content/themes/pbs-2022/img/logo.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",PBS America
-https://biptv.s.gy/pbsamericauk
-#EXTINF:-1 tvg-id="<img height=" tvg-logo="" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Great! Mystery
-https://biptv.s.gy/greatmysteryuk
-#EXTINF:-1 tvg-id="BBC.ALBA.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-alba-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",BBC ALBA
-https://biptv.s.gy/bbcalbauk
-#EXTINF:-1 tvg-id="BBC.Four.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-four-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",BBC Four
-https://biptv.s.gy/bbc4cbeebiesuk
-#EXTINF:-1 tvg-id="BBC.Three.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-three-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",BBC Three
-https://biptv.s.gy/bbc3cbbcuk
-#EXTINF:-1 tvg-id="BBCScotlandHD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-scotland-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",BBC Scotland
-https://biptv.s.gy/bbcscotlanduk
-#EXTINF:-1 tvg-id="Discovery.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/discovery-channel-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Discovery
-https://biptv.s.gy/discoveryuk
-#EXTINF:-1 tvg-id="Great! Romance/Great! Christmas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/great-romance-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Great! Romance/Great! Christmas
-https://biptv.s.gy/greatromanceuk
-#EXTINF:-1 tvg-id="Great.TV.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/great-tv-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Great! TV
-https://biptv.s.gy/greattvuk
-#EXTINF:-1 tvg-id="ITV.Quiz.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/itv-quiz-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",ITV Quiz
-https://biptv.s.gy/itvquizuk
-#EXTINF:-1 tvg-id="Sky.Atlantic.HD.uk" tvg-logo="https://pixvid.org/images/2025/02/10/sky-atlantic.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Sky Atlantic
-https://biptv.s.gy/skyatlanticuk
-#EXTINF:-1 tvg-id="U.and.Eden.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/u-and-eden-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",U&Eden
-https://biptv.s.gy/uandedenuk
+#EXTINF:-1 tvg-name="NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="NO MATCH",NO MATCH PREMIER LEAGUE
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015541
+#EXTINF:-1 tvg-name="NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="NO MATCH",NO MATCH PREMIER LEAGUE
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015558
+#EXTINF:-1 tvg-name="NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="NO MATCH",NO MATCH PREMIER LEAGUE
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015559
+#EXTINF:-1 tvg-name="NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="NO MATCH",NO MATCH PREMIER LEAGUE
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015560
+#EXTINF:-1 tvg-name="NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="NO MATCH",NO MATCH PREMIER LEAGUE
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1100812
+#EXTINF:-1 tvg-name="NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="NO MATCH",NO MATCH CHAMPIONS LEAGUE
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1024111
+#EXTINF:-1 tvg-name="NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="NO MATCH",NO MATCH CHAMPIONS LEAGUE
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096028
+#EXTINF:-1 tvg-name="NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="NO MATCH",NO MATCH CHAMPIONS LEAGUE
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096029
+#EXTINF:-1 tvg-name="AR NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",AR NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682957
+#EXTINF:-1 tvg-name="AR NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",AR NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682959
+#EXTINF:-1 tvg-name="AR NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",AR NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682963
+#EXTINF:-1 tvg-name="AR NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",AR NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682964
+#EXTINF:-1 tvg-name="EN NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",EN NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682952
+#EXTINF:-1 tvg-name="EN NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",EN NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682953
+#EXTINF:-1 tvg-name="EN NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",EN NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682956
+#EXTINF:-1 tvg-name="EN NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",EN NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682960
+#EXTINF:-1 tvg-name="EN NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",EN NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682967
+#EXTINF:-1 tvg-name="EN NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",EN NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682968
+#EXTINF:-1 tvg-name="FR NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",FR NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1123276
+#EXTINF:-1 tvg-name="FR NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",FR NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1123277
+#EXTINF:-1 tvg-name="FR NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",FR NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1123278
+#EXTINF:-1 tvg-name="FR NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",FR NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1123334
+#EXTINF:-1 tvg-name="SP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",SP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1024476
+#EXTINF:-1 tvg-name="SP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",SP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1024486
+#EXTINF:-1 tvg-name="SP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",SP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1024487
+#EXTINF:-1 tvg-name="SP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",SP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1024490
+#EXTINF:-1 tvg-name="SP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",SP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682962
+#EXTINF:-1 tvg-name="SP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",SP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682965
+#EXTINF:-1 tvg-name="VIP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",VIP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1039905
+#EXTINF:-1 tvg-name="VIP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",VIP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1039920
+#EXTINF:-1 tvg-name="VIP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",VIP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1039934
+#EXTINF:-1 tvg-name="VIP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",VIP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1123274
+#EXTINF:-1 tvg-name="VIP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",VIP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1123275
+#EXTINF:-1 tvg-name="VIP NO EVENT" tvg-logo="https://go4.pw/germany/vip-events.png" group-title="VIP_ GOLDEN EVENTS",VIP NO EVENT
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/682951
+#EXTINF:-1 tvg-name="ALB NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",ALB NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1024335
+#EXTINF:-1 tvg-name="ALB NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",ALB NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1039819
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015555
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015557
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015561
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015562
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1100814
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1100815
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015547
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015548
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015549
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015551
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015552
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015554
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1100810
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1100811
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015539
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015540
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015542
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015543
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015544
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015545
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1015546
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/59.png" group-title="VIP_ PREMIER LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1100813
+#EXTINF:-1 tvg-name="ALB NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",ALB NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150154
+#EXTINF:-1 tvg-name="ALB NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",ALB NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150155
+#EXTINF:-1 tvg-name="ALB NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",ALB NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150156
+#EXTINF:-1 tvg-name="ALB NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",ALB NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150157
+#EXTINF:-1 tvg-name="ALB PSG VS ARSENAL 31 MAY 17:00 CET [BK1]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",ALB PSG VS ARSENAL 31 MAY 17:00 CET [BK1]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1274756
+#EXTINF:-1 tvg-name="ALB PSG VS ARSENAL 31 MAY 17:00 CET [BK2]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",ALB PSG VS ARSENAL 31 MAY 17:00 CET [BK2]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1248255
+#EXTINF:-1 tvg-name="ALB PSG VS ARSENAL 31 MAY 17:00 CET" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",ALB PSG VS ARSENAL 31 MAY 17:00 CET
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1274757
+#EXTINF:-1 tvg-name="AR NO MATCH [BK1]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH [BK1]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1292007
+#EXTINF:-1 tvg-name="AR NO MATCH [BK2]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH [BK2]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1292006
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096003
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096005
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150127
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150133
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150138
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150139
+#EXTINF:-1 tvg-name="AR NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",AR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1292008
+#EXTINF:-1 tvg-name="DE NO MATCH [BK1]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",DE NO MATCH [BK1]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1292019
+#EXTINF:-1 tvg-name="DE NO MATCH [BK2]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",DE NO MATCH [BK2]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1274770
+#EXTINF:-1 tvg-name="DE NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",DE NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1024434
+#EXTINF:-1 tvg-name="DE NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",DE NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1039871
+#EXTINF:-1 tvg-name="DE NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",DE NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1095981
+#EXTINF:-1 tvg-name="DE NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",DE NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150171
+#EXTINF:-1 tvg-name="DE NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",DE NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1274765
+#EXTINF:-1 tvg-name="EN NO MATCH [BK1]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH [BK1]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150167
+#EXTINF:-1 tvg-name="EN NO MATCH [BK2]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH [BK2]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150166
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096019
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096020
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096022
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150163
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150164
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150165
+#EXTINF:-1 tvg-name="EN NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",EN NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150168
+#EXTINF:-1 tvg-name="FR NO MATCH [BK1]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",FR NO MATCH [BK1]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150140
+#EXTINF:-1 tvg-name="FR NO MATCH [BK2]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",FR NO MATCH [BK2]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150136
+#EXTINF:-1 tvg-name="FR NO MATCH [BK3]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",FR NO MATCH [BK3]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150135
+#EXTINF:-1 tvg-name="FR NO MATCH [BK4]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",FR NO MATCH [BK4]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096035
+#EXTINF:-1 tvg-name="FR NO MATCH [BK5]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",FR NO MATCH [BK5]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096034
+#EXTINF:-1 tvg-name="FR NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1096031
+#EXTINF:-1 tvg-name="FR PSG VS ARSENAL 31 MAY 17:00 CET" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",FR NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150141
+#EXTINF:-1 tvg-name="SP NO MATCH [BK1]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",SP NO MATCH [BK1]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1150174
+#EXTINF:-1 tvg-name="SP NO MATCH [BK2]" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",SP NO MATCH [BK2]
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1095992
+#EXTINF:-1 tvg-name="SP NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",SP NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1040907
+#EXTINF:-1 tvg-name="SP NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",SP NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1095985
+#EXTINF:-1 tvg-name="SP NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",SP NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1095988
+#EXTINF:-1 tvg-name="SP NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",SP NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1095989
+#EXTINF:-1 tvg-name="SP NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",SP NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1095991
+#EXTINF:-1 tvg-name="SP NO MATCH" tvg-logo="https://go4.pw/champ/champions.png" group-title="VIP_ UEFA CHAMPIONS LEAGUE",SP NO MATCH
+http://100main.cc:80/MAGRVJFSLF/OImWCkQqCH/1292015
